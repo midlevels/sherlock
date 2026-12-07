@@ -111,7 +111,7 @@ app.innerHTML = `
     </main>
     <footer>
       <div><span class="footer-brand">S<span>.</span></span><strong>THE SHERLOCK ARCHIVE</strong><p>A study in details, deductions &amp; deception.</p></div>
-      <div class="footer-note"><strong>A NOTE ON THE INDEX</strong><p>Contains story spoilers. “Spiritual” groups ritual, folklore, and supernatural interpretations—not proof of the supernatural. Dates use the first of the publication month for sorting; for <em>Hound</em>, April 1902 is the final serial month, not its book publication date.</p><p>Sources: <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Musgrave_Ritual">Musgrave</a> · <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Speckled_Band">Speckled Band</a> · <a href="https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles">Hound</a> · <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Devil%27s_Foot">Devil’s Foot</a></p></div>
+      <div class="footer-note"><strong>A NOTE ON THE INDEX</strong><p>Contains story spoilers. “Spiritual” groups ritual, folklore, and supernatural interpretations—not proof of the supernatural. Dates use the first of the publication month for sorting; for <em>Hound</em>, April 1902 is the final serial month, not its book publication date.</p><p>Sources: <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Musgrave_Ritual">Musgrave</a> · <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Speckled_Band">Speckled Band</a> · <a href="https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles">Hound</a> · <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Devil%27s_Foot">Devil’s Foot</a></p><p>Hat icon adapted from <a href="https://game-icons.net/1x1/delapouite/sherlock-holmes.html">Sherlock Holmes by Delapouite</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p></div>
       <span class="footer-end">END OF FILE / 01</span>
     </footer>
   </div>`;
@@ -169,7 +169,12 @@ function render(state: FilterState) {
       <div class="card-source"><a href="${gutenbergLinkFor(source.id, source.collection)}" target="_blank" rel="noreferrer">${escapeHtml(source.title)} <span aria-hidden="true">↗</span><span class="sr-only"> — Project Gutenberg story text, opens in a new tab</span></a><time datetime="${source.publicationDate}">${dateFormatter.format(new Date(`${source.publicationDate}T00:00:00Z`))}</time></div>
       <div class="card-detail"><span>THE OBSERVATION</span><p>${escapeHtml(evidence.description)}</p></div>
       <div class="card-detail deduction"><span>HOLMES’S DEDUCTION</span><p>${escapeHtml(evidence.holmesDeduction)}</p></div>
-      <div class="card-bottom">${evidence.isRedHerring ? '<span class="red-herring">↗ &nbsp; RED HERRING</span>' : '<span>CASE FILE / INDEXED</span>'}<span aria-hidden="true">&#x269C;&#xFE0E;</span></div>
+      <div class="card-bottom">${evidence.isRedHerring ? '<span class="red-herring">↗ &nbsp; RED HERRING</span>' : '<span>CASE FILE / INDEXED</span>'}
+        <svg class="hat-ornament" viewBox="40 16 365 200" aria-hidden="true" focusable="false">
+          <path d="M185.418 36.882s-24.67 5.747-35.756 15.557c-38.586 34.149-51.256 67.652-53.746 105.53l-43.97 47.023c96.221-17.906 207.672-21.92 340.581-20.912-21.002-14.144-41.37-25.753-59.322-36.814-14.473-35.496-33.701-76.597-65.934-95.373-14.145-8.24-29.144-14.024-43.962-16.83-10.736-20.307-35.4-11.819-37.89 1.82z" />
+          <path class="hat-seams" d="M96 158c72-17 163-19 237-11M191 42c-21 27-27 70-26 104M218 42c29 28 45 63 48 101" />
+        </svg>
+      </div>
     </article>`).join('') : `
       <div class="empty-state"><span>NO. 00 / NO MATCHES</span><h3>No clues found.</h3><p>Try a different search or widen your filters. The answer may be hiding elsewhere.</p><button type="button" id="empty-clear">Clear all filters <span>↗</span></button></div>`;
   const emptyClear = document.querySelector<HTMLButtonElement>('#empty-clear');

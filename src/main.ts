@@ -49,9 +49,9 @@ app.innerHTML = `
     <main>
       <section class="intro" aria-labelledby="page-title">
         <div class="intro-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> THE CASE FILES <span class="eyebrow-rule"></span> 01—57</div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> THE CASE FILES <span class="eyebrow-rule"></span> 01—58</div>
           <h1 id="page-title">The Evidence<br><em>Index.</em></h1>
-          <p>Fair warning: 100% spoilers herein.</p><p>Every detail tells a story. Explore the clues, curious circumstances, and lingering legends across 56 of Conan Doyle's short stories and one novel (the Hound one).</p>
+          <p>Fair warning: 100% spoilers herein.</p><p>Every detail tells a story. Explore the clues, curious circumstances, and lingering legends across Conan Doyle’s 56 short stories and two novels: <em>The Hound of the Baskervilles</em> and <em>The Valley of Fear</em>.</p>
         </div>
         <div class="intro-aside" aria-hidden="true">
           <div class="seal"><span>THE ART OF</span><strong>Observation</strong><span>EST. 1892</span></div>
@@ -63,7 +63,7 @@ app.innerHTML = `
       <section class="catalogue" aria-labelledby="catalogue-heading">
         <div class="section-heading">
           <div><span class="section-number">01 / THE COLLECTION</span><h2 id="catalogue-heading">Examine the evidence<span>.</span></h2></div>
-          <p>56 SHORT STORIES <span>·</span> THE HOUND OF THE BASKERVILLES</p>
+          <p>56 SHORT STORIES <span>·</span> 2 NOVELS</p>
         </div>
 
         <div class="controls">
@@ -111,7 +111,7 @@ app.innerHTML = `
     </main>
     <footer>
       <div><span class="footer-brand">S<span>.</span></span><strong>THE SHERLOCK ARCHIVE</strong><p>A study in details, deductions &amp; deception.</p></div>
-      <div class="footer-note"><strong>A NOTE ON THE INDEX</strong><p>Contains story spoilers. “Spiritual” groups ritual, folklore, and supernatural interpretations—not proof of the supernatural. Dates use the first of the publication month for sorting; for <em>Hound</em>, April 1902 is the final serial month, not its book publication date.</p><p>Sources: <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Musgrave_Ritual">Musgrave</a> · <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Speckled_Band">Speckled Band</a> · <a href="https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles">Hound</a> · <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Devil%27s_Foot">Devil’s Foot</a></p><p>Hat icon adapted from <a href="https://game-icons.net/1x1/delapouite/sherlock-holmes.html">Sherlock Holmes by Delapouite</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p></div>
+      <div class="footer-note"><strong>A NOTE ON THE INDEX</strong><p>Contains story spoilers. “Spiritual” groups ritual, folklore, and supernatural interpretations—not proof of the supernatural. Dates use the first of the publication month for sorting; <em>Hound</em> uses April 1902, its final serial month, and <em>Valley</em> uses September 1914, its first serial month.</p><p>Sources: <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Musgrave_Ritual">Musgrave</a> · <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Speckled_Band">Speckled Band</a> · <a href="https://www.gutenberg.org/cache/epub/2852/pg2852-images.html">Hound</a> · <a href="https://www.gutenberg.org/cache/epub/3289/pg3289-images.html">Valley of Fear</a> · <a href="https://en.wikipedia.org/wiki/The_Adventure_of_the_Devil%27s_Foot">Devil’s Foot</a></p><p>Hat icon adapted from <a href="https://game-icons.net/1x1/delapouite/sherlock-holmes.html">Sherlock Holmes by Delapouite</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p></div>
       <span class="footer-end">END OF FILE / 01</span>
     </footer>
   </div>`;

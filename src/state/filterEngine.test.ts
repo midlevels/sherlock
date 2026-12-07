@@ -91,20 +91,32 @@ describe('canonical dataset', () => {
     expect(clues.map((item) => item.id)).toContain('hound-heart-condition');
   });
 
+  it('covers The Valley of Fear with evidence from Birlstone and Vermissa', () => {
+    const clues = EVIDENCE.filter((item) => item.storyId === 'valley-fear');
+    expect(clues).toHaveLength(12);
+    expect(clues.map((item) => item.id)).toContain('valley-cipher');
+    expect(clues.map((item) => item.id)).toContain('valley-moat-bundle');
+    expect(clues.map((item) => item.id)).toContain('valley-initiation-oath');
+    expect(new Set(clues.map((item) => item.category)))
+      .toEqual(new Set(['physical', 'circumstantial', 'spiritual']));
+  });
+
   it('includes the inheritance motive in The Solitary Cyclist', () => {
     const clues = EVIDENCE.filter((item) => item.storyId === 'return-solitary-cyclist');
     expect(clues).toHaveLength(9);
     expect(clues.map((item) => item.id)).toContain('return-solitary-cyclist-inheritance');
   });
 
-  it('covers the 56 short stories and retains The Hound of the Baskervilles', () => {
-    expect(STORIES).toHaveLength(57);
+  it('covers the 56 short stories and includes both Sherlock Holmes novels', () => {
+    expect(STORIES).toHaveLength(58);
     expect(STORIES.filter((story) => story.collection === 'The Adventures of Sherlock Holmes')).toHaveLength(12);
     expect(STORIES.filter((story) => story.collection === 'The Memoirs of Sherlock Holmes')).toHaveLength(11);
     expect(STORIES.filter((story) => story.collection === 'The Return of Sherlock Holmes')).toHaveLength(13);
     expect(STORIES.filter((story) => story.collection === 'His Last Bow')).toHaveLength(8);
     expect(STORIES.filter((story) => story.collection === 'The Case-Book of Sherlock Holmes')).toHaveLength(12);
     expect(STORIES.filter((story) => story.title === 'The Hound of the Baskervilles')).toHaveLength(1);
+    expect(STORIES.find((story) => story.title === 'The Valley of Fear')?.publicationDate)
+      .toBe('1914-09-01');
     expect(STORIES.find((story) => story.title === 'The Adventure of the Empty House')?.publicationDate)
       .toBe('1903-10-01');
     expect(STORIES.find((story) => story.title === 'The Adventure of the Second Stain')?.publicationDate)
@@ -120,7 +132,7 @@ describe('canonical dataset', () => {
     expect(new Set(EVIDENCE.map((item) => item.id)).size).toBe(EVIDENCE.length);
     const storyIds = new Set(STORIES.map((story) => story.id));
     expect(EVIDENCE.every((item) => storyIds.has(item.storyId))).toBe(true);
-    expect(EVIDENCE).toHaveLength(473);
+    expect(EVIDENCE).toHaveLength(485);
     for (const story of STORIES) {
       const entries = EVIDENCE.filter((item) => item.storyId === story.id);
       expect(entries.length).toBeGreaterThanOrEqual(8);
@@ -144,6 +156,8 @@ describe('Project Gutenberg story links', () => {
       .toBe('https://www.gutenberg.org/cache/epub/834/pg834-images.html#chap06');
     expect(gutenbergLinkFor('lastbow-cardboard-box', 'His Last Bow'))
       .toBe('https://www.gutenberg.org/cache/epub/834/pg834-images.html#chap02');
+    expect(gutenbergLinkFor('valley-fear', 'The Valley of Fear'))
+      .toBe('https://www.gutenberg.org/cache/epub/3289/pg3289-images.html#chap01');
   });
 
   it('surfaces missing chapter mappings', () => {

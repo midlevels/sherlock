@@ -5,6 +5,7 @@ const textByCollection: Record<string, string> = {
   'His Last Bow': 'https://www.gutenberg.org/cache/epub/2350/pg2350-images.html',
   'The Case-Book of Sherlock Holmes': 'https://www.gutenberg.org/cache/epub/69700/pg69700-images.html',
   'The Hound of the Baskervilles': 'https://www.gutenberg.org/cache/epub/2852/pg2852-images.html',
+  'The Valley of Fear': 'https://www.gutenberg.org/cache/epub/3289/pg3289-images.html',
 };
 
 const textOverrides: Record<string, string> = {
@@ -15,6 +16,7 @@ const anchorsByStoryId: Record<string, string> = {
   'speckled-band': 'chap08',
   musgrave: 'chap06',
   hound: 'chap01',
+  'valley-fear': 'chap01',
   'devils-foot': 'chap03',
   'adv-scandal-in-bohemia': 'chap01',
   'adv-red-headed-league': 'chap02',

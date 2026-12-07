@@ -51,7 +51,7 @@ app.innerHTML = `
         <div class="intro-copy">
           <div class="eyebrow"><span class="eyebrow-dot"></span> THE CASE FILES <span class="eyebrow-rule"></span> 01—57</div>
           <h1 id="page-title">The Evidence<br><em>Index.</em></h1>
-          <p>Every detail tells a story. Explore the clues, curious circumstances, and lingering legends across 56 short stories and one novel.</p>
+          <p>Fair warning: 100% spoilers herein.</p><p>Every detail tells a story. Explore the clues, curious circumstances, and lingering legends across 56 of Conan Doyle's short stories and one novel (the Hound one).</p>
         </div>
         <div class="intro-aside" aria-hidden="true">
           <div class="seal"><span>THE ART OF</span><strong>Observation</strong><span>EST. 1892</span></div>

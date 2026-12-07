@@ -83,6 +83,20 @@ describe('canonical dataset', () => {
       .toEqual(new Set(['physical', 'circumstantial', 'spiritual']));
   });
 
+  it('covers the hound, Laura Lyons’s appointment and Sir Charles’s cause of death', () => {
+    const clues = EVIDENCE.filter((item) => item.storyId === 'hound');
+    expect(clues).toHaveLength(12);
+    expect(clues.map((item) => item.id)).toContain('hound-pawprint');
+    expect(clues.map((item) => item.id)).toContain('hound-laura-appointment');
+    expect(clues.map((item) => item.id)).toContain('hound-heart-condition');
+  });
+
+  it('includes the inheritance motive in The Solitary Cyclist', () => {
+    const clues = EVIDENCE.filter((item) => item.storyId === 'return-solitary-cyclist');
+    expect(clues).toHaveLength(9);
+    expect(clues.map((item) => item.id)).toContain('return-solitary-cyclist-inheritance');
+  });
+
   it('covers the 56 short stories and retains The Hound of the Baskervilles', () => {
     expect(STORIES).toHaveLength(57);
     expect(STORIES.filter((story) => story.collection === 'The Adventures of Sherlock Holmes')).toHaveLength(12);
@@ -106,7 +120,7 @@ describe('canonical dataset', () => {
     expect(new Set(EVIDENCE.map((item) => item.id)).size).toBe(EVIDENCE.length);
     const storyIds = new Set(STORIES.map((story) => story.id));
     expect(EVIDENCE.every((item) => storyIds.has(item.storyId))).toBe(true);
-    expect(EVIDENCE).toHaveLength(464);
+    expect(EVIDENCE).toHaveLength(473);
     for (const story of STORIES) {
       const entries = EVIDENCE.filter((item) => item.storyId === story.id);
       expect(entries.length).toBeGreaterThanOrEqual(8);

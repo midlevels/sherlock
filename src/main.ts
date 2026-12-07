@@ -22,6 +22,18 @@ const years = Array.from(
 const storyOptions = STORIES.map((story) =>
   `<option value="${escapeHtml(story.id)}">${escapeHtml(story.title)}</option>`).join('');
 const yearOptions = years.map((year) => `<option value="${year}">${year}</option>`).join('');
+const evidenceCounts = new Map<string, number>();
+for (const item of EVIDENCE) {
+  evidenceCounts.set(item.storyId, (evidenceCounts.get(item.storyId) ?? 0) + 1);
+}
+const evidenceCountOptions = STORIES.map((source) => {
+  const count = evidenceCounts.get(source.id);
+  if (count === undefined) throw new Error(`Missing evidence count for "${source.id}"`);
+  return `<li><button type="button" class="case-count-button" data-story-id="${escapeHtml(source.id)}" aria-label="${escapeHtml(source.title)}, ${count} pieces of evidence">
+    <span class="case-count-title">${escapeHtml(source.title)}</span>
+    <span class="case-count-quantity"><strong>${count}</strong><span>${count === 1 ? 'piece' : 'pieces'}</span></span>
+  </button></li>`;
+}).join('');
 
 app.innerHTML = `
   <div class="page-shell">
@@ -64,6 +76,15 @@ app.innerHTML = `
             </label>
             <label class="select-control"><span>STORY</span><select id="story"><option value="all">All stories</option>${storyOptions}</select></label>
             <button type="button" class="sort-control" id="sort"><span class="sort-icon" aria-hidden="true">↕</span><span id="sort-label">Oldest first</span></button>
+            <div class="evidence-count-wrap" id="evidence-count-wrap">
+              <button type="button" class="evidence-count-toggle" id="evidence-count-toggle" aria-expanded="false" aria-controls="evidence-count-menu" aria-label="Evidence count: ${EVIDENCE.length} pieces across ${STORIES.length} cases">
+                <span>Evidence count</span><strong>${EVIDENCE.length}</strong><span class="count-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div class="evidence-count-menu" id="evidence-count-menu" hidden>
+                <div class="evidence-count-menu-heading"><span>CASE FILE</span><span>${STORIES.length} CASES · ${EVIDENCE.length} ITEMS</span></div>
+                <ul class="evidence-count-list">${evidenceCountOptions}</ul>
+              </div>
+            </div>
           </div>
           <div class="filter-row">
             <div class="category-controls" aria-label="Evidence classification">
@@ -85,7 +106,7 @@ app.innerHTML = `
           <p id="results-count" role="status" aria-live="polite" aria-atomic="true"></p>
           <button type="button" id="clear" class="clear-button">CLEAR FILTERS <span>×</span></button>
         </div>
-        <div id="evidence-grid" class="evidence-grid"></div>
+        <div id="evidence-grid" class="evidence-grid" tabindex="-1"></div>
       </section>
     </main>
     <footer>
@@ -107,6 +128,10 @@ const from = required<HTMLSelectElement>('#from');
 const to = required<HTMLSelectElement>('#to');
 const sort = required<HTMLButtonElement>('#sort');
 const sortLabel = required<HTMLElement>('#sort-label');
+const evidenceCountWrap = required<HTMLDivElement>('#evidence-count-wrap');
+const evidenceCountToggle = required<HTMLButtonElement>('#evidence-count-toggle');
+const evidenceCountMenu = required<HTMLDivElement>('#evidence-count-menu');
+const caseCountButtons = Array.from(evidenceCountMenu.querySelectorAll<HTMLButtonElement>('[data-story-id]'));
 const grid = required<HTMLElement>('#evidence-grid');
 const count = required<HTMLElement>('#results-count');
 const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('.category-tab'));
@@ -123,6 +148,10 @@ function render(state: FilterState) {
   to.value = String(state.to);
   sortLabel.textContent = state.sort === 'asc' ? 'Oldest first' : 'Newest first';
   sort.setAttribute('aria-label', `Sort: ${sortLabel.textContent}. Activate to reverse order.`);
+  for (const button of caseCountButtons) {
+    if (button.dataset.storyId === state.story) button.setAttribute('aria-current', 'true');
+    else button.removeAttribute('aria-current');
+  }
   for (const tab of tabs) {
     const category = tab.dataset.category ?? 'all';
     tab.setAttribute('aria-pressed', String(category === state.category));
@@ -151,6 +180,21 @@ function clearFilters() {
   store.set(DEFAULT_FILTERS);
 }
 
+function setEvidenceCountMenuOpen(open: boolean) {
+  evidenceCountMenu.hidden = !open;
+  evidenceCountToggle.setAttribute('aria-expanded', String(open));
+}
+
+function showCase(storyId: string) {
+  const selectedStory = STORIES.find((source) => source.id === storyId);
+  if (!selectedStory) throw new Error(`Unknown story "${storyId}" in evidence count menu`);
+  const sortOrder = store.get().sort;
+  setEvidenceCountMenuOpen(false);
+  store.set({ ...DEFAULT_FILTERS, story: selectedStory.id, sort: sortOrder });
+  grid.focus({ preventScroll: true });
+  grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
 store.subscribe((state) => {
   render(state);
   const query = filtersToQuery(state, window.location.search);
@@ -168,6 +212,19 @@ to.addEventListener('change', () => {
   store.set({ to: year, from: Math.min(year, store.get().from) });
 });
 sort.addEventListener('click', () => store.set({ sort: store.get().sort === 'asc' ? 'desc' : 'asc' }));
+evidenceCountToggle.addEventListener('click', () => setEvidenceCountMenuOpen(evidenceCountMenu.hidden));
+for (const button of caseCountButtons) {
+  button.addEventListener('click', () => {
+    const storyId = button.dataset.storyId;
+    if (!storyId) throw new Error('Evidence count button is missing its story id');
+    showCase(storyId);
+  });
+}
+document.addEventListener('click', (event) => {
+  if (event.target instanceof Node && !evidenceCountWrap.contains(event.target)) {
+    setEvidenceCountMenuOpen(false);
+  }
+});
 for (const tab of tabs) {
   tab.addEventListener('click', () => {
     const category = tab.dataset.category;
@@ -180,6 +237,7 @@ required<HTMLButtonElement>('#clear').addEventListener('click', clearFilters);
 window.addEventListener('popstate', () => store.set(filtersFromQuery(window.location.search, STORIES)));
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
+    setEvidenceCountMenuOpen(false);
     clearFilters();
   } else if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey) {
     const target = event.target;

@@ -48,7 +48,7 @@ export const STORIES: Story[] = [
     title: 'The Adventure of Charles Augustus Milverton',
     publicationDate: '1904-04-01',
     collection: 'The Return of Sherlock Holmes',
-    summary: 'Holmes and Watson try to recover Lady Eva Brackwell’s letters from the notorious blackmailer Milverton.',
+    summary: 'Holmes and Watson try to recover Lady Eva Blackwell’s letters from the notorious blackmailer Milverton.',
   },
   {
     id: 'return-six-napoleons',
@@ -386,6 +386,15 @@ export const EVIDENCE: EvidenceItem[] = [
     holmesDeduction: 'His statement explains both the cyclist’s protective role and the violence at the isolated house.',
     isRedHerring: false,
   },
+  {
+    id: 'return-solitary-cyclist-inheritance',
+    storyId: 'return-solitary-cyclist',
+    title: 'Violet’s inheritance',
+    category: 'circumstantial',
+    description: 'Ralph Smith’s death made Violet heir to a large fortune; Carruthers and Woodley knew this when they sought her out.',
+    holmesDeduction: 'The inheritance explains the men’s scheme, including Woodley’s attempt to force Violet into marriage.',
+    isRedHerring: false,
+  },
 
   {
     id: 'return-priory-school-empty-room',
@@ -417,10 +426,10 @@ export const EVIDENCE: EvidenceItem[] = [
   {
     id: 'return-priory-school-pony-tracks',
     storyId: 'return-priory-school',
-    title: 'The pony’s hoofprints',
+    title: 'The false cow tracks',
     category: 'physical',
-    description: 'Hoofprints appear alongside the bicycle marks on the route from the school.',
-    holmesDeduction: 'The pony’s trail helps Holmes reconstruct how the boy and teacher travelled.',
+    description: 'Hoofprints across the moor appear to be cattle tracks, but their pattern varies as if the animal walked, trotted, and galloped.',
+    holmesDeduction: 'Holmes realizes that horses wore cloven shoes to imitate cow tracks and conceal the riders’ trail; the shoes are linked to Hayes’s horses.',
     isRedHerring: false,
   },
   {
@@ -768,7 +777,7 @@ export const EVIDENCE: EvidenceItem[] = [
     category: 'circumstantial',
     description: 'A maid heard Smith say, “The professor,” followed by “it was she.”',
     holmesDeduction: 'The words indicate that a woman, not Professor Coram, attacked Smith.',
-    isRedHerring: true,
+    isRedHerring: false,
   },
   {
     id: 'return-golden-pince-nez-blindness',
@@ -839,8 +848,8 @@ export const EVIDENCE: EvidenceItem[] = [
     storyId: 'return-missing-three-quarter',
     title: 'The urgent telegram',
     category: 'physical',
-    description: 'A telegram brought Staunton news that prompted him to leave the team.',
-    holmesDeduction: 'The message explains his abrupt departure and directs attention to his personal life.',
+    description: 'Shortly after disappearing, Staunton sends Dr. Armstrong an urgent telegram: “Stand by us for God’s sake!”',
+    holmesDeduction: 'The word “us” suggests that Staunton is with someone else, leading Holmes to his gravely ill secret wife.',
     isRedHerring: false,
   },
   {

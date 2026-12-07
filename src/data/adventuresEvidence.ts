@@ -434,7 +434,7 @@ export const EVIDENCE: EvidenceItem[] = [
     category: 'circumstantial',
     title: 'Pips addressed to the Lone Star’s captain',
     description: 'Holmes seals five pips in an envelope addressed to Captain James Calhoun of the Lone Star.',
-    holmesDeduction: 'He identifies Calhoun as the gang’s leader and uses their own warning token to signal that he is being pursued.',
+    holmesDeduction: 'Holmes sends the pips as a warning, but the Lone Star is lost before they reach the captain; the story does not establish Calhoun as the gang’s leader.',
     isRedHerring: false,
   },
   {
@@ -571,7 +571,7 @@ export const EVIDENCE: EvidenceItem[] = [
     category: 'circumstantial',
     title: 'Ryder admits stealing the gem',
     description: 'Ryder tells Holmes that he took the carbuncle and tried to conceal it in a goose.',
-    holmesDeduction: 'His account explains how the stone passed through several birds before reaching Baker.',
+    holmesDeduction: 'Ryder hid the stone in one goose; after it escaped into the flock, it entered the market supply chain and ultimately reached Baker.',
     isRedHerring: false,
   },
   {
@@ -781,7 +781,7 @@ export const EVIDENCE: EvidenceItem[] = [
     category: 'circumstantial',
     title: 'Mary’s secret meeting with Burnwell',
     description: 'Mary does not tell Holder that she met Burnwell at the window before the coronet was taken.',
-    holmesDeduction: 'Holmes infers that she told her lover about the coronet and later fled with him.',
+    holmesDeduction: 'Holmes reconstructs that Mary handed the coronet to Burnwell at the window; Arthur followed, fought him in the snow, and recovered the damaged coronet.',
     isRedHerring: false,
   },
   {
@@ -854,7 +854,7 @@ export const EVIDENCE: EvidenceItem[] = [
     category: 'circumstantial',
     title: 'A man watches the house from the road',
     description: 'Violet notices a man outside who appears to be watching the Copper Beeches.',
-    holmesDeduction: 'He is connected to Alice’s confinement, not a supernatural presence.',
+    holmesDeduction: 'He is Fowler, Alice’s fiancé, watching for a chance to help her escape.',
     isRedHerring: false,
   },
   {

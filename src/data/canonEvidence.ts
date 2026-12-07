@@ -114,7 +114,7 @@ export const EVIDENCE: EvidenceItem[] = [
   {
     id: 'musgrave-mere', storyId: 'musgrave', category: 'physical', title: 'The bag in the mere',
     description: 'A bag recovered from the water contains tarnished metal and discoloured stones.',
-    holmesDeduction: 'The supposed debris is the damaged crown and jewels hidden under the house.',
+    holmesDeduction: 'Holmes identifies the bent metalwork and dull stones as the battered Crown of England; Rachel threw it into the mere after Brunton retrieved it from the hidden chamber.',
     isRedHerring: false,
   },
   {
@@ -161,8 +161,14 @@ export const EVIDENCE: EvidenceItem[] = [
   },
   {
     id: 'hound-footprints', storyId: 'hound', category: 'physical', title: "Sir Charles's footprints",
-    description: 'The footprints in the yew alley change before the spot where Sir Charles dies.',
-    holmesDeduction: 'The change suggests he ran in fear rather than walking on tiptoe.',
+    description: 'After Sir Charles pauses at the moor-gate, his footprints change to toe-first marks along the rest of the yew alley.',
+    holmesDeduction: 'Holmes rejects the inquest’s tiptoe theory: Sir Charles ran in terror from the hound and collapsed at the end of the alley.',
+    isRedHerring: false,
+  },
+  {
+    id: 'hound-pawprint', storyId: 'hound', category: 'physical', title: 'The hound’s fresh pawprint',
+    description: 'Dr. Mortimer finds fresh footprints of a gigantic hound near Sir Charles’s body, which Barrymore had missed.',
+    holmesDeduction: 'The print establishes that a real animal was at the scene; it is material evidence, not proof of a supernatural beast.',
     isRedHerring: false,
   },
   {
@@ -193,6 +199,18 @@ export const EVIDENCE: EvidenceItem[] = [
     id: 'hound-siblings', storyId: 'hound', category: 'circumstantial', title: 'The supposed siblings',
     description: 'Stapleton presents Beryl as his sister, though she is actually his wife.',
     holmesDeduction: 'The deception helps him manipulate Sir Henry while concealing his own interests.',
+    isRedHerring: false,
+  },
+  {
+    id: 'hound-laura-appointment', storyId: 'hound', category: 'circumstantial', title: 'Laura Lyons’s appointment',
+    description: 'Laura writes to meet Sir Charles at the moor-gate at ten on the night he dies; Stapleton persuades her not to attend.',
+    holmesDeduction: 'Stapleton uses Laura’s letter to lure Sir Charles to the gate, then keeps her away so she cannot witness the attack.',
+    isRedHerring: false,
+  },
+  {
+    id: 'hound-heart-condition', storyId: 'hound', category: 'circumstantial', title: 'Sir Charles’s diseased heart',
+    description: 'Medical testimony records long-standing heart disease and no physical injury on Sir Charles’s body.',
+    holmesDeduction: 'The hound’s terrifying attack caused a fatal heart collapse rather than a bite or other wound.',
     isRedHerring: false,
   },
   {
@@ -238,15 +256,15 @@ export const EVIDENCE: EvidenceItem[] = [
     isRedHerring: false,
   },
   {
-    id: 'devil-root', storyId: 'devils-foot', category: 'spiritual', title: "The devil's-foot name",
-    description: 'The exotic root bears a devilish name, adding a supernatural colour to the Cornish mystery.',
-    holmesDeduction: 'Its frightening name is not proof of demonic possession; the story identifies a material poison.',
-    isRedHerring: true,
+    id: 'devil-root', storyId: 'devils-foot', category: 'physical', title: 'The stolen devil’s-foot powder',
+    description: 'Sterndale identifies the lamp residue as Radix pedis diaboli, a poison from his African collection that Tregennis stole.',
+    holmesDeduction: 'The powder is a material toxin; its name does not indicate supernatural agency.',
+    isRedHerring: false,
   },
   {
-    id: 'devil-fear', storyId: 'devils-foot', category: 'spiritual', title: 'A seemingly unearthly terror',
-    description: 'The victims’ expressions and sudden affliction make the unexplained deaths seem otherworldly.',
-    holmesDeduction: 'The apparent supernatural terror has a chemical cause; possession is an interpretation, not an established local belief in the story.',
-    isRedHerring: true,
+    id: 'devil-experiment', storyId: 'devils-foot', category: 'physical', title: 'Holmes tests the lamp residue',
+    description: 'Holmes heats a trace of the powder and experiences the same terrifying effects before Watson rescues him.',
+    holmesDeduction: 'The experiment reproduces the victims’ symptoms and establishes the poisonous fumes as their cause.',
+    isRedHerring: false,
   },
 ];

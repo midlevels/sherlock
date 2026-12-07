@@ -198,6 +198,15 @@ export const EVIDENCE: EvidenceItem[] = [
     holmesDeduction: 'The reply gives Holmes the opportunity to identify and confront the recipient of the stolen material.',
     isRedHerring: false,
   },
+  {
+    id: 'lastbow-bruce-walter-confession',
+    storyId: 'lastbow-bruce-partington-plans',
+    category: 'circumstantial',
+    title: 'Colonel Walter’s confession',
+    description: 'Walter admits stealing the plans for Oberstein; he says Oberstein killed West, put his body on a passing train, and planted seven sheets while keeping the three essential ones.',
+    holmesDeduction: 'The confession identifies the insider, explains West’s presence on the train, and resolves why the most important sheets remained missing.',
+    isRedHerring: false,
+  },
 
   {
     id: 'lastbow-red-lodger',
@@ -248,9 +257,9 @@ export const EVIDENCE: EvidenceItem[] = [
     id: 'lastbow-red-gennaro',
     storyId: 'lastbow-red-circle',
     category: 'circumstantial',
-    title: 'The lodger is Gennaro Lucca',
-    description: 'The missing lodger is identified as Gennaro Lucca, an Italian-American whose wife is searching for him.',
-    holmesDeduction: 'His identity connects the coded messages to the couple’s attempt to evade Gorgiano.',
+    title: 'The hidden lodger is Emilia Lucca',
+    description: 'The hidden lodger is Emilia Lucca, who replaced the original male lodger and is hiding from Gorgiano; Gennaro is her husband.',
+    holmesDeduction: 'Emilia’s identity explains the coded messages and why Gennaro is searching for her.',
     isRedHerring: false,
   },
   {
@@ -340,8 +349,8 @@ export const EVIDENCE: EvidenceItem[] = [
     storyId: 'lastbow-lady-frances-carfax',
     category: 'physical',
     title: 'Lady Frances inside the coffin',
-    description: 'Holmes opens the coffin at the funeral and finds Lady Frances alive, with cotton wool soaked in chloroform around her head.',
-    holmesDeduction: 'The kidnappers are using the coffin to remove her secretly; Holmes and Watson revive her in time.',
+    description: 'At the Shlessingers’ house, before the coffin leaves for burial, Holmes finds Lady Frances alive inside with cotton wool soaked in chloroform around her head.',
+    holmesDeduction: 'The kidnappers concealed her with Rose Spender’s body; Holmes and Watson revive her before she suffocates.',
     isRedHerring: false,
   },
 

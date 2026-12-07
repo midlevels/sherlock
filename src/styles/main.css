@@ -100,29 +100,44 @@ select { background: transparent; color: var(--ink); border: 0; min-width: 0; }
 .clear-button { border: 0; background: transparent; color: var(--green); font-size: 9px; font-weight: bold; letter-spacing: .1em; white-space: nowrap; }
 .clear-button span { font-size: 15px; margin-left: 4px; }
 .evidence-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
-.evidence-card { background: var(--card); border: 1px solid var(--line); padding: 23px 24px 18px; display: flex; flex-direction: column; min-width: 0; }
-.card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-.card-index { color: #9da196; font-size: 9px; }
-.badge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 8px; font-size: 9px; font-weight: bold; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+.evidence-card {
+  --file-paper: #f3ead4;
+  --file-ink: #342d24;
+  --file-muted: #665844;
+  --file-rule: #c4b391;
+  --file-accent: #764333;
+  position: relative;
+  background: linear-gradient(135deg, #faf4e5, var(--file-paper));
+  border: 1px solid #b5a17d;
+  box-shadow: 0 2px 5px rgb(68 48 26 / 10%);
+  color: var(--file-ink);
+  padding: 25px 26px 20px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.evidence-card::before { content: ''; position: absolute; inset: 6px; border: 1px solid var(--file-rule); opacity: .6; pointer-events: none; }
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 3px double var(--file-rule); }
+.card-index { color: var(--file-accent); font-size: 9px; }
+.badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 7px; border: 1px solid currentColor; font-size: 9px; font-weight: bold; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
 .badge span { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
-.badge--physical { color: var(--green); background: var(--green-bg); }
-.badge--circumstantial { color: var(--ochre); background: var(--ochre-bg); }
-.badge--spiritual { color: var(--purple); background: var(--purple-bg); }
-.evidence-card h3 { font-size: 25px; line-height: 1.15; letter-spacing: -.03em; margin: 24px 0 12px; }
-.card-source { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; color: var(--muted); font-size: 11px; line-height: 1.4; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
-.card-source a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
-.card-source a:hover { color: var(--green); text-decoration-color: currentColor; }
-.card-source a > span:first-child { color: var(--green); }
-.card-source time { color: var(--green); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.card-source time::before { content: ' / '; color: var(--line); margin-right: 4px; }
+.badge--physical { color: #405c45; background: #e4e9d8; }
+.badge--circumstantial { color: #735728; background: #eee3c5; }
+.badge--spiritual { color: #665067; background: #eadfe6; }
+.evidence-card h3 { font-size: 26px; line-height: 1.15; letter-spacing: -.02em; margin: 22px 0 12px; }
+.card-source { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; color: var(--file-muted); font: italic 12px/1.5 Georgia, 'Times New Roman', serif; padding-bottom: 17px; border-bottom: 1px solid var(--file-rule); }
+.card-source a { color: inherit; text-decoration-color: var(--file-rule); text-underline-offset: 3px; }
+.card-source a:hover { color: var(--file-accent); text-decoration-color: currentColor; }
+.card-source a > span:first-child { color: var(--file-accent); }
+.card-source time { color: var(--file-accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.card-source time::before { content: ' / '; color: var(--file-rule); margin-right: 4px; }
 .card-detail { padding-top: 19px; }
-.card-detail > span { color: #92978d; font-size: 9px; }
-.card-detail p { font-size: 12px; line-height: 1.7; color: #62685d; margin-top: 8px; }
-.deduction > span { color: var(--green); }
-.deduction p { color: var(--ink); }
-.card-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 27px; color: #b1b5ab; font-size: 9px; }
-.card-bottom > span:last-child { color: #a6b5a1; font-size: 15px; }
-.red-herring { color: var(--accent); }
+.card-detail > span { color: var(--file-muted); font-size: 9px; }
+.evidence-card .card-detail p { font: 14px/1.6 Georgia, 'Times New Roman', serif; color: var(--file-ink); margin-top: 8px; }
+.deduction > span { color: var(--file-accent); }
+.card-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 27px; color: var(--file-muted); font-size: 9px; }
+.card-bottom > span:last-child { color: var(--file-accent); font-size: 15px; }
+.red-herring { color: var(--file-accent); }
 .empty-state { grid-column: 1 / -1; padding: 60px 20px; text-align: center; border: 1px solid var(--line); background: var(--card); }
 .empty-state > span { font-size: 10px; letter-spacing: .12em; font-weight: bold; color: var(--green); }
 .empty-state h3 { font-size: 36px; margin: 15px 0; }
@@ -172,7 +187,10 @@ footer p { font-size: 11px; color: var(--muted); line-height: 1.7; margin-top: 1
 }
 @media (prefers-color-scheme: dark) {
   :root { color-scheme: dark; --paper: #1c211e; --card: #242a25; --ink: #edeee5; --muted: #a9b0a3; --line: #465047; --accent: #e59878; --green: #acc9aa; --green-bg: #344a38; --ochre: #dfc587; --ochre-bg: #4a4230; --purple: #d3b8d5; --purple-bg: #493d4b; background: var(--paper); color: var(--ink); }
-  .intro-copy > p, .intro-aside p, .card-detail p { color: #bac2b5; }
-  .deduction p { color: var(--ink); }
+  .intro-copy > p, .intro-aside p { color: #bac2b5; }
+  .evidence-card { --file-paper: #30291f; --file-ink: #f0e5d0; --file-muted: #cbb99c; --file-rule: #79684e; --file-accent: #e2b79a; background: linear-gradient(135deg, #3c3327, var(--file-paper)); border-color: #897456; }
+  .badge--physical { color: #c4d5b9; background: #394536; }
+  .badge--circumstantial { color: #e6d09e; background: #4b402d; }
+  .badge--spiritual { color: #dfc5d6; background: #493944; }
   .seal { border-color: #708a70; outline-color: #465c49; }
 }

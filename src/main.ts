@@ -52,6 +52,7 @@ app.innerHTML = `
           <div class="eyebrow"><span class="eyebrow-dot"></span> THE CASE FILES <span class="eyebrow-rule"></span> 01—58</div>
           <h1 id="page-title">The Evidence<br><em>Index.</em></h1>
           <p>Fair warning: 100% spoilers herein.</p><p>Every detail tells a story. Explore the clues, curious circumstances, and lingering legends across Conan Doyle’s 56 short stories and two novels: <em>The Hound of the Baskervilles</em> and <em>The Valley of Fear</em>.</p>
+        <p>&mdash;Dr John Watson</p>
         </div>
         <div class="intro-aside" aria-hidden="true">
           <div class="seal"><span>THE ART OF</span><strong>Observation</strong><span>EST. 1892</span></div>

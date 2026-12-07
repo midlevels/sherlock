@@ -169,7 +169,7 @@ function render(state: FilterState) {
       <div class="card-source"><a href="${gutenbergLinkFor(source.id, source.collection)}" target="_blank" rel="noreferrer">${escapeHtml(source.title)} <span aria-hidden="true">↗</span><span class="sr-only"> — Project Gutenberg story text, opens in a new tab</span></a><time datetime="${source.publicationDate}">${dateFormatter.format(new Date(`${source.publicationDate}T00:00:00Z`))}</time></div>
       <div class="card-detail"><span>THE OBSERVATION</span><p>${escapeHtml(evidence.description)}</p></div>
       <div class="card-detail deduction"><span>HOLMES’S DEDUCTION</span><p>${escapeHtml(evidence.holmesDeduction)}</p></div>
-      <div class="card-bottom">${evidence.isRedHerring ? '<span class="red-herring">↗ &nbsp; RED HERRING</span>' : '<span>CASE FILE / INDEXED</span>'}<span aria-hidden="true">✳</span></div>
+      <div class="card-bottom">${evidence.isRedHerring ? '<span class="red-herring">↗ &nbsp; RED HERRING</span>' : '<span>CASE FILE / INDEXED</span>'}<span aria-hidden="true">&#x269C;&#xFE0E;</span></div>
     </article>`).join('') : `
       <div class="empty-state"><span>NO. 00 / NO MATCHES</span><h3>No clues found.</h3><p>Try a different search or widen your filters. The answer may be hiding elsewhere.</p><button type="button" id="empty-clear">Clear all filters <span>↗</span></button></div>`;
   const emptyClear = document.querySelector<HTMLButtonElement>('#empty-clear');

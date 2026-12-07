@@ -136,8 +136,7 @@ select { background: transparent; color: var(--ink); border: 0; min-width: 0; }
 .evidence-card .card-detail p { font: 14px/1.6 Georgia, 'Times New Roman', serif; color: var(--file-ink); margin-top: 8px; }
 .deduction > span { color: var(--file-accent); }
 .card-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 27px; color: var(--file-muted); font-size: 9px; }
-.hat-ornament { width: 42px; height: 42px; flex: none; fill: var(--file-accent); opacity: .5; }
-.hat-seams { fill: none; stroke: var(--file-paper); stroke-width: 7; stroke-linecap: round; }
+.sherlock-profile { width: 42px; height: 42px; flex: none; fill: var(--file-accent); opacity: .5; }
 .red-herring { color: var(--file-accent); }
 .empty-state { grid-column: 1 / -1; padding: 60px 20px; text-align: center; border: 1px solid var(--line); background: var(--card); }
 .empty-state > span { font-size: 10px; letter-spacing: .12em; font-weight: bold; color: var(--green); }

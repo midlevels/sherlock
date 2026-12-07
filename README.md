@@ -2,6 +2,8 @@
 
 A static, vanilla TypeScript catalogue of evidence from the 56 Sherlock Holmes short stories and *The Hound of the Baskervilles*. The entries contain spoilers.
 
+[View it live](https://midlevels.github.io/sherlock/)
+
 ## Run locally
 
 Use Node.js 22.12+, 24, or 26+, then run:

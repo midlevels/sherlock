@@ -530,6 +530,15 @@ export const EVIDENCE: EvidenceItem[] = [
     isRedHerring: false,
   },
   {
+    id: 'adv-carbuncle-horner-no-stone',
+    storyId: 'adv-blue-carbuncle',
+    category: 'negative',
+    title: 'The carbuncle is not on Horner',
+    description: 'After Horner is arrested, the missing stone is found neither on him nor in his rooms.',
+    holmesDeduction: 'The absence of the carbuncle leaves the accusation unproved; Holmes follows the goose’s trail and identifies Ryder as the thief.',
+    isRedHerring: false,
+  },
+  {
     id: 'adv-carbuncle-goose',
     storyId: 'adv-blue-carbuncle',
     category: 'physical',

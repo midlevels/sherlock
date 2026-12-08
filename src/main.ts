@@ -93,6 +93,7 @@ app.innerHTML = `
               <button type="button" class="category-tab" data-category="physical">Physical <span data-count="physical"></span></button>
               <button type="button" class="category-tab" data-category="circumstantial">Circumstantial <span data-count="circumstantial"></span></button>
               <button type="button" class="category-tab" data-category="spiritual">Spiritual <span data-count="spiritual"></span></button>
+              <button type="button" class="category-tab" data-category="negative">Negative <span data-count="negative"></span></button>
             </div>
             <div class="year-controls">
               <span>YEAR</span>
@@ -162,7 +163,7 @@ function render(state: FilterState) {
       countElement.textContent = String(available[key]);
     }
   }
-  count.textContent = `${summary.total} ${summary.total === 1 ? 'piece' : 'pieces'} of evidence found · ${summary.physical} physical · ${summary.circumstantial} circumstantial · ${summary.spiritual} spiritual`;
+  count.textContent = `${summary.total} ${summary.total === 1 ? 'piece' : 'pieces'} of evidence found · ${summary.physical} physical · ${summary.circumstantial} circumstantial · ${summary.spiritual} spiritual · ${summary.negative} negative`;
   grid.innerHTML = results.length ? results.map(({ evidence, story: source }, index) => `
     <article class="evidence-card">
       <div class="card-top"><span class="card-index">EVIDENCE / ${String(index + 1).padStart(2, '0')}</span><span class="badge badge--${evidence.category}"><span></span>${evidence.category}</span></div>
@@ -257,7 +258,7 @@ document.addEventListener('click', (event) => {
 for (const tab of tabs) {
   tab.addEventListener('click', () => {
     const category = tab.dataset.category;
-    if (category === 'all' || category === 'physical' || category === 'circumstantial' || category === 'spiritual') {
+    if (category === 'all' || category === 'physical' || category === 'circumstantial' || category === 'spiritual' || category === 'negative') {
       store.set({ category });
     }
   });

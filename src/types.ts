@@ -1,4 +1,4 @@
-export type EvidenceCategory = 'physical' | 'circumstantial' | 'spiritual';
+export type EvidenceCategory = 'physical' | 'circumstantial' | 'spiritual' | 'negative';
 
 export interface Story {
   id: string;

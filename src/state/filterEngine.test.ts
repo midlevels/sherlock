@@ -12,7 +12,7 @@ describe('evidence filtering', () => {
       ...DEFAULT_FILTERS, story: 'musgrave', category: 'physical', q: 'peg', from: 1893, to: 1893,
     });
     expect(results.map(({ evidence }) => evidence.id)).toEqual(['musgrave-peg', 'musgrave-cord']);
-    expect(countEvidence(results)).toEqual({ total: 2, physical: 2, circumstantial: 0, spiritual: 0 });
+    expect(countEvidence(results)).toEqual({ total: 2, physical: 2, circumstantial: 0, spiritual: 0, negative: 0 });
     expect(filterEvidence(EVIDENCE, STORIES, {
       ...DEFAULT_FILTERS, story: 'musgrave', category: 'physical', from: 1900,
     })).toEqual([]);
@@ -33,7 +33,7 @@ describe('evidence filtering', () => {
     expect(filterEvidence(EVIDENCE, STORIES, { ...DEFAULT_FILTERS, q: 'ROYAL CROWN' })
       .map(({ evidence }) => evidence.id)).toContain('musgrave-trust');
     expect(countEvidence(filterEvidence(EVIDENCE, STORIES, { ...DEFAULT_FILTERS, q: 'no such clue' })))
-      .toEqual({ total: 0, physical: 0, circumstantial: 0, spiritual: 0 });
+      .toEqual({ total: 0, physical: 0, circumstantial: 0, spiritual: 0, negative: 0 });
   });
 
   it('rejects broken story references rather than silently dropping evidence', () => {
@@ -44,7 +44,7 @@ describe('evidence filtering', () => {
 
 describe('shareable filter state', () => {
   it('round-trips all filters and preserves unrelated query parameters', () => {
-    const state = { ...DEFAULT_FILTERS, story: 'hound', category: 'spiritual' as const, sort: 'desc' as const, q: 'hound & moor', from: 1900, to: 1905 };
+    const state = { ...DEFAULT_FILTERS, story: 'hound', category: 'negative' as const, sort: 'desc' as const, q: 'hound & moor', from: 1900, to: 1905 };
     const query = filtersToQuery(state, '?ref=archive&story=old');
     expect(new URLSearchParams(query).get('ref')).toBe('archive');
     expect(filtersFromQuery(query, STORIES)).toEqual(state);
@@ -127,23 +127,43 @@ describe('canonical dataset', () => {
       .toBe('1927-03-01');
   });
 
+  it('filters negative clues while preserving multiple categories per story', () => {
+    const negative = filterEvidence(EVIDENCE, STORIES, { ...DEFAULT_FILTERS, category: 'negative' });
+    expect(new Set(negative.map(({ evidence }) => evidence.id))).toEqual(new Set([
+      'memoirs-silver-blaze-silent-dog',
+      'band-rope',
+      'adv-carbuncle-horner-no-stone',
+      'return-norwood-builder-no-third-footprints',
+      'return-golden-pince-nez-no-footprints',
+    ]));
+    expect(countEvidence(negative)).toEqual({
+      total: 5, physical: 0, circumstantial: 0, spiritual: 0, negative: 5,
+    });
+    const silverBlazeCategories = new Set(
+      EVIDENCE.filter((item) => item.storyId === 'memoirs-silver-blaze').map((item) => item.category),
+    );
+    expect(silverBlazeCategories).toContain('negative');
+    expect(silverBlazeCategories.size).toBeGreaterThan(1);
+    expect(filtersFromQuery('?category=negative', STORIES).category).toBe('negative');
+  });
+
   it('has unique entries and 8–12 clues spanning all categories for each story', () => {
     expect(new Set(STORIES.map((story) => story.id)).size).toBe(STORIES.length);
     expect(new Set(EVIDENCE.map((item) => item.id)).size).toBe(EVIDENCE.length);
     const storyIds = new Set(STORIES.map((story) => story.id));
     expect(EVIDENCE.every((item) => storyIds.has(item.storyId))).toBe(true);
-    expect(EVIDENCE).toHaveLength(485);
+    expect(EVIDENCE).toHaveLength(488);
     for (const story of STORIES) {
       const entries = EVIDENCE.filter((item) => item.storyId === story.id);
       expect(entries.length).toBeGreaterThanOrEqual(8);
       expect(entries.length).toBeLessThanOrEqual(12);
       expect(entries.every((item) =>
-        ['physical', 'circumstantial', 'spiritual'].includes(item.category))).toBe(true);
+        ['physical', 'circumstantial', 'spiritual', 'negative'].includes(item.category))).toBe(true);
     }
     expect(STORIES.map((story) => story.publicationDate).sort()[0]).toBe('1891-07-01');
     expect(STORIES.map((story) => story.publicationDate).sort().at(-1)).toBe('1927-03-01');
     expect(new Set(EVIDENCE.map((item) => item.category)))
-      .toEqual(new Set(['physical', 'circumstantial', 'spiritual']));
+      .toEqual(new Set(['physical', 'circumstantial', 'spiritual', 'negative']));
   });
 });
 

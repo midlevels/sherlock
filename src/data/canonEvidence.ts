@@ -34,7 +34,7 @@ export const STORIES: Story[] = [
 
 export const EVIDENCE: EvidenceItem[] = [
   {
-    id: 'band-rope', storyId: 'speckled-band', category: 'physical', title: 'The dummy bell-rope',
+    id: 'band-rope', storyId: 'speckled-band', category: 'negative', title: 'The dummy bell-rope',
     description: 'A bell-pull hangs beside the bed, but is fastened to a hook rather than connected to a bell.',
     holmesDeduction: 'Its purpose is not to summon a servant; it offers a route down from the ventilator.',
     isRedHerring: false,

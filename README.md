@@ -19,7 +19,7 @@ The catalogue includes all 56 short stories and both *The Hound of the Baskervil
 
 ## Editorial notes
 
-“Spiritual” is an interpretive category for ritual, folklore, and supernatural appearances; it does not assert that a supernatural explanation is true. Red-herring tags identify misleading leads, not necessarily deliberate hoaxes.
+“Spiritual” is an interpretive category for ritual, folklore, and supernatural appearances; it does not assert that a supernatural explanation is true. “Negative” evidence records an informative absence or non-event, such as a watchdog’s silence. Red-herring tags identify misleading leads, not necessarily deliberate hoaxes.
 
 Dates use the first day of the publication month as a sorting convention, not a verified day of publication. *The Hound of the Baskervilles* is indexed by the final serial month, April 1902; the serialization began in August 1901 and the first book edition was published in March 1902. *The Valley of Fear* is indexed by its first serial month, September 1914; its first book edition was published in February 1915. *The Cardboard Box* is dated to its first magazine publication, January 1893, rather than its later collection. The peg Holmes whittles in *The Musgrave Ritual* is not described as brass. Entries distinguish textual details from interpretive associations.
 

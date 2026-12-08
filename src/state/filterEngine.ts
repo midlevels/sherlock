@@ -26,7 +26,7 @@ export const DEFAULT_FILTERS: FilterState = {
   from: MIN_PUBLICATION_YEAR, to: MAX_PUBLICATION_YEAR,
 };
 
-const categories: EvidenceCategory[] = ['physical', 'circumstantial', 'spiritual'];
+const categories: EvidenceCategory[] = ['physical', 'circumstantial', 'spiritual', 'negative'];
 
 function validYear(value: string | null, fallback: number): number {
   if (!value || !/^\d{4}$/.test(value)) return fallback;
@@ -89,7 +89,7 @@ export function filterEvidence(
 }
 
 export function countEvidence(results: EvidenceResult[]): SummaryCounts {
-  const counts: SummaryCounts = { total: results.length, physical: 0, circumstantial: 0, spiritual: 0 };
+  const counts: SummaryCounts = { total: results.length, physical: 0, circumstantial: 0, spiritual: 0, negative: 0 };
   for (const { evidence } of results) counts[evidence.category]++;
   return counts;
 }

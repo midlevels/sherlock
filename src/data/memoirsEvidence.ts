@@ -87,7 +87,7 @@ export const EVIDENCE: EvidenceItem[] = [
   {
     id: 'memoirs-silver-blaze-silent-dog',
     storyId: 'memoirs-silver-blaze',
-    category: 'circumstantial',
+    category: 'negative',
     title: 'The stable dog stays quiet',
     description: 'The watchdog raises no alarm during the night the horse is taken.',
     holmesDeduction: 'The person who entered was familiar to the dog, pointing away from a stranger.',

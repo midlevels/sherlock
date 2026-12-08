@@ -232,6 +232,15 @@ export const EVIDENCE: EvidenceItem[] = [
     isRedHerring: false,
   },
   {
+    id: 'return-norwood-builder-no-third-footprints',
+    storyId: 'return-norwood-builder',
+    title: 'No third set of footprints',
+    category: 'negative',
+    description: 'The carpet shows the marks of McFarlane and Oldacre, but no tracks from a third person.',
+    holmesDeduction: 'The absence of another visitor undermines the supposed outside attacker and fits Oldacre’s staged crime.',
+    isRedHerring: false,
+  },
+  {
     id: 'return-norwood-builder-oldacre-revenge',
     storyId: 'return-norwood-builder',
     title: 'Oldacre’s revenge plot',
@@ -768,6 +777,15 @@ export const EVIDENCE: EvidenceItem[] = [
     category: 'physical',
     description: 'A golden pince-nez with broken black silk cords was found at the scene of Willoughby Smith’s murder.',
     holmesDeduction: 'The strength of the lenses shows that their owner was extremely short-sighted.',
+    isRedHerring: false,
+  },
+  {
+    id: 'return-golden-pince-nez-no-footprints',
+    storyId: 'return-golden-pince-nez',
+    title: 'No distinct footprints on the lawn',
+    category: 'negative',
+    description: 'The grass is trodden where someone crossed it, but there is no clear footprint to identify the visitor’s shoe or size.',
+    holmesDeduction: 'With no usable trail to identify the visitor, Holmes relies on the abandoned pince-nez to infer an extremely short-sighted wearer.',
     isRedHerring: false,
   },
   {

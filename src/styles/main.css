@@ -124,6 +124,7 @@ select { background: transparent; color: var(--ink); border: 0; min-width: 0; }
 .badge--physical { color: #405c45; background: #e4e9d8; }
 .badge--circumstantial { color: #735728; background: #eee3c5; }
 .badge--spiritual { color: #665067; background: #eadfe6; }
+.badge--negative { color: #5b536a; background: #e9e3ed; }
 .evidence-card h3 { font-size: 26px; line-height: 1.15; letter-spacing: -.02em; margin: 22px 0 12px; }
 .card-source { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; color: var(--file-muted); font: italic 12px/1.5 Georgia, 'Times New Roman', serif; padding-bottom: 17px; border-bottom: 1px solid var(--file-rule); }
 .card-source a { color: inherit; text-decoration-color: var(--file-rule); text-underline-offset: 3px; }
@@ -195,5 +196,6 @@ footer p { font-size: 11px; color: var(--muted); line-height: 1.7; margin-top: 1
   .badge--physical { color: #c4d5b9; background: #394536; }
   .badge--circumstantial { color: #e6d09e; background: #4b402d; }
   .badge--spiritual { color: #dfc5d6; background: #493944; }
+  .badge--negative { color: #d3c4df; background: #403747; }
   .seal { border-color: #708a70; outline-color: #465c49; }
 }

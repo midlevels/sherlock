@@ -134,6 +134,9 @@ select { background: transparent; color: var(--ink); border: 0; min-width: 0; }
 .card-detail { padding-top: 19px; }
 .card-detail > span { color: var(--file-muted); font-size: 9px; }
 .evidence-card .card-detail p { font: 14px/1.6 Georgia, 'Times New Roman', serif; color: var(--file-ink); margin-top: 8px; }
+.deduction-reveal { display: block; width: 100%; margin-top: 8px; padding: 0; border: 0; background: transparent; color: var(--file-ink); font: 14px/1.6 Georgia, 'Times New Roman', serif; text-align: left; }
+.deduction-reveal[aria-expanded="false"] { cursor: pointer; }
+.deduction-reveal[aria-expanded="false"] .deduction-copy { filter: blur(5px); user-select: none; }
 .deduction > span { color: var(--file-accent); }
 .card-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 27px; color: var(--file-muted); font-size: 9px; }
 .sherlock-profile { width: 42px; height: 42px; flex: none; fill: var(--file-accent); opacity: .5; }

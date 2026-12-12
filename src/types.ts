@@ -16,4 +16,9 @@ export interface EvidenceItem {
   description: string;
   holmesDeduction: string;
   isRedHerring: boolean;
+  context: {
+    before: string;
+    sentence: string;
+    after: string;
+  };
 }

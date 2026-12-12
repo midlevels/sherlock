@@ -61,6 +61,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Garcia is found dead on Oxshott Common with his head crushed by repeated heavy blows.',
     holmesDeduction: 'The violent attack establishes that his disappearance from Wisteria Lodge was a murder, not a harmless departure.',
     isRedHerring: false,
+    context: {
+      before: "“Great excitement was caused in Esher and the neighbouring district when it was learned late last night that an arrest had been effected in connection with the Oxshott murder.",
+      sentence: "It will be remembered that Mr. Garcia, of Wisteria Lodge, was found dead on Oxshott Common, his body showing signs of extreme violence, and that on the same night his servant and his cook fled, which appeared to show their participation in the crime.",
+      after: "It was suggested, but never proved, that the deceased gentleman may have had valuables in the house, and that their abstraction was the motive of the crime.",
+    },
   },
   {
     id: 'lastbow-wisteria-letter',
@@ -70,6 +75,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A letter from Scott Eccles, arranging his visit to Wisteria Lodge, is found on Garcia.',
     holmesDeduction: 'The letter connects Eccles’s visit to Garcia and helps explain why the Spaniard brought him to the house.',
     isRedHerring: false,
+    context: {
+      before: "You don’t mean—you don’t mean that I am suspected?”",
+      sentence: "“A letter of yours was found in the dead man’s pocket, and we know by it that you had planned to pass last night at his house.”",
+      after: "“So I did.”",
+    },
   },
   {
     id: 'lastbow-wisteria-note',
@@ -79,15 +89,25 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A note delivered during dinner reads, “Green open, white shut,” gives directions through a house, and ends “Godspeed. D.”',
     holmesDeduction: 'Holmes reads the colours as a signal and the directions as instructions for a clandestine meeting.',
     isRedHerring: false,
+    context: {
+      before: "“Our own colours, green and white.",
+      sentence: "Green open, white shut.",
+      after: "Main stair, first corridor, seventh right, green baize.",
+    },
   },
   {
     id: 'lastbow-wisteria-footprint',
     storyId: 'lastbow-wisteria-lodge',
-    category: 'physical',
-    title: 'The number-twelve footprint',
-    description: 'Holmes finds a large shoeprint in the grass below the window where a face had been seen.',
-    holmesDeduction: 'The mark supports the constable’s account of a visitor at the window, not a supernatural apparition.',
+    category: 'negative',
+    title: 'No footsteps at Oxshott Common',
+    description: 'Gregson reports that Garcia was found after a violent assault, with no footsteps or other clue to the criminals.',
+    holmesDeduction: 'The absence of footsteps leaves no track to identify or follow Garcia’s attackers.',
     isRedHerring: false,
+    context: {
+      before: "It was a most furious assault.",
+      sentence: "There are no footsteps nor any clue to the criminals.”",
+      after: "“Robbed?”",
+    },
   },
   {
     id: 'lastbow-wisteria-strange-remains',
@@ -97,6 +117,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The kitchen contains a shrunken, figure-like object, a slaughtered white cock, blood, and charred animal bones.',
     holmesDeduction: 'The remains indicate unusual household practices, but the examined bones are animal, not human.',
     isRedHerring: false,
+    context: {
+      before: "Any other point, Watson?”",
+      sentence: "“The torn bird, the pail of blood, the charred bones, all the mystery of that weird kitchen?”",
+      after: "Holmes smiled as he turned up an entry in his note-book.",
+    },
   },
   {
     id: 'lastbow-wisteria-eccles-visit',
@@ -106,6 +131,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Garcia, a new acquaintance, quickly befriends Eccles and invites him to stay at Wisteria Lodge.',
     holmesDeduction: 'Holmes infers that Garcia wanted an English witness who could later support an alibi.',
     isRedHerring: false,
+    context: {
+      before: "It was the former who forced the pace.",
+      sentence: "He called upon Eccles at the other end of London on the very day after he first met him, and he kept in close touch with him until he got him down to Esher.",
+      after: "Now, what did he want with Eccles?",
+    },
   },
   {
     id: 'lastbow-wisteria-empty-house',
@@ -115,6 +145,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'When police reach the lodge, Garcia’s companions and servants have all disappeared.',
     holmesDeduction: 'Their coordinated absence suggests the household was involved in a plan and fled after it failed.',
     isRedHerring: false,
+    context: {
+      before: "He had gone with the rest.",
+      sentence: "The foreign host, the foreign footman, the foreign cook, all had vanished in the night!",
+      after: "That was the end of my visit to Wisteria Lodge.”",
+    },
   },
   {
     id: 'lastbow-wisteria-devil',
@@ -124,6 +159,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The frightened constable Walters says the enormous, strange-looking face he saw might have been the devil.',
     holmesDeduction: 'Walters’s supernatural interpretation reflects his fear; the footprint points to a human visitor.',
     isRedHerring: true,
+    context: {
+      before: "“If I didn’t know you were a good man, Walters, I should put a black mark against you for this.",
+      sentence: "If it were the devil himself a constable on duty should never thank God that he could not lay his hands upon him.",
+      after: "I suppose the whole thing is not a vision and a touch of nerves?”",
+    },
   },
 
   {
@@ -134,6 +174,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'All ten sheets of the secret Bruce-Partington submarine plans are stolen; seven are found on West, while the three most essential remain missing.',
     holmesDeduction: 'The theft is a serious breach of national security, and the missing sheets are the plans’ most important parts.',
     isRedHerring: false,
+    context: {
+      before: "We have not.",
+      sentence: "Ten papers were taken from Woolwich.",
+      after: "There were seven in the pocket of Cadogan West.",
+    },
   },
   {
     id: 'lastbow-bruce-west-body',
@@ -143,6 +188,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Arthur Cadogan West is found beside the track near Aldgate with his head badly crushed.',
     holmesDeduction: 'The position and injuries indicate that his body came from a train rather than being carried down from the street.',
     isRedHerring: false,
+    context: {
+      before: "Continue.”",
+      sentence: "“The trains which traverse the lines of rail beside which the body was found are those which run from west to east, some being purely Metropolitan, and some from Willesden and outlying junctions.",
+      after: "It can be stated for certain that this young man, when he met his death, was travelling in this direction at some late hour of the night, but at what point he entered the train it is impossible to state.”",
+    },
   },
   {
     id: 'lastbow-bruce-no-ticket',
@@ -152,6 +202,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'West has no Underground ticket in his pockets.',
     holmesDeduction: 'The missing ticket complicates the theory that he simply boarded a train with the stolen plans.',
     isRedHerring: false,
+    context: {
+      before: "“His ticket, of course, would show that.”",
+      sentence: "“There was no ticket in his pockets.”",
+      after: "“No ticket!",
+    },
   },
   {
     id: 'lastbow-bruce-three-sheets',
@@ -161,6 +216,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Seven of the ten stolen sheets are found in West’s pocket; the three most essential sheets are not.',
     holmesDeduction: 'The papers make West appear to be the thief, but Holmes questions why he would take only the less essential sheets.',
     isRedHerring: true,
+    context: {
+      before: "Ten papers were taken from Woolwich.",
+      sentence: "There were seven in the pocket of Cadogan West.",
+      after: "The three most essential are gone—stolen, vanished.",
+    },
   },
   {
     id: 'lastbow-bruce-keys',
@@ -170,6 +230,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The plans are kept in a guarded government office with access limited to a small number of key-holders.',
     holmesDeduction: 'The theft points toward someone with legitimate access rather than an ordinary break-in.',
     isRedHerring: false,
+    context: {
+      before: "Every effort has been made to keep the secret.",
+      sentence: "The plans, which are exceedingly intricate, comprising some thirty separate patents, each essential to the working of the whole, are kept in an elaborate safe in a confidential office adjoining the arsenal, with burglar-proof doors and windows.",
+      after: "Under no conceivable circumstances were the plans to be taken from the office.",
+    },
   },
   {
     id: 'lastbow-bruce-violet',
@@ -179,6 +244,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'His fiancée, Violet Westbury, last sees West leave Woolwich suddenly in the fog; she reports no quarrel or motive.',
     holmesDeduction: 'His unexplained departure needs to be reconciled with the evidence that he was not simply escaping with the plans.',
     isRedHerring: false,
+    context: {
+      before: "“He left Woolwich suddenly on Monday night.",
+      sentence: "Was last seen by his fiancée, Miss Violet Westbury, whom he left abruptly in the fog about 7:30 that evening.",
+      after: "There was no quarrel between them and she can give no motive for his action.",
+    },
   },
   {
     id: 'lastbow-bruce-oberstein',
@@ -188,6 +258,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes identifies Hugo Oberstein as a suspected foreign agent who was in London when the plans disappeared.',
     holmesDeduction: 'Oberstein’s presence gives Holmes a concrete route from the stolen plans to their intended buyer.',
     isRedHerring: false,
+    context: {
+      before: "“Yes, that was it.",
+      sentence: "Mr. Hugo Oberstein, of 13, Caulfield Gardens, had become my objective.",
+      after: "I began my operations at Gloucester Road Station, where a very helpful official walked with me along the track and allowed me to satisfy myself not only that the back-stair windows of Caulfield Gardens open on the line but the even more essential fact that, owing to the intersection of one of the larger railways, the Underground trains are frequently held motionless for some minutes at that very spot.”",
+    },
   },
   {
     id: 'lastbow-bruce-correspondence',
@@ -197,6 +272,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes uses a brief, coded notice in the agony columns to correspond with Oberstein.',
     holmesDeduction: 'The reply gives Holmes the opportunity to identify and confront the recipient of the stolen material.',
     isRedHerring: false,
+    context: {
+      before: "What’s this?",
+      sentence: "Record of a series of messages in the advertisements of a paper.",
+      after: "Daily Telegraph agony column by the print and paper.",
+    },
   },
   {
     id: 'lastbow-bruce-walter-confession',
@@ -206,6 +286,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Walter admits stealing the plans for Oberstein; he says Oberstein killed West, put his body on a passing train, and planted seven sheets while keeping the three essential ones.',
     holmesDeduction: 'The confession identifies the insider, explains West’s presence on the train, and resolves why the most important sheets remained missing.',
     isRedHerring: false,
+    context: {
+      before: "I did the rest.",
+      sentence: "I confess it.",
+      after: "It was just as you say.",
+    },
   },
 
   {
@@ -216,6 +301,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Mrs. Warren’s new lodger remains shut in his room, pays for his stay, and is never seen by the household.',
     holmesDeduction: 'The secrecy suggests that the lodger is hiding from someone rather than simply avoiding company.',
     isRedHerring: false,
+    context: {
+      before: "Thank you, Watson—the matches!",
+      sentence: "You are uneasy, as I understand, because your new lodger remains in his rooms and you cannot see him.",
+      after: "Why, bless you, Mrs. Warren, if I were your lodger you often would not see me for weeks on end.”",
+    },
   },
   {
     id: 'lastbow-red-uneasy-landlady',
@@ -225,6 +315,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Mrs. Warren reports that the lodger moves restlessly about his room and frightens her by never appearing.',
     holmesDeduction: 'Holmes initially treats the matter as a private lodger’s odd habits, but the pattern prompts closer attention.',
     isRedHerring: false,
+    context: {
+      before: "Lodgers often have them.",
+      sentence: "Also, that he was to be left entirely to himself and never, upon any excuse, to be disturbed.”",
+      after: "“Nothing wonderful in that, surely?”",
+    },
   },
   {
     id: 'lastbow-red-newspaper-code',
@@ -234,6 +329,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Short notices in the newspaper correspond to the unusual signals being used at the lodger’s room.',
     holmesDeduction: 'Holmes recognizes that the notices form a private code rather than unrelated personal advertisements.',
     isRedHerring: false,
+    context: {
+      before: "There is one rather obvious line of investigation.”",
+      sentence: "He took down the great book in which, day by day, he filed the agony columns of the various London journals.",
+      after: "“Dear me!” said he, turning over the pages, “what a chorus of groans, cries, and bleatings!",
+    },
   },
   {
     id: 'lastbow-red-window-signal',
@@ -243,6 +343,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A light at the hidden lodger’s window is used to communicate with someone outside.',
     holmesDeduction: 'Holmes interprets the signal as part of the same coded exchange and follows it to the person being summoned.',
     isRedHerring: false,
+    context: {
+      before: "Wait a bit, he is coming to the window once more.”",
+      sentence: "Again we saw the dim silhouette of a crouching man and the whisk of the small flame across the window as the signals were renewed.",
+      after: "They came more rapidly than before—so rapid that it was hard to follow them.",
+    },
   },
   {
     id: 'lastbow-red-gorgiano',
@@ -252,6 +357,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A huge man is found dead in the empty room with a knife driven into his throat.',
     holmesDeduction: 'The body confirms that the hidden lodger’s danger was real and that the meeting ended in a violent struggle.',
     isRedHerring: false,
+    context: {
+      before: "In the middle of the floor of the empty room was huddled the figure of an enormous man, his clean-shaven, swarthy face grotesquely horrible in its contortion and his head encircled by a ghastly crimson halo of blood, lying in a broad wet circle upon the white woodwork.",
+      sentence: "His knees were drawn up, his hands thrown out in agony, and from the centre of his broad, brown, upturned throat there projected the white haft of a knife driven blade-deep into his body.",
+      after: "Giant as he was, the man must have gone down like a pole-axed ox before that terrific blow.",
+    },
   },
   {
     id: 'lastbow-red-gennaro',
@@ -261,6 +371,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The hidden lodger is Emilia Lucca, who replaced the original male lodger and is hiding from Gorgiano; Gennaro is her husband.',
     holmesDeduction: 'Emilia’s identity explains the coded messages and why Gennaro is searching for her.',
     isRedHerring: false,
+    context: {
+      before: "“He is my husband, Gennaro Lucca.",
+      sentence: "I am Emilia Lucca, and we are both from New York.",
+      after: "Where is Gennaro?",
+    },
   },
   {
     id: 'lastbow-red-society',
@@ -270,6 +385,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Gennaro and Emilia describe Gorgiano as a powerful member of the secretive Red Circle, pursuing them after they left it.',
     holmesDeduction: 'Their account explains why the couple hid and why Gorgiano came to the room.',
     isRedHerring: false,
+    context: {
+      before: "“What!",
+      sentence: "Gorgiano of the Red Circle?”",
+      after: "“Oh, he has a European fame, has he?",
+    },
   },
   {
     id: 'lastbow-red-confession',
@@ -279,6 +399,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Gennaro and Emilia say Gorgiano attacked Gennaro, who killed him while defending himself.',
     holmesDeduction: 'Their testimony supplies the context for the knife wound and resolves the apparent mystery of the hidden lodger.',
     isRedHerring: false,
+    context: {
+      before: "He pushed his way in, seized me in his mighty arms, hugged me in his bear’s embrace, covered me with kisses, and implored me to come away with him.",
+      sentence: "I was struggling and screaming when Gennaro entered and attacked him.",
+      after: "He struck Gennaro senseless and fled from the house which he was never more to enter.",
+    },
   },
 
   {
@@ -289,6 +414,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Lady Frances has written to her former governess every other week for years, but no letter has arrived for nearly five weeks.',
     holmesDeduction: 'The break in a dependable routine gives Holmes reason to suspect that she is unable to write freely.',
     isRedHerring: false,
+    context: {
+      before: "There is our problem.",
+      sentence: "She is a lady of precise habits, and for four years it has been her invariable custom to write every second week to Miss Dobney, her old governess, who has long retired and lives in Camberwell.",
+      after: "It is this Miss Dobney who has consulted me.",
+    },
   },
   {
     id: 'lastbow-carfax-travel',
@@ -298,6 +428,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The last letter places Lady Frances in Lausanne; hotel records then trace her to Baden.',
     holmesDeduction: 'The travel trail narrows the search and brings the Shlessingers into the case.',
     isRedHerring: false,
+    context: {
+      before: "Nearly five weeks have passed without a word.",
+      sentence: "The last letter was from the Hôtel National at Lausanne.",
+      after: "Lady Frances seems to have left there and given no address.",
+    },
   },
   {
     id: 'lastbow-carfax-missionaries',
@@ -307,6 +442,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'At Baden, Lady Frances befriends Dr. and Mrs. Shlessinger, who present themselves as missionaries from South America.',
     holmesDeduction: 'Their claimed identity explains how they gained her trust, but Holmes later discovers that the doctor is an impostor.',
     isRedHerring: false,
+    context: {
+      before: "Lady Frances had stayed at the Englischer Hof for a fortnight.",
+      sentence: "While there she had made the acquaintance of a Dr. Shlessinger and his wife, a missionary from South America.",
+      after: "Like most lonely ladies, Lady Frances found her comfort and occupation in religion.",
+    },
   },
   {
     id: 'lastbow-carfax-faith',
@@ -316,6 +456,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Watson says Lady Frances found comfort in religion and was deeply affected by the missionary’s devotion and account of illness.',
     holmesDeduction: 'Her faith helps explain why she trusted the couple; it is Watson’s account of her outlook, not proof of their claims.',
     isRedHerring: false,
+    context: {
+      before: "While there she had made the acquaintance of a Dr. Shlessinger and his wife, a missionary from South America.",
+      sentence: "Like most lonely ladies, Lady Frances found her comfort and occupation in religion.",
+      after: "Dr. Shlessinger’s remarkable personality, his whole hearted devotion, and the fact that he was recovering from a disease contracted in the exercise of his apostolic duties affected her deeply.",
+    },
   },
   {
     id: 'lastbow-carfax-devine-check',
@@ -325,6 +470,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Lady Frances’s bank statement shows a £50 check to Marie Devine, cashed in Montpellier less than three weeks earlier.',
     holmesDeduction: 'The unexplained payment links the maid to the missing woman’s affairs and merits further inquiry.',
     isRedHerring: false,
+    context: {
+      before: "There is nothing to show where the check was drawn.",
+      sentence: "It was cashed at the Crédit Lyonnais at Montpellier less than three weeks ago.",
+      after: "The sum was fifty pounds.”",
+    },
   },
   {
     id: 'lastbow-carfax-pawned-jewels',
@@ -334,6 +484,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A man brings Lady Frances’s valuable pendants to a pawnbroker; later his wife brings the matching pendant.',
     holmesDeduction: 'The pawning suggests the couple have taken her valuables and are raising money while keeping her whereabouts secret.',
     isRedHerring: false,
+    context: {
+      before: "And then suddenly, after a week of helpless suspense there came a flash of light.",
+      sentence: "A silver-and-brilliant pendant of old Spanish design had been pawned at Bovington’s, in Westminster Road.",
+      after: "The pawner was a large, clean-shaven man of clerical appearance.",
+    },
   },
   {
     id: 'lastbow-carfax-nurse',
@@ -343,6 +498,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes finds the body of Rose Spender, an elderly former nurse, in a coffin at the Shlessingers’ house.',
     holmesDeduction: 'The corpse is not Lady Frances; the apparent answer to her disappearance is a misleading dead end.',
     isRedHerring: true,
+    context: {
+      before: "“Who is the dead woman?”",
+      sentence: "“Well, if you really must know, she is an old nurse of my wife’s, Rose Spender by name, whom we found in the Brixton Workhouse Infirmary.",
+      after: "We brought her round here, called in Dr. Horsom, of 13, Firbank Villas—mind you take the address, Mr. Holmes—and had her carefully tended, as Christian folk should.",
+    },
   },
   {
     id: 'lastbow-carfax-chloroform',
@@ -352,6 +512,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'At the Shlessingers’ house, before the coffin leaves for burial, Holmes finds Lady Frances alive inside with cotton wool soaked in chloroform around her head.',
     holmesDeduction: 'The kidnappers concealed her with Rose Spender’s body; Holmes and Watson revive her before she suffocates.',
     isRedHerring: false,
+    context: {
+      before: "With a united effort we tore off the coffin-lid.",
+      sentence: "As we did so there came from the inside a stupefying and overpowering smell of chloroform.",
+      after: "A body lay within, its head all wreathed in cotton-wool, which had been soaked in the narcotic.",
+    },
   },
 
   {
@@ -362,6 +527,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Mrs. Hudson says Holmes has been bedridden for three days and claims his illness began after a case in Rotherhithe.',
     holmesDeduction: 'The report establishes the apparent timeline, though Holmes is concealing the real purpose of his performance.',
     isRedHerring: false,
+    context: {
+      before: "“There is little I can tell you, sir.",
+      sentence: "He has been working at a case down at Rotherhithe, in an alley near the river, and he has brought this illness back with him.",
+      after: "He took to his bed on Wednesday afternoon and has never moved since.",
+    },
   },
   {
     id: 'lastbow-dying-appearance',
@@ -371,6 +541,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Watson sees Holmes looking wasted, feverish, and too weak to leave his bed.',
     holmesDeduction: 'The spectacle persuades Watson that Holmes is seriously ill, but it is deliberately staged.',
     isRedHerring: false,
+    context: {
+      before: "He was indeed a deplorable spectacle.",
+      sentence: "In the dim light of a foggy November day the sick room was a gloomy spot, but it was that gaunt, wasted face staring at me from the bed which sent a chill to my heart.",
+      after: "His eyes had the brightness of fever, there was a hectic flush upon either cheek, and dark crusts clung to his lips; the thin hands upon the coverlet twitched incessantly, his voice was croaking and spasmodic.",
+    },
   },
   {
     id: 'lastbow-dying-contagion',
@@ -380,6 +555,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes forbids Watson to approach him and insists that his supposed illness is highly contagious.',
     holmesDeduction: 'The warning keeps Watson from examining him closely and reinforces the false appearance of imminent death.',
     isRedHerring: true,
+    context: {
+      before: "One thing only is certain.",
+      sentence: "It is infallibly deadly, and it is horribly contagious.”",
+      after: "He spoke now with a feverish energy, the long hands twitching and jerking as he motioned me away.",
+    },
   },
   {
     id: 'lastbow-dying-ivory-box',
@@ -389,6 +569,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'An ivory box sits on the mantelpiece; Holmes insists Watson move it with sugar-tongs rather than touch it.',
     holmesDeduction: 'Holmes uses the box to provoke Culverton Smith into revealing the hidden method of infection.',
     isRedHerring: false,
+    context: {
+      before: "There is a sugar-tongs there.",
+      sentence: "Kindly raise that small ivory box with its assistance.",
+      after: "Place it here among the papers.",
+    },
   },
   {
     id: 'lastbow-dying-smith-expertise',
@@ -398,6 +583,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Culverton Smith describes himself as a student of disease and recognizes the rare illnesses Holmes names.',
     holmesDeduction: 'His unusual expertise makes him the person Holmes needs to draw out about the fatal illness.',
     isRedHerring: false,
+    context: {
+      before: "“Possibly not, my good Watson.",
+      sentence: "It may surprise you to know that the man upon earth who is best versed in this disease is not a medical man, but a planter.",
+      after: "Mr. Culverton Smith is a well-known resident of Sumatra, now visiting London.",
+    },
   },
   {
     id: 'lastbow-dying-savage',
@@ -407,6 +597,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Smith’s cousin Victor Savage died after a mysterious illness; Holmes connects the death to Smith.',
     holmesDeduction: 'The earlier death supplies the motive and precedent for Smith’s method.',
     isRedHerring: false,
+    context: {
+      before: "“Forget what?”",
+      sentence: "“Well, about Victor Savage’s death.",
+      after: "You as good as admitted just now that you had done it.",
+    },
   },
   {
     id: 'lastbow-dying-confession',
@@ -416,6 +611,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Believing Holmes is dying, Smith boasts that he caused Victor Savage’s death and explains how the ivory box infects its victim.',
     holmesDeduction: 'Smith’s own words expose the murder method and establish his guilt.',
     isRedHerring: false,
+    context: {
+      before: "There goes your last shred of evidence.",
+      sentence: "But you have the truth now, Holmes, and you can die with the knowledge that I killed you.",
+      after: "You knew too much of the fate of Victor Savage, so I have sent you to share it.",
+    },
   },
   {
     id: 'lastbow-dying-reveal',
@@ -425,6 +625,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'After Smith is detained, Holmes tells Watson that his illness was feigned to secure Smith’s confession.',
     holmesDeduction: 'The revelation corrects Watson’s mistaken belief that Holmes was near death.',
     isRedHerring: false,
+    context: {
+      before: "I heard him say at last in a dry, rasping tone.",
+      sentence: "“The best way of successfully acting a part is to be it,” said Holmes.",
+      after: "“I give you my word that for three days I have tasted neither food nor drink until you were good enough to pour me out that glass of water.",
+    },
   },
 
   {
@@ -435,6 +640,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A brown-paper parcel addressed to Miss Susan Cushing contains a cardboard box filled with coarse salt and two human ears.',
     holmesDeduction: 'The ears are real, recently cut, and preserved with salt rather than sent as a student’s anatomical prank.',
     isRedHerring: false,
+    context: {
+      before: "A cardboard box was inside, which was filled with coarse salt.",
+      sentence: "On emptying this, Miss Cushing was horrified to find two human ears, apparently quite freshly severed.",
+      after: "The box had been sent by parcel post from Belfast upon the morning before.",
+    },
   },
   {
     id: 'lastbow-cardboard-mismatched-ears',
@@ -444,6 +654,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes notes that the two ears are not a pair: one is small and pierced, while the other is larger, sunburned, and also pierced.',
     holmesDeduction: 'Their distinct features suggest that the victims were a woman and a man, not one person.',
     isRedHerring: false,
+    context: {
+      before: "“That is the problem which we have to solve,” Holmes answered, “and for my part I shall set about it by presuming that my reasoning is correct, and that a double murder has been committed.",
+      sentence: "One of these ears is a woman’s, small, finely formed, and pierced for an earring.",
+      after: "The other is a man’s, sun-burned, discoloured, and also pierced for an earring.",
+    },
   },
   {
     id: 'lastbow-cardboard-wrapper',
@@ -453,6 +668,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The brown wrapper smells of coffee, and the printed address shows signs of correction and uneven writing.',
     holmesDeduction: 'Holmes uses the wrapper’s materials and lettering to reconstruct how the sender addressed and posted the parcel.',
     isRedHerring: false,
+    context: {
+      before: "“So much for the string, then,” said Holmes, smiling, “now for the box wrapper.",
+      sentence: "Brown paper, with a distinct smell of coffee.",
+      after: "What, did you not observe it?",
+    },
   },
   {
     id: 'lastbow-cardboard-salt',
@@ -462,6 +682,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The ears show no preservative-fluid treatment and appear to have been cut with a blunt instrument; the box contains rough salt.',
     holmesDeduction: 'The preparation is inconsistent with a dissecting-room joke and supports the conclusion that the parcel is connected to a real crime.',
     isRedHerring: false,
+    context: {
+      before: "They are fresh, too.",
+      sentence: "They have been cut off with a blunt instrument, which would hardly happen if a student had done it.",
+      after: "Again, carbolic or rectified spirits would be the preservatives which would suggest themselves to the medical mind, certainly not rough salt.",
+    },
   },
   {
     id: 'lastbow-cardboard-portrait',
@@ -471,6 +696,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A photograph shows Susan’s younger sister Mary with a sailor before her marriage to Jim Browner.',
     holmesDeduction: 'The image gives Holmes a face and relationship to connect with the male ear and the parcel’s intended recipient.',
     isRedHerring: false,
+    context: {
+      before: "Those are my sisters, Sarah and Mary.”",
+      sentence: "“And here at my elbow is another portrait, taken at Liverpool, of your younger sister, in the company of a man who appears to be a steward by his uniform.",
+      after: "I observe that she was unmarried at the time.”",
+    },
   },
   {
     id: 'lastbow-cardboard-sisters',
@@ -480,6 +710,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Susan says her sister Sarah lived with the Browners, then parted from them after a quarrel with Jim.',
     holmesDeduction: 'The estrangement explains why a parcel meant for Sarah could have been addressed to Susan by mistake.',
     isRedHerring: false,
+    context: {
+      before: "“In the first place, her sister’s name was Sarah, and her address had until recently been the same, so that it was quite obvious how the mistake had occurred and for whom the packet was meant.",
+      sentence: "Then we heard of this steward, married to the third sister, and learned that he had at one time been so intimate with Miss Sarah that she had actually gone up to Liverpool to be near the Browners, but a quarrel had afterwards divided them.",
+      after: "This quarrel had put a stop to all communications for some months, so that if Browner had occasion to address a packet to Miss Sarah, he would undoubtedly have done so to her old address.",
+    },
   },
   {
     id: 'lastbow-cardboard-browner',
@@ -489,6 +724,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Shipping records place Jim Browner aboard the May Day, while his wife’s house is reported closed and she is believed to have gone south.',
     holmesDeduction: 'The timeline gives Holmes a way to test whether Browner could have reached the scene of the murders.',
     isRedHerring: false,
+    context: {
+      before: "Nothing could be more conclusive.",
+      sentence: "Mrs. Browner’s house had been closed for more than three days, and the neighbours were of opinion that she had gone south to see her relatives.",
+      after: "It had been ascertained at the shipping offices that Browner had left aboard of the May Day, and I calculate that she is due in the Thames to-morrow night.",
+    },
   },
   {
     id: 'lastbow-cardboard-confession',
@@ -498,6 +738,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Browner admits that jealousy and drink led him to kill his wife Mary and her companion Alec Fairbairn, then send the ears to Sarah.',
     holmesDeduction: 'His statement identifies the victims and explains the parcel’s intended destination and mistaken address.',
     isRedHerring: false,
+    context: {
+      before: "How often she went I don’t know, but I followed her one day, and as I broke in at the door Fairbairn got away over the back garden wall, like the cowardly skunk that he was.",
+      sentence: "I swore to my wife that I would kill her if I found her in his company again, and I led her back with me, sobbing and trembling, and as white as a piece of paper.",
+      after: "There was no trace of love between us any longer.",
+    },
   },
 
   {
@@ -508,6 +753,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Von Bork keeps a large safe hidden behind a curtain and opens it with a small key from his watch chain.',
     holmesDeduction: 'The safe is the repository for the intelligence and correspondence he has gathered in England.',
     isRedHerring: false,
+    context: {
+      before: "When this was drawn it disclosed a large, brass-bound safe.",
+      sentence: "Von Bork detached a small key from his watch chain, and after some considerable manipulation of the lock he swung open the heavy door.",
+      after: "“Look!” said he, standing clear, with a wave of his hand.",
+    },
   },
   {
     id: 'lastbow-war-spy-network',
@@ -517,6 +767,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Von Bork and Baron von Herling discuss the German agent’s years of successful espionage and his valuable sources.',
     holmesDeduction: 'Their conversation establishes Von Bork’s role and his confidence in the intelligence he has collected.',
     isRedHerring: false,
+    context: {
+      before: "From below the two glowing ends of their cigars might have been the smouldering eyes of some malignant fiend looking down in the darkness.",
+      sentence: "A remarkable man this Von Bork—a man who could hardly be matched among all the devoted agents of the Kaiser.",
+      after: "It was his talents which had first recommended him for the English mission, the most important mission of all, but since he had taken it over those talents had become more and more manifest to the half-dozen people in the world who were really in touch with the truth.",
+    },
   },
   {
     id: 'lastbow-war-outdated-codes',
@@ -526,6 +781,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Von Bork says earlier code material is obsolete because the Admiralty changed its codes after receiving an alarm.',
     holmesDeduction: 'His assumption that the new delivery will restore his successes leaves him vulnerable to Holmes’s deception.',
     isRedHerring: true,
+    context: {
+      before: "“Out of date and waste paper.",
+      sentence: "The Admiralty in some way got the alarm and every code has been changed.",
+      after: "It was a blow, Baron—the worst setback in my whole campaign.",
+    },
   },
   {
     id: 'lastbow-war-altamont',
@@ -535,6 +795,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: '“Altamont,” whom Von Bork trusts as an Irish-American agent, arrives with documents he expects to be valuable.',
     holmesDeduction: 'The identity is a disguise: Holmes has infiltrated the network and brought papers designed to mislead Von Bork.',
     isRedHerring: false,
+    context: {
+      before: "He sat down at the table and scribbled a check, which he tore from the book, but he refrained from handing it to his companion.",
+      sentence: "“After all, since we are to be on such terms, Mr. Altamont,” said he, “I don’t see why I should trust you any more than you trust me.",
+      after: "Do you understand?” he added, looking back over his shoulder at the American.",
+    },
   },
   {
     id: 'lastbow-war-holmes-wire',
@@ -544,6 +809,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Watson tells Holmes he came to Harwich after receiving a wire asking him to meet a car.',
     holmesDeduction: 'The message reunites Holmes and Watson for the operation that ends Von Bork’s espionage.',
     isRedHerring: false,
+    context: {
+      before: "“I feel twenty years younger, Holmes.",
+      sentence: "I have seldom felt so happy as when I got your wire asking me to meet you at Harwich with the car.",
+      after: "But you, Holmes—you have changed very little—save for that horrible goatee.”",
+    },
   },
   {
     id: 'lastbow-war-open-safe',
@@ -553,6 +823,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes stands at Von Bork’s open safe, examining dossiers and packing them into Von Bork’s valise while the spy is bound.',
     holmesDeduction: 'Holmes has taken the intelligence files and rendered the spy’s collection useless.',
     isRedHerring: false,
+    context: {
+      before: "Might I trouble you to open the window, for chloroform vapour does not help the palate.”",
+      sentence: "The safe was ajar, and Holmes standing in front of it was removing dossier after dossier, swiftly examining each, and then packing it neatly in Von Bork’s valise.",
+      after: "The German lay upon the sofa sleeping stertorously with a strap round his upper arms and another round his legs.",
+    },
   },
   {
     id: 'lastbow-war-detention',
@@ -562,6 +837,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Von Bork is found asleep on a sofa with straps around his arms and legs.',
     holmesDeduction: 'Holmes and Watson have neutralized him and can hand him over to the authorities.',
     isRedHerring: false,
+    context: {
+      before: "These papers are now ready, Watson.",
+      sentence: "If you will help me with our prisoner, I think that we may get started for London at once.”",
+      after: "It was no easy task to move Von Bork, for he was a strong and a desperate man.",
+    },
   },
   {
     id: 'lastbow-war-east-wind',
@@ -571,5 +851,10 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes describes the coming war as an “east wind” and calls it “God’s own wind” in a solemn reflection to Watson.',
     holmesDeduction: 'This is Holmes’s moral and providential interpretation of the coming conflict, not a supernatural cause of the espionage.',
     isRedHerring: false,
+    context: {
+      before: "As they turned to the car Holmes pointed back to the moonlit sea and shook a thoughtful head.",
+      sentence: "“There’s an east wind coming, Watson.”",
+      after: "“I think not, Holmes.",
+    },
   },
 ];

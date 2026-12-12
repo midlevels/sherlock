@@ -83,6 +83,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The celebrated horse vanishes from the King’s Pyland stable on the eve of the race.',
     holmesDeduction: 'The horse has been concealed rather than simply lost, so the search must account for someone protecting it.',
     isRedHerring: false,
+    context: {
+      before: 'How he went out to it, and his astonishment at recognising, from the white forehead which has given the favourite its name, that chance had put in his power the only horse which could beat the one upon which he had put his money.',
+      sentence: 'Then I described how his first impulse had been to lead him back to King’s Pyland, and how the devil had shown him how he could hide the horse until the race was over, and how he had led it back and concealed it at Mapleton.',
+      after: 'When I told him every detail he gave it up and thought only of saving his own skin.”',
+    },
   },
   {
     id: 'memoirs-silver-blaze-silent-dog',
@@ -92,6 +97,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The watchdog raises no alarm during the night the horse is taken.',
     holmesDeduction: 'The person who entered was familiar to the dog, pointing away from a stranger.',
     isRedHerring: false,
+    context: {
+      before: 'The Simpson incident had shown me that a dog was kept in the stables, and yet, though some one had been in and had fetched out a horse, he had not barked enough to arouse the two lads in the loft.',
+      sentence: 'Obviously the midnight visitor was some one whom the dog knew well.',
+      after: '“I was already convinced, or almost convinced, that John Straker went down to the stables in the dead of the night and took out Silver Blaze.',
+    },
   },
   {
     id: 'memoirs-silver-blaze-straker-wound',
@@ -101,6 +111,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'John Straker is found dead on the moor with a severe wound to his head.',
     holmesDeduction: 'Holmes concludes Straker tried to nick the horse’s tendon; Silver Blaze struck him with a steel-shod hoof, and the fall caused his fatal head injury.',
     isRedHerring: false,
+    context: {
+      before: 'Simpson in his flight had dropped his cravat, and Straker had picked it up—with some idea, perhaps, that he might use it in securing the horse’s leg.',
+      sentence: 'Once in the hollow, he had got behind the horse and had struck a light; but the creature frightened at the sudden glare, and with the strange instinct of animals feeling that some mischief was intended, had lashed out, and the steel shoe had struck Straker full on the forehead.',
+      after: 'He had already, in spite of the rain, taken off his overcoat in order to do his delicate task, and so, as he fell, his knife gashed his thigh.',
+    },
   },
   {
     id: 'memoirs-silver-blaze-cataract-knife',
@@ -110,6 +125,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A delicate knife, identified as a cataract instrument, is found in Straker’s hand.',
     holmesDeduction: 'It was suited to making a tiny incision on a horse, not to an ordinary fight.',
     isRedHerring: false,
+    context: {
+      before: 'Watson, this knife is surely in your line?”',
+      sentence: '“It is what we call a cataract knife,” said I.',
+      after: '“I thought so.',
+    },
   },
   {
     id: 'memoirs-silver-blaze-vesta',
@@ -119,6 +139,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes finds a half-burned wax vesta in the mud near Straker’s body.',
     holmesDeduction: 'Straker needed a small light while working on the moor at night.',
     isRedHerring: false,
+    context: {
+      before: '“What’s this?”',
+      sentence: 'It was a wax vesta half burned, which was so coated with mud that it looked at first like a little chip of wood.',
+      after: '“I cannot think how I came to overlook it,” said the Inspector, with an expression of annoyance.',
+    },
   },
   {
     id: 'memoirs-silver-blaze-simpson-cravat',
@@ -128,6 +153,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Straker’s other hand holds a red-and-black silk cravat identified as belonging to Fitzroy Simpson.',
     holmesDeduction: 'The cravat makes Simpson look like Straker’s attacker, but it does not make him the killer.',
     isRedHerring: true,
+    context: {
+      before: 'His head had been shattered by a savage blow from some heavy weapon, and he was wounded on the thigh, where there was a long, clean cut, inflicted evidently by some very sharp instrument.',
+      sentence: 'It was clear, however, that Straker had defended himself vigorously against his assailants, for in his right hand he held a small knife, which was clotted with blood up to the handle, while in his left he clasped a red and black silk cravat, which was recognised by the maid as having been worn on the preceding evening by the stranger who had visited the stables.',
+      after: '“Hunter, on recovering from his stupor, was also quite positive as to the ownership of the cravat.',
+    },
   },
   {
     id: 'memoirs-silver-blaze-lame-sheep',
@@ -137,6 +167,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Several sheep in the paddock have recently become lame.',
     holmesDeduction: 'Straker had been practising a subtle incision on sheep before attempting it on the horse.',
     isRedHerring: false,
+    context: {
+      before: '“Have you noticed anything amiss with them of late?”',
+      sentence: '“Well, sir, not of much account; but three of them have gone lame, sir.”',
+      after: 'I could see that Holmes was extremely pleased, for he chuckled and rubbed his hands together.',
+    },
   },
   {
     id: 'memoirs-silver-blaze-dress-bill',
@@ -146,6 +181,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A bill for an expensive dress is found among Straker’s effects under the name William Derbyshire.',
     holmesDeduction: 'The purchase suggests a costly private attachment and helps explain Straker’s financial motive.',
     isRedHerring: false,
+    context: {
+      before: 'My eyes fell upon the sheep, and I asked a question which, rather to my surprise, showed that my surmise was correct.',
+      sentence: '“When I returned to London I called upon the milliner, who had recognised Straker as an excellent customer of the name of Derbyshire, who had a very dashing wife, with a strong partiality for expensive dresses.',
+      after: 'I have no doubt that this woman had plunged him over head and ears in debt, and so led him into this miserable plot.”',
+    },
   },
   {
     id: 'memoirs-yellow-face-window',
@@ -155,6 +195,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Grant describes the watching face in the cottage window as an “apparition” and says it leaves him with an uncanny impression.',
     holmesDeduction: 'The ghostly language is Grant’s unsettled reading of a hidden watcher; the face belongs to a living child.',
     isRedHerring: false,
+    context: {
+      before: 'Annoyed at the churlish rebuff, I turned my back and walked home.',
+      sentence: 'All evening, though I tried to think of other things, my mind would still turn to the apparition at the window and the rudeness of the woman.',
+      after: 'I determined to say nothing about the former to my wife, for she is a nervous, highly strung woman, and I had no wish that she would share the unpleasant impression which had been produced upon myself.',
+    },
   },
   {
     id: 'memoirs-yellow-face-watchful-face',
@@ -164,6 +209,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Grant looks up and sees a face watching him from an upper window of the cottage.',
     holmesDeduction: 'The watcher is someone inside the cottage, not an unknown visitor outside the household.',
     isRedHerring: false,
+    context: {
+      before: '“Still pulling at my sleeve, she led me away from the cottage.',
+      sentence: 'As we went I glanced back, and there was that yellow livid face watching us out of the upper window.',
+      after: 'What link could there be between that creature and my wife?',
+    },
   },
   {
     id: 'memoirs-yellow-face-effie-visits',
@@ -173,6 +223,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Grant discovers that Effie has gone to the cottage and becomes distressed when he follows.',
     holmesDeduction: 'Her response links her private movements to the people hidden in the house.',
     isRedHerring: false,
+    context: {
+      before: '“It was you who told me first that the cottage was occupied.',
+      sentence: 'I should have waited for the morning, but I could not sleep for excitement, and so at last I slipped out, knowing how difficult it is to awake you.',
+      after: 'But you saw me go, and that was the beginning of my troubles.',
+    },
   },
   {
     id: 'memoirs-yellow-face-money-request',
@@ -182,6 +237,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Effie asks Grant for one hundred pounds, reminding him that he promised to help if she needed money.',
     holmesDeduction: 'The urgent sum is part of an undisclosed arrangement rather than an unexplained household expense.',
     isRedHerring: false,
+    context: {
+      before: '‘It’s all your own.’',
+      sentence: '“‘Well,’ said she, ‘I want a hundred pounds.’',
+      after: '“I was a bit staggered at this, for I had imagined it was simply a new dress or something of the kind that she was after.',
+    },
   },
   {
     id: 'memoirs-yellow-face-red-dress',
@@ -191,6 +251,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Inside the cottage, Holmes sees a little girl in a red dress and long white gloves.',
     holmesDeduction: 'The carefully covered child is the person Grant glimpsed at the window.',
     isRedHerring: false,
+    context: {
+      before: 'In the corner, stooping over a desk, there sat what appeared to be a little girl.',
+      sentence: 'Her face was turned away as we entered, but we could see that she was dressed in a red frock, and that she had long white gloves on.',
+      after: 'As she whisked round to us, I gave a cry of surprise and horror.',
+    },
   },
   {
     id: 'memoirs-yellow-face-mask',
@@ -200,6 +265,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes peels the livid, expressionless mask from behind the child’s ear, revealing Effie’s daughter from her first marriage.',
     holmesDeduction: 'The face at the window was a disguise hiding the child, not an uncanny stranger.',
     isRedHerring: false,
+    context: {
+      before: 'An instant later the mystery was explained.',
+      sentence: 'Holmes, with a laugh, passed his hand behind the child’s ear, a mask peeled off from her countenance, and there was a little coal black negress, with all her white teeth flashing in amusement at our amazed faces.',
+      after: 'I burst out laughing, out of sympathy with her merriment; but Grant Munro stood staring, with his hand clutching his throat.',
+    },
   },
   {
     id: 'memoirs-yellow-face-hebron-history',
@@ -209,6 +279,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Grant reports that Effie had married John Hebron in Atlanta and told him that her husband and child died there.',
     holmesDeduction: 'The concealed girl and Effie’s history show that the reported loss of her child was not the whole story.',
     isRedHerring: false,
+    context: {
+      before: 'Her name then was Mrs. Hebron.',
+      sentence: 'She went out to America when she was young, and lived in the town of Atlanta, where she married this Hebron, who was a lawyer with a good practice.',
+      after: 'They had one child, but the yellow fever broke out badly in the place, and both husband and child died of it.',
+    },
   },
   {
     id: 'memoirs-yellow-face-hidden-daughter',
@@ -218,6 +293,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Effie explains that the girl in the cottage is her daughter from her first marriage.',
     holmesDeduction: 'Her secrecy was meant to protect the child while she learned whether Grant would accept her.',
     isRedHerring: false,
+    context: {
+      before: 'It was a long ten minutes before Grant Munro broke the silence, and when his answer came it was one of which I love to think.',
+      sentence: 'He lifted the little child, kissed her, and then, still carrying her, he held his other hand out to his wife and turned towards the door.',
+      after: '“We can talk it over more comfortably at home,” said he.',
+    },
   },
   {
     id: 'memoirs-stock-brokers-clerk-mawson-offer',
@@ -227,6 +307,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Pycroft has accepted a clerkship at Mawson & Williams shortly before Arthur Pinner approaches him.',
     holmesDeduction: 'Pycroft’s existing appointment gives the recruiter a way to lure him away from the firm before the theft.',
     isRedHerring: false,
+    context: {
+      before: 'I had worn out my boots paddling up office stairs, and I seemed just as far from getting a billet as ever.',
+      sentence: '“At last I saw a vacancy at Mawson & Williams’, the great stockbroking firm in Lombard Street.',
+      after: 'I daresay E.C. is not much in your line, but I can tell you that this is about the richest house in London.',
+    },
   },
   {
     id: 'memoirs-stock-brokers-clerk-high-salary',
@@ -236,6 +321,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Pinner offers Pycroft a high salary to join the Franco-Midland Hardware Company.',
     holmesDeduction: 'The attractive offer is bait to keep Pycroft out of London while the scheme proceeds.',
     isRedHerring: false,
+    context: {
+      before: 'You have a bit of paper beside you there.',
+      sentence: 'Kindly write upon it “I am perfectly willing to act as business manager to the Franco-Midland Hardware Company, Limited, at a minimum salary of £500.”’',
+      after: '“I did as he asked, and he put the paper in his pocket.',
+    },
   },
   {
     id: 'memoirs-stock-brokers-clerk-birmingham-office',
@@ -245,6 +335,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The company’s Birmingham premises provide no convincing signs of a functioning hardware business.',
     holmesDeduction: 'The supposed branch is a façade, not a workplace that needs a clerk.',
     isRedHerring: false,
+    context: {
+      before: 'Come up with me, and we will talk the matter over.’',
+      sentence: '“I followed him to the top of a very lofty stair, and there, right under the slates, were a couple of empty, dusty little rooms, uncarpeted and uncurtained, into which he led me.',
+      after: 'I had thought of a great office with shining tables and rows of clerks, such as I was used to, and I daresay I stared rather straight at the two deal chairs and one little table, which, with a ledger and a waste paper basket, made up the whole furniture.',
+    },
   },
   {
     id: 'memoirs-stock-brokers-clerk-paris-directory',
@@ -254,6 +349,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Pycroft is given a Paris directory and told to mark the hardware dealers and their addresses.',
     holmesDeduction: 'The pointless clerical task keeps him occupied and away from his real employer.',
     isRedHerring: false,
+    context: {
+      before: '“For answer, he took a big red book out of a drawer.',
+      sentence: '“‘This is a directory of Paris,’ said he, ‘with the trades after the names of the people.',
+      after: 'I want you to take it home with you, and to mark off all the hardware sellers, with their addresses.',
+    },
   },
   {
     id: 'memoirs-stock-brokers-clerk-pinner-twin',
@@ -263,6 +363,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Pycroft meets a man in Birmingham who presents himself as Harry Pinner, Arthur’s brother, and looks just like him.',
     holmesDeduction: 'The same man is playing both brothers to make the invented company appear established.',
     isRedHerring: false,
+    context: {
+      before: 'The glint of the gold in each case caught my eye, you see.',
+      sentence: 'When I put that with the voice and figure being the same, and only those things altered which might be changed by a razor or a wig, I could not doubt that it was the same man.',
+      after: 'Of course you expect two brothers to be alike, but not that they should have the same tooth stuffed in the same way.',
+    },
   },
   {
     id: 'memoirs-stock-brokers-clerk-pinner-distress',
@@ -272,6 +377,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'After reading the report of the Mawson robbery, Pinner becomes agitated and attempts to take his own life.',
     holmesDeduction: 'His reaction ties him to the theft and shows that Pycroft’s isolation has served its purpose.',
     isRedHerring: false,
+    context: {
+      before: 'At the single table sat the man whom we had seen in the street, with his evening paper spread out in front of him, and as he looked up at us it seemed to me that I had never looked upon a face which bore such marks of grief, and of something beyond grief—of a horror such as comes to few men in a lifetime.',
+      sentence: 'His brow glistened with perspiration, his cheeks were of the dull, dead white of a fish’s belly, and his eyes were wild and staring.',
+      after: 'He looked at his clerk as though he failed to recognise him, and I could see by the astonishment depicted upon our conductor’s face that this was by no means the usual appearance of his employer.',
+    },
   },
   {
     id: 'memoirs-stock-brokers-clerk-news-report',
@@ -281,6 +391,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A newspaper reports an attempted robbery at Mawson & Williams; Beddington is caught with the securities, and the murdered man in the safe is the night watchman.',
     holmesDeduction: 'The report explains why the impostors needed Pycroft safely away from the firm.',
     isRedHerring: false,
+    context: {
+      before: '“A desperate attempt at robbery, culminating in the death of one man and the capture of the criminal, occurred this afternoon in the City.',
+      sentence: 'For some time back Mawson & Williams, the famous financial house, have been the guardians of securities which amount in the aggregate to a sum of considerably over a million sterling.',
+      after: 'So conscious was the manager of the responsibility which devolved upon him in consequence of the great interests at stake that safes of the very latest construction have been employed, and an armed watchman has been left day and night in the building.',
+    },
   },
   {
     id: 'memoirs-stock-brokers-clerk-writing-sample',
@@ -290,6 +405,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Pinner asks Pycroft to leave Mawson expecting his arrival rather than formally resigning from the firm.',
     holmesDeduction: 'Keeping Pycroft’s name active at Mawson gives the impostor a reason to obtain a sample of his writing.',
     isRedHerring: false,
+    context: {
+      before: 'And now if we pass on to the second point we find that each throws light upon the other.',
+      sentence: 'That point is the request made by Pinner that you should not resign your place, but should leave the manager of this important business in the full expectation that a Mr. Hall Pycroft, whom he had never seen, was about to enter the office upon the Monday morning.”',
+      after: '“My God!” cried our client, “what a blind beetle I have been!”',
+    },
   },
   {
     id: 'memoirs-gloria-scott-hudson-arrival',
@@ -299,6 +419,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The former sailor Hudson turns up at Victor Trevor’s home and is recognized by Trevor’s father.',
     holmesDeduction: 'The recognition links Hudson to a past that Trevor’s father has tried to keep secret.',
     isRedHerring: false,
+    context: {
+      before: 'On the very day, however, before I left, an incident occurred which proved in the sequel to be of importance.',
+      sentence: '“We were sitting out upon the lawn on garden chairs, the three of us, basking in the sun and admiring the view across the Broads, when a maid came out to say that there was a man at the door who wanted to see Mr. Trevor.',
+      after: '“‘What is his name?’ asked my host.',
+    },
   },
   {
     id: 'memoirs-gloria-scott-fathers-fear',
@@ -308,6 +433,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'After Hudson appears, Trevor’s father becomes visibly anxious and unusually submissive toward him.',
     holmesDeduction: 'Hudson has leverage over the older Trevor, rather than being an ordinary former acquaintance.',
     isRedHerring: false,
+    context: {
+      before: 'He’ll be as glad to see me as you were, I daresay.”',
+      sentence: '“‘“You’re not going away in an unkind spirit, Hudson, I hope,” said my father, with a tameness which made my blood boil.',
+      after: '“‘“I’ve not had my ’pology,” said he sulkily, glancing in my direction.',
+    },
   },
   {
     id: 'memoirs-gloria-scott-encoded-note',
@@ -317,6 +447,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A note speaks of London game, a head-keeper named Hudson, fly-paper, and a hen-pheasant.',
     holmesDeduction: 'The odd wording conceals a message assembled by taking selected words in sequence.',
     isRedHerring: false,
+    context: {
+      before: '“The supply of game for London is going steadily up,” it ran.',
+      sentence: '“Head-keeper Hudson, we believe, has been now told to receive all orders for fly-paper and for preservation of your hen-pheasant’s life.”',
+      after: 'As I glanced up from reading this enigmatical message, I saw Holmes chuckling at the expression upon my face.',
+    },
   },
   {
     id: 'memoirs-gloria-scott-cipher-pattern',
@@ -326,6 +461,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The note’s ordinary filler words sit between the words that carry its real message.',
     holmesDeduction: 'The irregular phrasing is deliberate padding around a prearranged cipher.',
     isRedHerring: false,
+    context: {
+      before: 'You see that he has begun by writing “The ... game ... is,” and so on.',
+      sentence: 'Afterwards he had, to fulfill the prearranged cipher, to fill in any two words in each space.',
+      after: 'He would naturally use the first words which came to his mind, and if there were so many which referred to sport among them, you may be tolerably sure that he is either an ardent shot or interested in breeding.',
+    },
   },
   {
     id: 'memoirs-gloria-scott-letter-effect',
@@ -335,6 +475,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Trevor’s father reads the note and is overcome by shock; his condition worsens soon afterward.',
     holmesDeduction: 'The hidden warning concerns the danger Hudson poses to him.',
     isRedHerring: false,
+    context: {
+      before: '“I have some papers here,” said my friend Sherlock Holmes, as we sat one winter’s night on either side of the fire, “which I really think, Watson, that it would be worth your while to glance over.',
+      sentence: 'These are the documents in the extraordinary case of the Gloria Scott, and this is the message which struck Justice of the Peace Trevor dead with horror when he read it.”',
+      after: 'He had picked from a drawer a little tarnished cylinder, and, undoing the tape, he handed me a short note scrawled upon a half-sheet of slate-grey paper.',
+    },
   },
   {
     id: 'memoirs-gloria-scott-papers',
@@ -344,6 +489,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Victor finds his father’s papers, including an account that explains the coded message.',
     holmesDeduction: 'The papers identify the secret behind Hudson’s influence and the father’s fear.',
     isRedHerring: false,
+    context: {
+      before: 'If there were a hidden meaning in it, I was confident that I could pluck it forth.',
+      sentence: 'For an hour I sat pondering over it in the gloom, until at last a weeping maid brought in a lamp, and close at her heels came my friend Trevor, pale but composed, with these very papers which lie upon my knee held in his grasp.',
+      after: 'He sat down opposite to me, drew the lamp to the edge of the table, and handed me a short note scribbled, as you see, upon a single sheet of grey paper.',
+    },
   },
   {
     id: 'memoirs-gloria-scott-ship-account',
@@ -353,6 +503,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The papers recount a mutiny aboard the convict ship Gloria Scott and the survivors’ escape.',
     holmesDeduction: 'The account places Trevor’s father and Hudson together in the event they both feared would be exposed.',
     isRedHerring: false,
+    context: {
+      before: 'Next day we were picked up by the brig Hotspur, bound for Australia, whose captain found no difficulty in believing that we were the survivors of a passenger ship which had foundered.',
+      sentence: 'The transport ship Gloria Scott was set down by the Admiralty as being lost at sea, and no word has ever leaked out as to her true fate.',
+      after: 'After an excellent voyage the Hotspur landed us at Sydney, where Evans and I changed our names and made our way to the diggings, where, among the crowds who were gathered from all nations, we had no difficulty in losing our former identities.',
+    },
   },
   {
     id: 'memoirs-gloria-scott-assumed-name',
@@ -362,6 +517,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Trevor’s account reveals that his father had lived under another name after his escape.',
     holmesDeduction: 'The hidden identity explains why Hudson’s knowledge gave him power over the family.',
     isRedHerring: false,
+    context: {
+      before: '“‘I did so, and found my other neighbour to be a young fellow in much the same position as myself, whose crime had been forgery.',
+      sentence: 'His name was Evans, but he afterwards changed it, like myself, and he is now a rich and prosperous man in the south of England.',
+      after: 'He was ready enough to join the conspiracy, as the only means of saving ourselves, and before we had crossed the Bay there were only two of the prisoners who were not in the secret.',
+    },
   },
   {
     id: 'memoirs-gloria-scott-cipher-decoding',
@@ -371,6 +531,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Taking every third word, starting with the first, the note reads: “The game is up. Hudson has told all. Fly for your life.”',
     holmesDeduction: 'The cipher warns Trevor’s father that exposure is imminent.',
     isRedHerring: false,
+    context: {
+      before: 'Then I tried alternate words, but neither ‘The of for’ nor ‘supply game London’ promised to throw any light upon it.',
+      sentence: 'And then in an instant the key of the riddle was in my hands, and I saw that every third word, beginning with the first, would give a message which might well drive old Trevor to despair.',
+      after: '“It was short and terse, the warning, as I now read it to my companion:',
+    },
   },
   {
     id: 'memoirs-reigate-squire-acton-burglary',
@@ -380,6 +545,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The library is ransacked, and the missing items include a volume of Pope’s Homer, candlesticks, a letter-weight, a barometer, and twine.',
     holmesDeduction: 'The unusual assortment makes the burglary curious, especially once a second break-in and Kirwan’s murder follow.',
     isRedHerring: false,
+    context: {
+      before: 'The thieves ransacked the library and got very little for their pains.',
+      sentence: 'The whole place was turned upside down, drawers burst open, and presses ransacked, with the result that an odd volume of Pope’s ‘Homer,’ two plated candlesticks, an ivory letter-weight, a small oak barometer, and a ball of twine are all that have vanished.”',
+      after: '“What an extraordinary assortment!”',
+    },
   },
   {
     id: 'memoirs-reigate-squire-kirwan-body',
@@ -389,6 +559,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The Cunningham coachman William Kirwan is found shot on the estate.',
     holmesDeduction: 'His death is part of the effort to silence someone who discovered the household’s crime.',
     isRedHerring: false,
+    context: {
+      before: '“Yes, sir.',
+      sentence: 'But he was off like a deer after the shot that killed poor William Kirwan was fired.',
+      after: 'Mr. Cunningham saw him from the bedroom window, and Mr. Alec Cunningham saw him from the back passage.',
+    },
   },
   {
     id: 'memoirs-reigate-squire-torn-note',
@@ -398,6 +573,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A fragment of a note is recovered in connection with Kirwan’s death; it refers to a late meeting at the east gate.',
     holmesDeduction: 'The fragment helps reconstruct a note used to lure Kirwan into a trap.',
     isRedHerring: false,
+    context: {
+      before: 'Look at this!”',
+      sentence: 'He took a small piece of torn paper from a note-book and spread it out upon his knee.',
+      after: '“This was found between the finger and thumb of the dead man.',
+    },
   },
   {
     id: 'memoirs-reigate-squire-matched-writing',
@@ -407,6 +587,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes compares the writing on the note with a sample obtained from Cunningham.',
     holmesDeduction: 'The handwriting comparison connects the family to the invitation that brought Kirwan to the gate.',
     isRedHerring: false,
+    context: {
+      before: 'There were twenty-three other deductions which would be of more interest to experts than to you.',
+      sentence: 'They all tend to deepen the impression upon my mind that the Cunninghams, father and son, had written this letter.',
+      after: '“Having got so far, my next step was, of course, to examine into the details of the crime, and to see how far they would help us.',
+    },
   },
   {
     id: 'memoirs-reigate-squire-family-account',
@@ -416,6 +601,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Father and son describe seeing a supposed burglar at the house, but their accounts do not fit the evidence.',
     holmesDeduction: 'Their inconsistent story is an attempt to explain away the coachman’s murder.',
     isRedHerring: false,
+    context: {
+      before: 'But he was off like a deer after the shot that killed poor William Kirwan was fired.',
+      sentence: 'Mr. Cunningham saw him from the bedroom window, and Mr. Alec Cunningham saw him from the back passage.',
+      after: 'It was quarter to twelve when the alarm broke out.',
+    },
   },
   {
     id: 'memoirs-reigate-squire-william-followed-them',
@@ -425,6 +615,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Cunningham later admits that Kirwan had secretly followed the two masters during their raid on Acton’s.',
     holmesDeduction: 'Kirwan could identify the burglars, giving them a reason to lure him away and kill him.',
     isRedHerring: false,
+    context: {
+      before: 'When Cunningham saw that the case against him was so strong he lost all heart and made a clean breast of everything.',
+      sentence: 'It seems that William had secretly followed his two masters on the night when they made their raid upon Mr. Acton’s, and having thus got them into his power, proceeded, under threats of exposure, to levy blackmail upon them.',
+      after: 'Mr. Alec, however, was a dangerous man to play games of that sort with.',
+    },
   },
   {
     id: 'memoirs-reigate-squire-alec-resistance',
@@ -434,6 +629,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'When the evidence closes in, Alec is ready to use his revolver rather than submit.',
     holmesDeduction: 'His violent resistance is consistent with someone desperate to prevent the truth from being established.',
     isRedHerring: false,
+    context: {
+      before: '“I had a little talk with old Cunningham afterwards as to the motive of the crime.',
+      sentence: 'He was tractable enough, though his son was a perfect demon, ready to blow out his own or anybody else’s brains if he could have got to his revolver.',
+      after: 'When Cunningham saw that the case against him was so strong he lost all heart and made a clean breast of everything.',
+    },
   },
   {
     id: 'memoirs-reigate-squire-lawsuit',
@@ -443,6 +643,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Acton has for years claimed a share of the Cunningham estate, and the dispute has consumed both households’ resources.',
     holmesDeduction: 'The feud gives the Cunninghams a reason to target Acton’s property, though the lawsuit alone does not identify the killer.',
     isRedHerring: false,
+    context: {
+      before: '“Well, they ought to be, but they’ve had a lawsuit for some years which has sucked the blood out of both of them, I fancy.',
+      sentence: 'Old Acton has some claim on half Cunningham’s estate, and the lawyers have been at it with both hands.”',
+      after: '“If it’s a local villain there should not be much difficulty in running him down,” said Holmes with a yawn.',
+    },
   },
   {
     id: 'memoirs-crooked-man-locked-room',
@@ -452,6 +657,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Colonel Barclay is found dead in a room whose door is locked and whose key is missing.',
     holmesDeduction: 'The apparent impossibility is explained by an exit through the window and the key being taken away.',
     isRedHerring: false,
+    context: {
+      before: 'The servants deny having seen it before, but among the numerous curiosities in the house it is possible that it may have been overlooked.',
+      sentence: 'Nothing else of importance was discovered in the room by the police, save the inexplicable fact that neither upon Mrs. Barclay’s person nor upon that of the victim nor in any part of the room was the missing key to be found.',
+      after: 'The door had eventually to be opened by a locksmith from Aldershot.',
+    },
   },
   {
     id: 'memoirs-crooked-man-nancy-faints',
@@ -461,6 +671,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Nancy Barclay is found unconscious near her husband’s body, with no evidence that she physically attacked him.',
     holmesDeduction: 'Her collapse follows a sudden shock, rather than proving that she killed the colonel.',
     isRedHerring: false,
+    context: {
+      before: '“And then?”',
+      sentence: '“Then Nancy fainted, and I caught up the key of the door from her hand, intending to unlock it and get help.',
+      after: 'But as I was doing it it seemed to me better to leave it alone and get away, for the thing might look black against me, and any way my secret would be out if I were taken.',
+    },
   },
   {
     id: 'memoirs-crooked-man-missing-key',
@@ -470,6 +685,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The key is neither on the inside of the locked door nor anywhere in the room.',
     holmesDeduction: 'The visitor who escaped through the window carried the key away.',
     isRedHerring: false,
+    context: {
+      before: 'But here an unexpected and singular difficulty presented itself.',
+      sentence: 'The key was not in the inner side of the door, nor could he find it anywhere in the room.',
+      after: 'He went out again, therefore, through the window, and having obtained the help of a policeman and of a medical man, he returned.',
+    },
   },
   {
     id: 'memoirs-crooked-man-animal-tracks',
@@ -479,6 +699,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes finds a series of tiny, long-nailed footprints on a sheet of blotting paper.',
     holmesDeduction: 'A small, long-bodied animal had moved about the room and climbed the curtain.',
     isRedHerring: false,
+    context: {
+      before: '“What do you make of that?” he asked.',
+      sentence: 'The paper was covered with the tracings of the footmarks of some small animal.',
+      after: 'It had five well-marked footpads, an indication of long nails, and the whole print might be nearly as large as a dessert-spoon.',
+    },
   },
   {
     id: 'memoirs-crooked-man-mongoose',
@@ -488,6 +713,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Henry Wood identifies the animal as his trained mongoose, Teddy, which had escaped from its box.',
     holmesDeduction: 'The animal accounts for the unusual tracks and how Wood’s presence in the room went unnoticed.',
     isRedHerring: false,
+    context: {
+      before: '“Snake-catcher is what I call them, and Teddy is amazing quick on cobras.',
+      sentence: 'I have one here without the fangs, and Teddy catches it every night to please the folk in the canteen.',
+      after: '“Any other point, sir?”',
+    },
   },
   {
     id: 'memoirs-crooked-man-dropped-stick',
@@ -497,6 +727,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Henry Wood says he deliberately pocketed the key to keep his identity secret, then dropped his stick while chasing Teddy.',
     holmesDeduction: 'His account explains why the key was missing and why the stick was left behind; the two events were separate.',
     isRedHerring: false,
+    context: {
+      before: 'But as I was doing it it seemed to me better to leave it alone and get away, for the thing might look black against me, and any way my secret would be out if I were taken.',
+      sentence: 'In my haste I thrust the key into my pocket, and dropped my stick while I was chasing Teddy, who had run up the curtain.',
+      after: 'When I got him into his box, from which he had slipped, I was off as fast as I could run.”',
+    },
   },
   {
     id: 'memoirs-crooked-man-henry-wood',
@@ -506,6 +741,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes traces the stranger who met Nancy to lodgings nearby and identifies him as Henry Wood.',
     holmesDeduction: 'Wood’s return gives Nancy and the colonel a reason for the sudden confrontation.',
     isRedHerring: false,
+    context: {
+      before: 'I spent a day in the search, and by evening—this very evening, Watson—I had run him down.',
+      sentence: 'The man’s name is Henry Wood, and he lives in lodgings in this same street in which the ladies met him.',
+      after: 'He has only been five days in the place.',
+    },
   },
   {
     id: 'memoirs-crooked-man-barclay-past',
@@ -515,6 +755,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Wood recounts that Barclay had betrayed him during their service in India, leaving him a prisoner and presumed dead.',
     holmesDeduction: 'The revelation explains the bitterness between the former soldiers and the colonel’s shock at seeing Wood again.',
     isRedHerring: false,
+    context: {
+      before: 'Even my wish for revenge would not make me do that.',
+      sentence: 'I had rather that Nancy and my old pals should think of Harry Wood as having died with a straight back, than see him living and crawling with a stick like a chimpanzee.',
+      after: 'They never doubted that I was dead, and I meant that they never should.',
+    },
   },
   {
     id: 'memoirs-crooked-man-club',
@@ -524,6 +769,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A jagged wound marks the back of Barclay’s head; a hard, carved club with a bone handle lies nearby.',
     holmesDeduction: 'The club suggests a fatal assault, but the inquest finds apoplexy, making it a misleading apparent weapon.',
     isRedHerring: true,
+    context: {
+      before: 'Nor was it difficult to guess what that weapon may have been.',
+      sentence: 'Upon the floor, close to the body, was lying a singular club of hard carved wood with a bone handle.',
+      after: 'The Colonel possessed a varied collection of weapons brought from the different countries in which he had fought, and it is conjectured by the police that his club was among his trophies.',
+    },
   },
   {
     id: 'memoirs-crooked-man-footprints',
@@ -533,6 +783,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes finds five human impressions from the road across the lawn to the open French window; the toe-marks are deep.',
     holmesDeduction: 'The trail shows a man hurried across the lawn and entered the room from outside.',
     isRedHerring: false,
+    context: {
+      before: 'There had been a man in the room, and he had crossed the lawn coming from the road.',
+      sentence: 'I was able to obtain five very clear impressions of his footmarks: one in the roadway itself, at the point where he had climbed the low wall, two on the lawn, and two very faint ones upon the stained boards near the window where he had entered.',
+      after: 'He had apparently rushed across the lawn, for his toe-marks were much deeper than his heels.',
+    },
   },
   {
     id: 'memoirs-crooked-man-apoplexy',
@@ -542,6 +797,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Medical testimony at the inquest attributes Barclay’s death to apoplexy rather than a blow.',
     holmesDeduction: 'Wood’s account explains the collapse: Barclay recognized the man he had betrayed and died from the shock.',
     isRedHerring: false,
+    context: {
+      before: '“The inquest is just over.',
+      sentence: 'The medical evidence showed conclusively that death was due to apoplexy.',
+      after: 'You see it was quite a simple case after all.”',
+    },
   },
   {
     id: 'memoirs-crooked-man-david',
@@ -551,6 +811,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Nancy is heard saying “David” twice; Holmes connects the name to the biblical story of David, Uriah, and Bathsheba.',
     holmesDeduction: 'The allusion makes “David” a reproach for Barclay’s betrayal, not the name of another person involved.',
     isRedHerring: false,
+    context: {
+      before: 'On that first occasion, when she was alone, she says that the voices of her master and mistress were sunk so low that she could hear hardly anything, and judged by their tones rather than their words that they had fallen out.',
+      sentence: 'On my pressing her, however, she remembered that she heard the word ‘David’ uttered twice by the lady.',
+      after: 'The point is of the utmost importance as guiding us towards the reason of the sudden quarrel.',
+    },
   },
   {
     id: 'memoirs-resident-patient-trevelyan-account',
@@ -560,6 +825,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Dr. Trevelyan explains that Blessington financed his practice in exchange for an unusually large share of its income.',
     holmesDeduction: 'The arrangement helps explain Blessington’s dependence on the doctor and his guarded habits.',
     isRedHerring: false,
+    context: {
+      before: 'Then you hand over to me three quarters of what you earn, and you keep the other quarter for yourself.’',
+      sentence: '“This was the strange proposal, Mr. Holmes, with which the man Blessington approached me.',
+      after: 'I won’t weary you with the account of how we bargained and negotiated.',
+    },
   },
   {
     id: 'memoirs-resident-patient-blessington-fear',
@@ -569,6 +839,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Blessington becomes alarmed by the report of burglars and insists that Trevelyan take the matter seriously.',
     holmesDeduction: 'His fear suggests that the threat is personal, not merely a general concern about crime.',
     isRedHerring: false,
+    context: {
+      before: '“Some weeks ago Mr. Blessington came down to me in, as it seemed to me, a state of considerable agitation.',
+      sentence: 'He spoke of some burglary which, he said, had been committed in the West End, and he appeared, I remember, to be quite unnecessarily excited about it, declaring that a day should not pass before we should add stronger bolts to our windows and doors.',
+      after: 'For a week he continued to be in a peculiar state of restlessness, peering continually out of the windows, and ceasing to take the short walk which had usually been the prelude to his dinner.',
+    },
   },
   {
     id: 'memoirs-resident-patient-three-visitors',
@@ -578,6 +853,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes infers from the stair marks that three men went upstairs to Blessington’s room on tiptoe; Trevelyan did not describe three visitors.',
     holmesDeduction: 'The marks distinguish the attackers from an inside confederate, whom Holmes suspects was the new page.',
     isRedHerring: false,
+    context: {
+      before: '“Oh, there can be no doubt as to the sequence of events,” said Holmes.',
+      sentence: '“There were three of them in it: the young man, the old man, and a third, to whose identity I have no clue.',
+      after: 'The first two, I need hardly remark, are the same who masqueraded as the Russian count and his son, so we can give a very full description of them.',
+    },
   },
   {
     id: 'memoirs-resident-patient-visitor-shoes',
@@ -587,6 +867,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes examines the footprints on the stairs and distinguishes marks made on separate visits.',
     holmesDeduction: 'The layered tracks show that the men returned to Blessington’s room.',
     isRedHerring: false,
+    context: {
+      before: 'This young man has left prints upon the stair-carpet which made it quite superfluous for me to ask to see those which he had made in the room.',
+      sentence: 'When I tell you that his shoes were square-toed instead of being pointed like Blessington’s, and were quite an inch and a third longer than the doctor’s, you will acknowledge that there can be no doubt as to his individuality.',
+      after: 'But we may sleep on it now, for I shall be surprised if we do not hear something further from Brook Street in the morning.”',
+    },
   },
   {
     id: 'memoirs-resident-patient-forced-lock',
@@ -596,6 +881,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Scratches beside the lock show where the visitors used a wire to turn the key.',
     holmesDeduction: 'The men entered a locked room without having to break down its door.',
     isRedHerring: false,
+    context: {
+      before: 'With the help of a wire, however, they forced round the key.',
+      sentence: 'Even without the lens you will perceive, by the scratches on this ward, where the pressure was applied.',
+      after: '“On entering the room their first proceeding must have been to gag Mr. Blessington.',
+    },
   },
   {
     id: 'memoirs-resident-patient-rope',
@@ -605,6 +895,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Blessington is found hanged, and Holmes notes a rope and a hook fixed in the room.',
     holmesDeduction: 'The visitors brought or assembled what they needed to stage the hanging.',
     isRedHerring: false,
+    context: {
+      before: 'That screw-driver and those screws were, as I conceive, for fixing it up.',
+      sentence: 'Seeing the hook, however they naturally saved themselves the trouble.',
+      after: 'Having finished their work they made off, and the door was barred behind them by their confederate.”',
+    },
   },
   {
     id: 'memoirs-resident-patient-screws',
@@ -614,6 +909,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A screwdriver and screws are found in the pocket of one of the visitors.',
     holmesDeduction: 'Holmes infers they were brought to rig a block or pulley for the hanging, though the existing ceiling hook made them unnecessary.',
     isRedHerring: false,
+    context: {
+      before: '“Noticed anything peculiar about the room?” asked Holmes.',
+      sentence: '“Found a screw-driver and some screws on the wash-hand stand.',
+      after: 'Seems to have smoked heavily during the night, too.',
+    },
   },
   {
     id: 'memoirs-resident-patient-window-escape',
@@ -623,6 +923,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Blessington kept a rope at the window so he could escape if fire blocked the stairs.',
     holmesDeduction: 'The rope was for Blessington, not the killers, who left by the door and had their inside confederate bar it.',
     isRedHerring: false,
+    context: {
+      before: '“It is cut off this,” said Dr. Trevelyan, drawing a large coil from under the bed.',
+      sentence: '“He was morbidly nervous of fire, and always kept this beside him, so that he might escape by the window in case the stairs were burning.”',
+      after: '“That must have saved them trouble,” said Holmes, thoughtfully.',
+    },
   },
   {
     id: 'memoirs-resident-patient-identity',
@@ -632,6 +937,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes connects Blessington with a former criminal associate who had turned informer.',
     holmesDeduction: 'The visitors are seeking revenge for his betrayal of the gang.',
     isRedHerring: false,
+    context: {
+      before: 'They were all five arrested, but the evidence against them was by no means conclusive.',
+      sentence: 'This Blessington or Sutton, who was the worst of the gang, turned informer.',
+      after: 'On his evidence Cartwright was hanged and the other three got fifteen years apiece.',
+    },
   },
   {
     id: 'memoirs-greek-interpreter-melas-hire',
@@ -641,6 +951,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A well-dressed stranger hires Melas at night and takes him away in a waiting cab.',
     holmesDeduction: 'The unusual timing and lack of explanation point to a planned abduction, not a routine interpreting job.',
     isRedHerring: false,
+    context: {
+      before: '“It happens not unfrequently that I am sent for at strange hours by foreigners who get into difficulties, or by travelers who arrive late and wish my services.',
+      sentence: 'I was not surprised, therefore, on Monday night when a Mr. Latimer, a very fashionably dressed young man, came up to my rooms and asked me to accompany him in a cab which was waiting at the door.',
+      after: 'A Greek friend had come to see him upon business, he said, and as he could speak nothing but his own tongue, the services of an interpreter were indispensable.',
+    },
   },
   {
     id: 'memoirs-greek-interpreter-cab-route',
@@ -650,6 +965,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Melas is driven through a winding route and cannot identify the destination.',
     holmesDeduction: 'His captors are deliberately preventing him from locating the house.',
     isRedHerring: false,
+    context: {
+      before: 'He gave me to understand that his house was some little distance off, in Kensington, and he seemed to be in a great hurry, bustling me rapidly into the cab when we had descended to the street.',
+      sentence: '“I say into the cab, but I soon became doubtful as to whether it was not a carriage in which I found myself.',
+      after: 'It was certainly more roomy than the ordinary four-wheeled disgrace to London, and the fittings, though frayed, were of rich quality.',
+    },
   },
   {
     id: 'memoirs-greek-interpreter-bound-translator',
@@ -659,6 +979,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'When Holmes and the others find Melas, his hands and feet are bound.',
     holmesDeduction: 'The captors used force to keep him from escaping or seeking help.',
     isRedHerring: false,
+    context: {
+      before: 'Indeed, so distorted were their features that, save for his black beard and stout figure, we might have failed to recognise in one of them the Greek interpreter who had parted from us only a few hours before at the Diogenes Club.',
+      sentence: 'His hands and feet were securely strapped together, and he bore over one eye the marks of a violent blow.',
+      after: 'The other, who was secured in a similar fashion, was a tall man in the last stage of emaciation, with several strips of sticking-plaster arranged in a grotesque pattern over his face.',
+    },
   },
   {
     id: 'memoirs-greek-interpreter-greek-captive',
@@ -668,6 +993,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'During the forced interview, a captive man communicates in Greek and identifies himself as Kratides.',
     holmesDeduction: 'The visitors need Melas to translate because Kratides cannot communicate with them in English.',
     isRedHerring: false,
+    context: {
+      before: 'It is so lonely up there with only—Oh, my God, it is Paul!’',
+      sentence: '“These last words were in Greek, and at the same instant the man with a convulsive effort tore the plaster from his lips, and screaming out ‘Sophy! Sophy!’ rushed into the woman’s arms.',
+      after: 'Their embrace was but for an instant, however, for the younger man seized the woman and pushed her out of the room, while the elder easily overpowered his emaciated victim, and dragged him away through the other door.',
+    },
   },
   {
     id: 'memoirs-greek-interpreter-woman',
@@ -677,6 +1007,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Melas hears and sees that a young woman is being kept with the Greek prisoner.',
     holmesDeduction: 'The captors are using her presence to pressure Kratides into signing papers.',
     isRedHerring: false,
+    context: {
+      before: '“Another five minutes, Mr. Holmes, and I should have wormed out the whole story under their very noses.',
+      sentence: 'My very next question might have cleared the matter up, but at that instant the door opened and a woman stepped into the room.',
+      after: 'I could not see her clearly enough to know more than that she was tall and graceful, with black hair, and clad in some sort of loose white gown.',
+    },
   },
   {
     id: 'memoirs-greek-interpreter-message',
@@ -686,6 +1021,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'At his captors’ direction, Kratides writes answers to Melas’s translated questions; Melas covertly asks who he is and where he is from.',
     holmesDeduction: 'The answers identify Kratides as a man from Athens, held for three weeks and being starved.',
     isRedHerring: false,
+    context: {
+      before: 'Now, then, give him the pencil.',
+      sentence: 'You are to ask the questions, Mr. Melas, and he will write the answers.',
+      after: 'Ask him first of all whether he is prepared to sign the papers?’',
+    },
   },
   {
     id: 'memoirs-greek-interpreter-forced-signing',
@@ -695,6 +1035,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'His captors demand a signature; Kratides refuses unless Sophy is married before a Greek priest he knows.',
     holmesDeduction: 'The demand reveals the coercion and the captors’ plan to obtain Sophy’s fortune.',
     isRedHerring: false,
+    context: {
+      before: 'They seize him and use violence towards him in order to make him sign some papers to make over the girl’s fortune—of which he may be trustee—to them.',
+      sentence: 'This he refuses to do.',
+      after: 'In order to negotiate with him they have to get an interpreter, and they pitch upon this Mr. Melas, having used some other one before.',
+    },
   },
   {
     id: 'memoirs-greek-interpreter-charcoal-room',
@@ -704,6 +1049,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The captives are found in a locked room with a small brass tripod burning charcoal and a blue flame.',
     holmesDeduction: 'The fire has filled the room with poisonous fumes in an attempt to kill them.',
     isRedHerring: false,
+    context: {
+      before: 'It will clear.”',
+      sentence: 'Peering in, we could see that the only light in the room came from a dull blue flame which flickered from a small brass tripod in the centre.',
+      after: 'It threw a livid, unnatural circle upon the floor, while in the shadows beyond we saw the vague loom of two figures which crouched against the wall.',
+    },
   },
   {
     id: 'memoirs-greek-interpreter-locked-door',
@@ -713,6 +1063,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The door to the room with the captives is locked, with its key left on the outside.',
     holmesDeduction: 'Their captors have sealed the room before fleeing, leaving the victims unable to escape.',
     isRedHerring: false,
+    context: {
+      before: 'Three doors faced up upon the second floor, and it was from the central of these that the sinister sounds were issuing, sinking sometimes into a dull mumble and rising again into a shrill whine.',
+      sentence: 'It was locked, but the key had been left on the outside.',
+      after: 'Holmes flung open the door and rushed in, but he was out again in an instant, with his hand to his throat.',
+    },
   },
   {
     id: 'memoirs-naval-treaty-document',
@@ -722,6 +1077,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Percy Phelps is given the original state paper to copy at the Foreign Office.',
     holmesDeduction: 'Its value and Phelps’s temporary custody make the document the target of the theft.',
     isRedHerring: false,
+    context: {
+      before: '“Nearly ten weeks ago—to be more accurate, on the 23rd of May—he called me into his private room, and, after complimenting me on the good work which I had done, he informed me that he had a new commission of trust for me to execute.',
+      sentence: '“‘This,’ said he, taking a grey roll of paper from his bureau, ‘is the original of that secret treaty between England and Italy of which, I regret to say, some rumours have already got into the public press.',
+      after: 'It is of enormous importance that nothing further should leak out.',
+    },
   },
   {
     id: 'memoirs-naval-treaty-phelps-absence',
@@ -731,6 +1091,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'After summoning coffee, Phelps leaves the room to find out why it has not arrived.',
     holmesDeduction: 'Joseph uses Phelps’s absence and his knowledge of the Foreign Office to enter, steal the treaty, and ring the bell as he escapes.',
     isRedHerring: false,
+    context: {
+      before: 'My coffee had not yet come, and I wondered what the cause of the delay could be.',
+      sentence: 'Opening the door, I started down the corridor to find out.',
+      after: 'There was a straight passage, dimly lighted, which led from the room in which I had been working, and was the only exit from it.',
+    },
   },
   {
     id: 'memoirs-naval-treaty-bell',
@@ -740,6 +1105,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A bell rings while Phelps is away, and he returns to find the original paper missing from his desk.',
     holmesDeduction: 'The thief rang the bell to draw attention away from the moment of the theft.',
     isRedHerring: false,
+    context: {
+      before: 'I took off the kettle and blew out the lamp, for the water was spurting over the floor.',
+      sentence: 'Then I put out my hand and was about to shake the man, who was still sleeping soundly, when a bell over his head rang loudly, and he woke with a start.',
+      after: '“‘Mr. Phelps, sir!’ said he, looking at me in bewilderment.',
+    },
   },
   {
     id: 'memoirs-naval-treaty-copy-left-behind',
@@ -749,6 +1119,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Phelps finds his copy still there, but the original treaty has been taken.',
     holmesDeduction: 'The thief selected the valuable original rather than mistaking it for ordinary papers.',
     isRedHerring: false,
+    context: {
+      before: 'All was exactly as I left it, save only that the papers which had been committed to my care had been taken from the desk on which they lay.',
+      sentence: 'The copy was there, and the original was gone.”',
+      after: 'Holmes sat up in his chair and rubbed his hands.',
+    },
   },
   {
     id: 'memoirs-naval-treaty-joseph-access',
@@ -758,6 +1133,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Joseph Harrison had visited Phelps and knew the side entrance and route to his room.',
     holmesDeduction: 'He could enter quickly while Phelps was away and leave before the commissionnaire arrived.',
     isRedHerring: false,
+    context: {
+      before: '“How blind I have been!”',
+      sentence: '“The facts of the case, as far as I have worked them out, are these: this Joseph Harrison entered the office through the Charles Street door, and knowing his way he walked straight into your room the instant after you left it.',
+      after: 'Finding no one there he promptly rang the bell, and at the instant that he did so his eyes caught the paper upon the table.',
+    },
   },
   {
     id: 'memoirs-naval-treaty-drugged-draught',
@@ -767,6 +1147,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Phelps usually drinks a draught before sleep, and Holmes suspects it was made more potent.',
     holmesDeduction: 'A drugged drink could leave Phelps unconscious while the thief searched his room.',
     isRedHerring: false,
+    context: {
+      before: '“I remember.”',
+      sentence: '“I fancy that he had taken steps to make that draught efficacious, and that he quite relied upon your being unconscious.',
+      after: 'Of course, I understood that he would repeat the attempt whenever it could be done with safety.',
+    },
   },
   {
     id: 'memoirs-naval-treaty-window-entry',
@@ -776,6 +1161,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes watches a man try to enter Phelps’s room through the window and sees that he carries a knife.',
     holmesDeduction: 'The intruder is returning to recover the document hidden in the room.',
     isRedHerring: false,
+    context: {
+      before: 'It sounds high-flown and absurd, but consider the facts!',
+      sentence: 'Why should a thief try to break in at a bedroom window, where there could be no hope of any plunder, and why should he come with a long knife in his hand?”',
+      after: '“You are sure it was not a house-breaker’s jimmy?”',
+    },
   },
   {
     id: 'memoirs-naval-treaty-bedroom-hiding-place',
@@ -785,6 +1175,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Joseph retrieves the stolen paper from its hiding place in Phelps’s room while Holmes keeps watch.',
     holmesDeduction: 'Joseph had brought the treaty to the house and was waiting for a safe chance to reclaim it.',
     isRedHerring: false,
+    context: {
+      before: 'I already knew that the papers were probably in the room, but I had no desire to rip up all the planking and skirting in search of them.',
+      sentence: 'I let him take them, therefore, from the hiding-place, and so saved myself an infinity of trouble.',
+      after: 'Is there any other point which I can make clear?”',
+    },
   },
   {
     id: 'memoirs-final-problem-moriarty-warning',
@@ -794,6 +1189,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes tells Watson that Moriarty has threatened him and that he is being closely watched.',
     holmesDeduction: 'The danger is organized and immediate, so Holmes plans to leave London.',
     isRedHerring: false,
+    context: {
+      before: '“You have already been assaulted?”',
+      sentence: '“My dear Watson, Professor Moriarty is not a man who lets the grass grow under his feet.',
+      after: 'I went out about midday to transact some business in Oxford Street.',
+    },
   },
   {
     id: 'memoirs-final-problem-moriarty-visit',
@@ -803,6 +1203,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Moriarty visits Holmes and openly demands that he abandon the investigation.',
     holmesDeduction: 'The confrontation confirms that Moriarty intends to stop Holmes by force if necessary.',
     isRedHerring: false,
+    context: {
+      before: 'This morning the last steps were taken, and three days only were wanted to complete the business.',
+      sentence: 'I was sitting in my room thinking the matter over, when the door opened and Professor Moriarty stood before me.',
+      after: '“My nerves are fairly proof, Watson, but I must confess to a start when I saw the very man who had been so much in my thoughts standing there on my threshhold.',
+    },
   },
   {
     id: 'memoirs-final-problem-watson-watched',
@@ -812,6 +1217,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes concludes that Moriarty’s men have been watching Watson as well as himself.',
     holmesDeduction: 'Their movements are being tracked, making a direct return to London dangerous.',
     isRedHerring: false,
+    context: {
+      before: 'Otherwise they could not have imagined that I had returned to my rooms.',
+      sentence: 'They have evidently taken the precaution of watching you, however, and that is what has brought Moriarty to Victoria.',
+      after: 'You could not have made any slip in coming?”',
+    },
   },
   {
     id: 'memoirs-final-problem-travel-diversion',
@@ -821,6 +1231,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes changes the travel plan after noticing that Moriarty’s men are following them.',
     holmesDeduction: 'The diversion is meant to shake the pursuit and protect Watson.',
     isRedHerring: false,
+    context: {
+      before: '“And then?”',
+      sentence: '“Well, then we must make a cross-country journey to Newhaven, and so over to Dieppe.',
+      after: 'Moriarty will again do what I should do.',
+    },
   },
   {
     id: 'memoirs-final-problem-moriarty-pursuit',
@@ -830,15 +1245,25 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes and Watson are pursued through Europe, and Holmes traces Moriarty to the Reichenbach area.',
     holmesDeduction: 'The Falls become the place where Holmes intends to confront his pursuer.',
     isRedHerring: false,
+    context: {
+      before: 'Our landlord was an intelligent man, and spoke excellent English, having served for three years as waiter at the Grosvenor Hotel in London.',
+      sentence: 'At his advice, on the afternoon of the 4th we set off together, with the intention of crossing the hills and spending the night at the hamlet of Rosenlaui.',
+      after: 'We had strict injunctions, however, on no account to pass the falls of Reichenbach, which are about half-way up the hill, without making a small détour to see them.',
+    },
   },
   {
     id: 'memoirs-final-problem-falling-stones',
     storyId: 'memoirs-final-problem',
     category: 'physical',
-    title: 'Stones fall from the cliff',
-    description: 'In his letter, Holmes says that a large stone and then another were dropped from above onto the ledge where he had hidden.',
-    holmesDeduction: 'A confederate of Moriarty’s had watched Holmes escape and tried to dislodge him from the ledge.',
+    title: 'The Gemmi rockfall',
+    description: 'While crossing the Gemmi, Watson sees a large rock dislodged from a ridge and crash into the lake behind them.',
+    holmesDeduction: 'Holmes recognizes the rockfall as confirmation of something he had expected.',
     isRedHerring: false,
+    context: {
+      before: 'In the homely Alpine villages or in the lonely mountain passes, I could tell by his quick glancing eyes and his sharp scrutiny of every face that passed us, that he was well convinced that, walk where we would, we could not walk ourselves clear of the danger which was dogging our footsteps.',
+      sentence: 'Once, I remember, as we passed over the Gemmi, and walked along the border of the melancholy Daubensee, a large rock which had been dislodged from the ridge upon our right clattered down and roared into the lake behind us.',
+      after: 'In an instant Holmes had raced up on to the ridge, and, standing upon a lofty pinnacle, craned his neck in every direction.',
+    },
   },
   {
     id: 'memoirs-final-problem-holmes-letter',
@@ -848,6 +1273,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Watson finds a letter from Holmes at the spot where he had left his cigarette-case and walking stick.',
     holmesDeduction: 'Holmes expected that he might not return and left instructions for Watson and the police.',
     isRedHerring: false,
+    context: {
+      before: 'Indeed, if I may make a full confession to you, I was quite convinced that the letter from Meiringen was a hoax, and I allowed you to depart on that errand under the persuasion that some development of this sort would follow.',
+      sentence: 'Tell Inspector Patterson that the papers which he needs to convict the gang are in pigeonhole M., done up in a blue envelope and inscribed ‘Moriarty.’',
+      after: 'I made every disposition of my property before leaving England, and handed it to my brother Mycroft.',
+    },
   },
   {
     id: 'memoirs-final-problem-two-tracks',
@@ -857,5 +1287,10 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Watson sees two sets of footprints going toward the edge, with no returning tracks.',
     holmesDeduction: 'The tracks support Watson’s conclusion that both Holmes and Moriarty went over the Falls.',
     isRedHerring: false,
+    context: {
+      before: 'The blackish soil is kept forever soft by the incessant drift of spray, and a bird would leave its tread upon it.',
+      sentence: 'Two lines of footmarks were clearly marked along the farther end of the path, both leading away from me.',
+      after: 'There were none returning.',
+    },
   },
 ];

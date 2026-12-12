@@ -103,6 +103,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Ronald Adair was found shot in his locked sitting-room, with no firearm inside.',
     holmesDeduction: 'He was shot from outside the room; the locked door did not prevent the murder.',
     isRedHerring: false,
+    context: {
+      before: 'Desiring to say good-night, she attempted to enter her son’s room.',
+      sentence: 'The door was locked on the inside, and no answer could be got to their cries and knocking.',
+      after: 'Help was obtained, and the door forced.',
+    },
   },
   {
     id: 'return-empty-house-card-figures',
@@ -112,6 +117,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A paper beside Adair’s neatly arranged money listed card-club associates and figures.',
     holmesDeduction: 'Adair was calculating the partners’ recent winnings and losses, not preparing a suicide note.',
     isRedHerring: false,
+    context: {
+      before: 'On the table lay two banknotes for ten pounds each and seventeen pounds ten in silver and gold, the money arranged in little piles of varying amount.',
+      sentence: 'There were some figures also upon a sheet of paper, with the names of some club friends opposite to them, from which it was conjectured that before his death he was endeavouring to make out his losses or winnings at cards.',
+      after: 'A minute examination of the circumstances served only to make the case more complex.',
+    },
   },
   {
     id: 'return-empty-house-window',
@@ -121,6 +131,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Adair’s window had been opened, but the flower bed below and the strip of grass were undisturbed.',
     holmesDeduction: 'The killer had not climbed away from the window after entering the room.',
     isRedHerring: false,
+    context: {
+      before: 'The drop was at least twenty feet, however, and a bed of crocuses in full bloom lay beneath.',
+      sentence: 'Neither the flowers nor the earth showed any sign of having been disturbed, nor were there any marks upon the narrow strip of grass which separated the house from the road.',
+      after: 'Apparently, therefore, it was the young man himself who had fastened the door.',
+    },
   },
   {
     id: 'return-empty-house-wax-bust',
@@ -130,6 +145,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes’s figure was placed in the Baker Street window and struck by a bullet.',
     holmesDeduction: 'Holmes used the decoy to draw the unseen sniper into firing at a predictable target.',
     isRedHerring: false,
+    context: {
+      before: 'There were two occupants of the room—one, Mrs. Hudson, who beamed upon us both as we entered—the other, the strange dummy which had played so important a part in the evening’s adventures.',
+      sentence: 'It was a wax-coloured model of my friend, so admirably done that it was a perfect facsimile.',
+      after: 'It stood on a small pedestal table with an old dressing-gown of Holmes’s so draped round it that the illusion from the street was absolutely perfect.',
+    },
   },
   {
     id: 'return-empty-house-soft-nosed-bullet',
@@ -139,6 +159,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The bullet that killed Adair had mushroomed on impact; Holmes later produced a matching bullet.',
     holmesDeduction: 'Its unusual form linked Adair’s death to the weapon used against the bust.',
     isRedHerring: false,
+    context: {
+      before: 'Got whom, Mr. Holmes?”',
+      sentence: '“The man that the whole force has been seeking in vain—Colonel Sebastian Moran, who shot the Honourable Ronald Adair with an expanding bullet from an air-gun through the open window of the second-floor front of No. 427, Park Lane, upon the thirtieth of last month.',
+      after: 'That’s the charge, Lestrade.',
+    },
   },
   {
     id: 'return-empty-house-air-gun',
@@ -148,6 +173,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes found Colonel Moran aiming a specially made air-gun at the Baker Street window.',
     holmesDeduction: 'The silent weapon explains how Adair could be shot without a reported gunshot.',
     isRedHerring: false,
+    context: {
+      before: 'Got whom, Mr. Holmes?”',
+      sentence: '“The man that the whole force has been seeking in vain—Colonel Sebastian Moran, who shot the Honourable Ronald Adair with an expanding bullet from an air-gun through the open window of the second-floor front of No. 427, Park Lane, upon the thirtieth of last month.',
+      after: 'That’s the charge, Lestrade.',
+    },
   },
   {
     id: 'return-empty-house-cheating',
@@ -157,6 +187,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Moran had partnered Adair in high-stakes whist games, and Adair was working out their accounts.',
     holmesDeduction: 'Holmes concludes Adair had discovered Moran’s cheating and intended to expose him.',
     isRedHerring: false,
+    context: {
+      before: 'Now, Moran undoubtedly played foul—of that I have long been aware.',
+      sentence: 'I believe that on the day of the murder Adair had discovered that Moran was cheating.',
+      after: 'Very likely he had spoken to him privately, and had threatened to expose him unless he voluntarily resigned his membership of the club, and promised not to play cards again.',
+    },
   },
   {
     id: 'return-empty-house-apparition',
@@ -166,6 +201,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes’s return shocked Watson into fainting; after waking, Watson grips him and says he is not a spirit.',
     holmesDeduction: 'Holmes’s return was a disguise and a survival, not a supernatural visitation.',
     isRedHerring: false,
+    context: {
+      before: 'Again I gripped him by the sleeve, and felt the thin, sinewy arm beneath it.',
+      sentence: '“Well, you’re not a spirit anyhow,” said I.',
+      after: '“My dear chap, I’m overjoyed to see you.',
+    },
   },
 
   {
@@ -176,6 +216,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Oldacre had made a will leaving his property to McFarlane shortly before disappearing.',
     holmesDeduction: 'The will supplies an apparent motive for McFarlane, but Holmes treats its timing as suspicious.',
     isRedHerring: true,
+    context: {
+      before: 'Of course, I could only stammer out my thanks.',
+      sentence: 'The will was duly finished, signed, and witnessed by my clerk.',
+      after: 'This is it on the blue paper, and these slips, as I have explained, are the rough draft.',
+    },
   },
   {
     id: 'return-norwood-builder-blood-thumbmark',
@@ -185,6 +230,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A bloodstained thumb impression was found on the wall of Oldacre’s bedroom.',
     holmesDeduction: 'The conspicuous print was planted to implicate McFarlane rather than left during a real struggle.',
     isRedHerring: true,
+    context: {
+      before: 'As he held the match nearer, I saw that it was more than a stain.',
+      sentence: 'It was the well-marked print of a thumb.',
+      after: '“Look at that with your magnifying glass, Mr. Holmes.”',
+    },
   },
   {
     id: 'return-norwood-builder-charred-remains',
@@ -194,6 +244,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Investigators found blood, charred remains, and Oldacre’s buttons among the wood-pile ashes.',
     holmesDeduction: 'Holmes suggests that animal remains, perhaps rabbits, supplied the blood and ashes; they were not Oldacre’s body.',
     isRedHerring: true,
+    context: {
+      before: 'There have been further and sinister developments in the investigation at Norwood.',
+      sentence: 'Besides the signs of a struggle in the room of the unfortunate builder it is now known that the French windows of his bedroom (which is on the ground floor) were found to be open, that there were marks as if some bulky object had been dragged across to the wood-pile, and, finally, it is asserted that charred remains have been found among the charcoal ashes of the fire.',
+      after: 'The police theory is that a most sensational crime has been committed, that the victim was clubbed to death in his own bedroom, his papers rifled, and his dead body dragged across to the wood-stack, which was then ignited so as to hide all traces of the crime.',
+    },
   },
   {
     id: 'return-norwood-builder-walking-stick',
@@ -203,6 +258,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'McFarlane’s stick was left at the Norwood house after his visit to Oldacre.',
     holmesDeduction: 'Its presence is consistent with McFarlane having been there, but does not prove he committed murder.',
     isRedHerring: true,
+    context: {
+      before: 'An examination of his room revealed that the bed had not been slept in, that a safe which stood in it was open, that a number of important papers were scattered about the room, and finally, that there were signs of a murderous struggle, slight traces of blood being found within the room, and an oaken walking-stick, which also showed stains of blood upon the handle.',
+      sentence: 'It is known that Mr. Jonas Oldacre had received a late visitor in his bedroom upon that night, and the stick found has been identified as the property of this person, who is a young London solicitor named John Hector McFarlane, junior partner of Graham and McFarlane, of 426, Gresham Buildings, E.C.',
+      after: 'The police believe that they have evidence in their possession which supplies a very convincing motive for the crime, and altogether it cannot be doubted that sensational developments will follow.',
+    },
   },
   {
     id: 'return-norwood-builder-secret-visit',
@@ -212,6 +272,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'McFarlane went to Oldacre’s house at night without telling his parents.',
     holmesDeduction: 'The concealed visit makes the prosecution’s account plausible, but it was arranged by Oldacre.',
     isRedHerring: true,
+    context: {
+      before: 'An examination of his room revealed that the bed had not been slept in, that a safe which stood in it was open, that a number of important papers were scattered about the room, and finally, that there were signs of a murderous struggle, slight traces of blood being found within the room, and an oaken walking-stick, which also showed stains of blood upon the handle.',
+      sentence: 'It is known that Mr. Jonas Oldacre had received a late visitor in his bedroom upon that night, and the stick found has been identified as the property of this person, who is a young London solicitor named John Hector McFarlane, junior partner of Graham and McFarlane, of 426, Gresham Buildings, E.C.',
+      after: 'The police believe that they have evidence in their possession which supplies a very convincing motive for the crime, and altogether it cannot be doubted that sensational developments will follow.',
+    },
   },
   {
     id: 'return-norwood-builder-mother-faith',
@@ -221,6 +286,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Mrs. McFarlane tells Holmes that God will show her son’s innocence and says Oldacre has been punished.',
     holmesDeduction: 'Her confidence is a mother’s religious conviction, not independent evidence about what happened.',
     isRedHerring: false,
+    context: {
+      before: '“‘Neither my son nor I want anything from Jonas Oldacre, dead or alive!’ she cried, with a proper spirit.',
+      sentence: '‘There is a God in heaven, Mr. Holmes, and that same God who has punished that wicked man will show, in His own good time, that my son’s hands are guiltless of his blood.’',
+      after: '“Well, I tried one or two leads, but could get at nothing which would help our hypothesis, and several points which would make against it.',
+    },
   },
   {
     id: 'return-norwood-builder-hidden-recess',
@@ -230,6 +300,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes noticed that an upper corridor was six feet shorter than the one below and found Oldacre hidden in the house.',
     holmesDeduction: 'Oldacre staged his own death and hid while suspicion fell on McFarlane.',
     isRedHerring: false,
+    context: {
+      before: '“I made up my mind that the fellow was in hiding in the house.',
+      sentence: 'When I paced one corridor and found it six feet shorter than the corresponding one below, it was pretty clear where he was.',
+      after: 'I thought he had not the nerve to lie quiet before an alarm of fire.',
+    },
   },
   {
     id: 'return-norwood-builder-no-third-footprints',
@@ -239,6 +314,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The carpet shows the marks of McFarlane and Oldacre, but no tracks from a third person.',
     holmesDeduction: 'The absence of another visitor undermines the supposed outside attacker and fits Oldacre’s staged crime.',
     isRedHerring: false,
+    context: {
+      before: 'He admits it.',
+      sentence: 'Footmarks of both men could be made out on the carpet, but none of any third person, which again is a trick for the other side.',
+      after: 'They were piling up their score all the time and we were at a standstill.',
+    },
   },
   {
     id: 'return-norwood-builder-oldacre-revenge',
@@ -248,6 +328,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Oldacre had once been rejected by McFarlane’s mother and later framed her son.',
     holmesDeduction: 'Holmes identifies revenge, not robbery or a real murder, as Oldacre’s motive.',
     isRedHerring: false,
+    context: {
+      before: '“Well, that’s likely enough.”',
+      sentence: '“It would strike him that in disappearing he might throw all pursuit off his track, and at the same time have an ample and crushing revenge upon his old sweetheart, if he could give the impression that he had been murdered by her only child.',
+      after: 'It was a masterpiece of villainy, and he carried it out like a master.',
+    },
   },
 
   {
@@ -258,6 +343,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Small dancing figures were drawn in chalk on a windowsill at the Cubitts’ home.',
     holmesDeduction: 'The figures are written messages rather than a child’s meaningless doodle.',
     isRedHerring: false,
+    context: {
+      before: '“At first sight it would appear to be some childish prank.',
+      sentence: 'It consists of a number of absurd little figures dancing across the paper upon which they are drawn.',
+      after: 'Why should you attribute any importance to so grotesque an object?”',
+    },
   },
   {
     id: 'return-dancing-men-paper-messages',
@@ -267,6 +357,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Hilton Cubitt brought Holmes several separate samples of the dancing figures.',
     holmesDeduction: 'Comparing repeated symbols lets Holmes identify a substitution cipher.',
     isRedHerring: false,
+    context: {
+      before: 'If there are any pressing fresh developments, I shall be always ready to run down and see you in your Norfolk home.”',
+      sentence: 'The interview left Sherlock Holmes very thoughtful, and several times in the next few days I saw him take his slip of paper from his notebook and look long and earnestly at the curious figures inscribed upon it.',
+      after: 'He made no allusion to the affair, however, until one afternoon a fortnight or so later.',
+    },
   },
   {
     id: 'return-dancing-men-flag-signals',
@@ -276,6 +371,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Some of the dancing figures hold small flags, and Holmes notices that these mark word endings.',
     holmesDeduction: 'The flag positions help establish the cipher’s letter pattern and key.',
     isRedHerring: false,
+    context: {
+      before: 'Out of fifteen symbols in the first message, four were the same, so it was reasonable to set this down as E.',
+      sentence: 'It is true that in some cases the figure was bearing a flag, and in some cases not, but it was probable, from the way in which the flags were distributed, that they were used to break the sentence up into words.',
+      after: 'I accepted this as a hypothesis, and noted that E was represented by',
+    },
   },
   {
     id: 'return-dancing-men-elsie-past',
@@ -285,6 +385,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Elsie had warned Hilton before their marriage that she had troubling associations she wished to forget.',
     holmesDeduction: 'Her silence points to a personal threat connected with her American life.',
     isRedHerring: false,
+    context: {
+      before: '“A promise is a promise, Mr. Holmes.',
+      sentence: 'If Elsie wished to tell me she would.',
+      after: 'If not, it is not for me to force her confidence.',
+    },
   },
   {
     id: 'return-dancing-men-code-key',
@@ -294,6 +399,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes compares the repeated figures and tests likely common letters against the short messages.',
     holmesDeduction: 'The decoded notes identify Abe Slaney and show that the writer is trying to reach Elsie.',
     isRedHerring: false,
+    context: {
+      before: 'The first message submitted to me was so short that it was impossible for me to do more than to say, with some confidence, that the symbol XXX stood for E.',
+      sentence: 'As you are aware, E is the most common letter in the English alphabet, and it predominates to so marked an extent that even in a short sentence one would expect to find it most often.',
+      after: 'Out of fifteen symbols in the first message, four were the same, so it was reasonable to set this down as E.',
+    },
   },
   {
     id: 'return-dancing-men-slaney-visit',
@@ -303,6 +413,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Abe Slaney responds to a decoded message and comes to the Cubitts’ house.',
     holmesDeduction: 'Holmes uses the cipher to bring the threatening correspondent within reach of the police.',
     isRedHerring: false,
+    context: {
+      before: 'We waited in silence for a minute—one of those minutes which one can never forget.',
+      sentence: 'Then the door opened and the man stepped in.',
+      after: 'In an instant Holmes clapped a pistol to his head, and Martin slipped the handcuffs over his wrists.',
+    },
   },
   {
     id: 'return-dancing-men-gunshots',
@@ -312,6 +427,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes and Watson arrive to find Hilton dead and Elsie wounded after shots were fired.',
     holmesDeduction: 'The scene and Slaney’s account establish the fatal confrontation that followed the messages.',
     isRedHerring: false,
+    context: {
+      before: 'But it did seem very loud.”',
+      sentence: '“You don’t think that it might have been two shots fired almost at the same instant?”',
+      after: '“I am sure I couldn’t say, sir.”',
+    },
   },
   {
     id: 'return-dancing-men-meet-god',
@@ -321,6 +441,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'One decoded message reads, “ELSIE PREPARE TO MEET THY GOD.”',
     holmesDeduction: 'It is a menacing religiously worded threat from Slaney, not evidence of supernatural intervention.',
     isRedHerring: false,
+    context: {
+      before: 'Who would have hurt little Elsie?',
+      sentence: 'I may have threatened her—God forgive me!—but I would not have touched a hair of her pretty head.',
+      after: 'Take it back—you!',
+    },
   },
 
   {
@@ -331,6 +456,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Violet repeatedly saw a man on a bicycle following her on the lonely road to the station.',
     holmesDeduction: 'The regular pursuit is deliberate and related to the danger at Chiltern Grange.',
     isRedHerring: false,
+    context: {
+      before: 'You could not find a more lonely tract of road anywhere, and it is quite rare to meet so much as a cart, or a peasant, until you reach the high road near Crooksbury Hill.',
+      sentence: 'Two weeks ago I was passing this place, when I chanced to look back over my shoulder, and about two hundred yards behind me I saw a man, also on a bicycle.',
+      after: 'He seemed to be a middle-aged man, with a short, dark beard.',
+    },
   },
   {
     id: 'return-solitary-cyclist-timetable',
@@ -340,6 +470,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Violet rode to Farnham Station each Saturday to catch the 12:22 train.',
     holmesDeduction: 'The predictable route and time gave the watcher a chance to intercept her.',
     isRedHerring: false,
+    context: {
+      before: '“And now, Mr. Holmes, I come at last to the special thing which has caused me to ask your advice to-day.',
+      sentence: 'You must know that every Saturday forenoon I ride on my bicycle to Farnham Station, in order to get the 12:22 to town.',
+      after: 'The road from Chiltern Grange is a lonely one, and at one spot it is particularly so, for it lies for over a mile between Charlington Heath upon one side and the woods which lie round Charlington Hall upon the other.',
+    },
   },
   {
     id: 'return-solitary-cyclist-carruthers',
@@ -349,6 +484,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Carruthers employed Violet, treated her more agreeably than Woodley, and kept watch on her journey.',
     holmesDeduction: 'His conduct is not simple courtship: he was trying to protect her from Woodley while concealing his part in the scheme.',
     isRedHerring: false,
+    context: {
+      before: 'The child was a dear, and everything promised well.',
+      sentence: 'Mr. Carruthers was very kind and very musical, and we had most pleasant evenings together.',
+      after: 'Every week-end I went home to my mother in town.',
+    },
   },
   {
     id: 'return-solitary-cyclist-woodley',
@@ -358,6 +498,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Violet described Woodley as bullying and repellent, and said he repeatedly pressed his attentions on her.',
     holmesDeduction: 'His behaviour supplies a motive for the attempted forced marriage.',
     isRedHerring: false,
+    context: {
+      before: 'I said I would have nothing to do with violence.',
+      sentence: 'So he went off cursing, like the foul-mouthed blackguard that he was, and swearing that he would have her yet.',
+      after: 'She was leaving me this week-end, and I had got a trap to take her to the station, but I was so uneasy in my mind that I followed her on my bicycle.',
+    },
   },
   {
     id: 'return-solitary-cyclist-cycling-tracks',
@@ -367,6 +512,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes examines the lane and follows the route used by the solitary cyclist.',
     holmesDeduction: 'The route leads to the house where Woodley and Williamson are waiting.',
     isRedHerring: false,
+    context: {
+      before: 'He had turned also, and still kept his distance until the curve of the road hid them from my sight.',
+      sentence: 'I remained in my hiding-place, and it was well that I did so, for presently the man reappeared, cycling slowly back.',
+      after: 'He turned in at the Hall gates, and dismounted from his machine.',
+    },
   },
   {
     id: 'return-solitary-cyclist-hidden-house',
@@ -376,6 +526,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A remote house stood beside the route Violet had to take to reach the station.',
     holmesDeduction: 'Its position explains how her pursuers could stop her away from help.',
     isRedHerring: false,
+    context: {
+      before: 'You must know that every Saturday forenoon I ride on my bicycle to Farnham Station, in order to get the 12:22 to town.',
+      sentence: 'The road from Chiltern Grange is a lonely one, and at one spot it is particularly so, for it lies for over a mile between Charlington Heath upon one side and the woods which lie round Charlington Hall upon the other.',
+      after: 'You could not find a more lonely tract of road anywhere, and it is quite rare to meet so much as a cart, or a peasant, until you reach the high road near Crooksbury Hill.',
+    },
   },
   {
     id: 'return-solitary-cyclist-forced-ceremony',
@@ -385,6 +540,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'In a wooded glade, the unfrocked clergyman Williamson completed a marriage service between Violet and Woodley.',
     holmesDeduction: 'The staged religious ceremony was part of the conspirators’ attempt to force a marriage.',
     isRedHerring: false,
+    context: {
+      before: '“Then you got it by trick.',
+      sentence: 'But, in any case a forced marriage is no marriage, but it is a very serious felony, as you will discover before you have finished.',
+      after: 'You’ll have time to think the point out during the next ten years or so, unless I am mistaken.',
+    },
   },
   {
     id: 'return-solitary-cyclist-carruthers-confession',
@@ -394,6 +554,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'After Woodley attacked him, Carruthers admitted the men had quarrelled and that Woodley acted independently.',
     holmesDeduction: 'His statement explains both the cyclist’s protective role and the violence at the isolated house.',
     isRedHerring: false,
+    context: {
+      before: 'I said I would not.',
+      sentence: 'He asked me if I would marry the girl myself and give him a share.',
+      after: 'I said I would willingly do so, but that she would not have me.',
+    },
   },
   {
     id: 'return-solitary-cyclist-inheritance',
@@ -403,6 +568,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Ralph Smith’s death made Violet heir to a large fortune; Carruthers and Woodley knew this when they sought her out.',
     holmesDeduction: 'The inheritance explains the men’s scheme, including Woodley’s attempt to force Violet into marriage.',
     isRedHerring: false,
+    context: {
+      before: 'Each case has been the prelude to another, and the crisis once over, the actors have passed for ever out of our busy lives.',
+      sentence: 'I find, however, a short note at the end of my manuscript dealing with this case, in which I have put it upon record that Miss Violet Smith did indeed inherit a large fortune, and that she is now the wife of Cyril Morton, the senior partner of Morton & Kennedy, the famous Westminster electricians.',
+      after: 'Williamson and Woodley were both tried for abduction and assault, the former getting seven years and the latter ten.',
+    },
   },
 
   {
@@ -413,6 +583,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Lord Saltire disappeared from his second-floor room during the night.',
     holmesDeduction: 'His flight was connected with the simultaneous disappearance of the German master.',
     isRedHerring: false,
+    context: {
+      before: 'We could trace no footmarks below, but it is sure that this is the only possible exit.',
+      sentence: '“His absence was discovered at seven o’clock on Tuesday morning.',
+      after: 'His bed had been slept in.',
+    },
   },
   {
     id: 'return-priory-school-heidegger-absence',
@@ -422,6 +597,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The school’s German master, Heidegger, was also absent when the roll was called.',
     holmesDeduction: 'The boy did not simply wander away alone; the teacher’s disappearance is part of the same event.',
     isRedHerring: false,
+    context: {
+      before: 'It was then that we ascertained that Lord Saltire had not been alone in his flight.',
+      sentence: 'Heidegger, the German master, was missing.',
+      after: 'His room was on the second floor, at the farther end of the building, facing the same way as Lord Saltire’s.',
+    },
   },
   {
     id: 'return-priory-school-bicycle-traces',
@@ -431,6 +611,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Bicycle tracks were found outside the school grounds after the disappearance.',
     holmesDeduction: 'They mark a route taken during the flight, though Holmes checks them against the other tracks.',
     isRedHerring: false,
+    context: {
+      before: '“Well, well,” said he, at last.',
+      sentence: '“It is, of course, possible that a cunning man might change the tires of his bicycle in order to leave unfamiliar tracks.',
+      after: 'A criminal who was capable of such a thought is a man whom I should be proud to do business with.',
+    },
   },
   {
     id: 'return-priory-school-pony-tracks',
@@ -440,6 +625,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Hoofprints across the moor appear to be cattle tracks, but their pattern varies as if the animal walked, trotted, and galloped.',
     holmesDeduction: 'Holmes realizes that horses wore cloven shoes to imitate cow tracks and conceal the riders’ trail; the shoes are linked to Hayes’s horses.',
     isRedHerring: false,
+    context: {
+      before: '“I don’t remember seeing any.”',
+      sentence: '“Strange, Watson, that we should see tracks all along our line, but never a cow on the whole moor.',
+      after: 'Very strange, Watson, eh?”',
+    },
   },
   {
     id: 'return-priory-school-moor',
@@ -449,6 +639,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes follows the tracks to the mire, where Heidegger’s body is found.',
     holmesDeduction: 'The physical route leads to the fatal end of the journey rather than to a simple escape.',
     isRedHerring: false,
+    context: {
+      before: 'It may or may not be connected with our inquiry, but we will follow it backwards before we go any farther.”',
+      sentence: 'We did so, and at the end of a few hundred yards lost the tracks as we emerged from the boggy portion of the moor.',
+      after: 'Following the path backwards, we picked out another spot, where a spring trickled across it.',
+    },
   },
   {
     id: 'return-priory-school-gypsies',
@@ -458,6 +653,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A gypsy camp nearby attracted suspicion during the search for the missing boy.',
     holmesDeduction: 'The camp is unrelated to the disappearance and distracts from the school’s internal conspiracy.',
     isRedHerring: true,
+    context: {
+      before: '“Where was it found?”',
+      sentence: '“In the van of the gipsies who camped on the moor.',
+      after: 'They left on Tuesday.',
+    },
   },
   {
     id: 'return-priory-school-wilder',
@@ -467,6 +667,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The school secretary James Wilder was involved in the abduction and later disclosed the plot.',
     holmesDeduction: 'Wilder helped remove Saltire to pressure the Duke of Holdernesse over his own parentage.',
     isRedHerring: false,
+    context: {
+      before: 'James was so overwhelmed with grief and agitation that my suspicions, which had never been entirely absent, rose instantly to a certainty, and I taxed him with the deed.',
+      sentence: 'He made a complete voluntary confession.',
+      after: 'Then he implored me to keep his secret for three days longer, so as to give his wretched accomplice a chance of saving his guilty life.',
+    },
   },
   {
     id: 'return-priory-school-duke-confession',
@@ -476,6 +681,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The Duke admits Wilder is his son and that Wilder’s resentment lay behind the abduction.',
     holmesDeduction: 'This explains the motive for taking Lord Saltire and the Duke’s reluctance to involve the police.',
     isRedHerring: false,
+    context: {
+      before: 'His Grace was extremely desirous to avoid all public scandal.',
+      sentence: 'He was afraid of his family unhappiness being dragged before the world.',
+      after: 'He has a deep horror of anything of the kind.”',
+    },
   },
 
   {
@@ -486,6 +696,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Peter Carey was found in his cabin with a harpoon driven through his body.',
     holmesDeduction: 'The weapon indicates a killer with the strength and skill of a seaman.',
     isRedHerring: false,
+    context: {
+      before: 'His room was on the ground-floor, and he could get out when he liked.',
+      sentence: 'That very night he went down to Woodman’s Lee, saw Peter Carey at the hut, quarrelled with him, and killed him with the harpoon.',
+      after: 'Then, horrified by what he had done, he fled out of the hut, dropping the notebook which he had brought with him in order to question Peter Carey about these different securities.',
+    },
   },
   {
     id: 'return-black-peter-cabin',
@@ -495,6 +710,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Carey kept a separate wooden cabin among the trees, where he drank and stored papers.',
     holmesDeduction: 'The isolated room gave the killer privacy and contained the objects that identify his visitor.',
     isRedHerring: false,
+    context: {
+      before: 'The amazing strength, the skill in the use of the harpoon, the rum and water, the sealskin tobacco-pouch with the coarse tobacco—all these pointed to a seaman, and one who had been a whaler.',
+      sentence: 'I was convinced that the initials ‘P.C.’ upon the pouch were a coincidence, and not those of Peter Carey, since he seldom smoked, and no pipe was found in his cabin.',
+      after: 'You remember that I asked whether whisky and brandy were in the cabin.',
+    },
   },
   {
     id: 'return-black-peter-tobacco-pouch',
@@ -504,6 +724,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A tobacco pouch was left on the table in Carey’s cabin; no pipe was found with it.',
     holmesDeduction: 'The pouch belonged to a visitor rather than to Carey and helped identify Patrick Cairns.',
     isRedHerring: false,
+    context: {
+      before: '“Well, well, it just happens that I have already read all the available evidence, including the report of the inquest, with some care.',
+      sentence: 'By the way, what do you make of that tobacco pouch, found on the scene of the crime?',
+      after: 'Is there no clue there?”',
+    },
   },
   {
     id: 'return-black-peter-securities-notebook',
@@ -513,6 +738,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A worn notebook marked with the initials J.H.N. contained lists of stocks and a bloodstain on its underside.',
     holmesDeduction: 'The securities point to a financial motive, while the bloodstain suggests the notebook was dropped after the murder.',
     isRedHerring: false,
+    context: {
+      before: 'That very night he went down to Woodman’s Lee, saw Peter Carey at the hut, quarrelled with him, and killed him with the harpoon.',
+      sentence: 'Then, horrified by what he had done, he fled out of the hut, dropping the notebook which he had brought with him in order to question Peter Carey about these different securities.',
+      after: 'You may have observed that some of them were marked with ticks, and the others—the great majority—were not.',
+    },
   },
   {
     id: 'return-black-peter-rum-glasses',
@@ -522,6 +752,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A bottle of rum and two dirty glasses stood on the table beside Carey’s body.',
     holmesDeduction: 'The drink and glasses support the inference that Carey had arranged to meet his killer.',
     isRedHerring: false,
+    context: {
+      before: 'This seemed to establish that the crime had been done in a moment of fury, and that the murderer had seized the first weapon which came in his way.',
+      sentence: 'The fact that the crime was committed at two in the morning, and yet Peter Carey was fully dressed, suggested that he had an appointment with the murderer, which is borne out by the fact that a bottle of rum and two dirty glasses stood upon the table.”',
+      after: '“Yes,” said Holmes; “I think that both inferences are permissible.',
+    },
   },
   {
     id: 'return-black-peter-sea-unicorn-crew',
@@ -531,6 +766,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes wires to Dundee and learns that Patrick Cairns had served as a harpooner aboard Carey’s ship.',
     holmesDeduction: 'Cairns’s shared voyage makes him the seaman who had a reason to confront Carey.',
     isRedHerring: false,
+    context: {
+      before: 'So far as I could learn he had sailed in no other ship.',
+      sentence: 'I spent three days in wiring to Dundee, and at the end of that time I had ascertained the names of the crew of the Sea Unicorn in 1883.',
+      after: 'When I found Patrick Cairns among the harpooners, my research was nearing its end.',
+    },
   },
   {
     id: 'return-black-peter-cairns-confession',
@@ -540,6 +780,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Cairns admits he went to the cabin to demand his share of the securities and killed Carey in the struggle.',
     holmesDeduction: 'His account confirms the motive suggested by the ship’s papers and his seafaring background.',
     isRedHerring: false,
+    context: {
+      before: '“See here, mister,” said he, “I make no complaint of being man-handled in this fashion, but I would have you call things by their right names.',
+      sentence: 'You say I murdered Peter Carey, I say I killed Peter Carey, and there’s all the difference.',
+      after: 'Maybe you don’t believe what I say.',
+    },
   },
   {
     id: 'return-black-peter-neligan',
@@ -549,6 +794,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Young Neligan was suspected over the missing securities but had been searching for his father’s property.',
     holmesDeduction: 'The papers and Cairns’s account clear Neligan of Carey’s murder.',
     isRedHerring: true,
+    context: {
+      before: 'You may have observed that some of them were marked with ticks, and the others—the great majority—were not.',
+      sentence: 'Those which are ticked have been traced on the London market, but the others, presumably, were still in the possession of Carey, and young Neligan, according to his own account, was anxious to recover them in order to do the right thing by his father’s creditors.',
+      after: 'After his flight he did not dare to approach the hut again for some time, but at last he forced himself to do so in order to obtain the information which he needed.',
+    },
   },
 
   {
@@ -559,6 +809,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Milverton held Lady Eva Blackwell’s private letters and threatened to publish them before her marriage.',
     holmesDeduction: 'The letters gave Milverton leverage for blackmail, not a legitimate claim to the money he demanded.',
     isRedHerring: false,
+    context: {
+      before: '“I’ll tell you, Watson.',
+      sentence: 'He is the king of all the blackmailers.',
+      after: 'Heaven help the man, and still more the woman, whose secret and reputation come into the power of Milverton!',
+    },
   },
   {
     id: 'return-charles-augustus-milverton-alias',
@@ -568,6 +823,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes used the name Escott and posed as a plumber to become familiar with Milverton’s household.',
     holmesDeduction: 'The false identity gave Holmes access to the house and information about its routines.',
     isRedHerring: false,
+    context: {
+      before: '“It was a most necessary step.',
+      sentence: 'I am a plumber with a rising business, Escott, by name.',
+      after: 'I have walked out with her each evening, and I have talked with her.',
+    },
   },
   {
     id: 'return-charles-augustus-milverton-housemaid',
@@ -577,6 +837,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The housemaid Agatha trusted Holmes while he was posing as Escott.',
     holmesDeduction: 'Her trust gave him a way to learn the household’s arrangements before the attempted burglary.',
     isRedHerring: false,
+    context: {
+      before: 'On the other hand, like all these stout, little men who do themselves well, he is a plethoric sleeper.',
+      sentence: 'Agatha—that’s my fiancée—says it is a joke in the servants’ hall that it’s impossible to wake the master.',
+      after: 'He has a secretary who is devoted to his interests, and never budges from the study all day.',
+    },
   },
   {
     id: 'return-charles-augustus-milverton-skeleton-keys',
@@ -586,6 +851,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes brought drills, a jemmy, and skeleton keys to open Milverton’s safe.',
     holmesDeduction: 'The tools let him open the safe and reach the packets of blackmail letters.',
     isRedHerring: false,
+    context: {
+      before: 'I knew that the opening of safes was a particular hobby with him, and I understood the joy which it gave him to be confronted with this green and gold monster, the dragon which held in its maw the reputations of many fair ladies.',
+      sentence: 'Turning up the cuffs of his dress-coat—he had placed his overcoat on a chair—Holmes laid out two drills, a jemmy, and several skeleton keys.',
+      after: 'I stood at the centre door with my eyes glancing at each of the others, ready for any emergency, though, indeed, my plans were somewhat vague as to what I should do if we were interrupted.',
+    },
   },
   {
     id: 'return-charles-augustus-milverton-papers',
@@ -595,6 +865,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Milverton kept packets of private letters in his safe, arranged among the papers of his victims.',
     holmesDeduction: 'The collection shows how he preserved material for repeated blackmail.',
     isRedHerring: false,
+    context: {
+      before: 'The revolver shots had roused the household.',
+      sentence: 'With perfect coolness Holmes slipped across to the safe, filled his two arms with bundles of letters, and poured them all into the fire.',
+      after: 'Again and again he did it, until the safe was empty.',
+    },
   },
   {
     id: 'return-charles-augustus-milverton-late-visitor',
@@ -604,6 +879,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A woman visited Milverton privately and later returned to confront him.',
     holmesDeduction: 'Holmes recognizes that she has a personal grievance against the blackmailer.',
     isRedHerring: false,
+    context: {
+      before: 'He had resumed his seat, the cigar still projecting at an insolent angle from the corner of his mouth.',
+      sentence: 'In front of him, in the full glare of the electric light, there stood a tall, slim, dark woman, a veil over her face, a mantle drawn round her chin.',
+      after: 'Her breath came quick and fast, and every inch of the lithe figure was quivering with strong emotion.',
+    },
   },
   {
     id: 'return-charles-augustus-milverton-shooting',
@@ -613,6 +893,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The veiled woman shot Milverton and escaped while Holmes and Watson remained in the house.',
     holmesDeduction: 'Holmes chooses not to stop or expose her, judging her revenge against the blackmailer differently from an ordinary crime.',
     isRedHerring: false,
+    context: {
+      before: 'I heard a sharp rustle, the night air blew into the heated room, and the avenger was gone.',
+      sentence: 'No interference upon our part could have saved the man from his fate, but, as the woman poured bullet after bullet into Milverton’s shrinking body I was about to spring out, when I felt Holmes’s cold, strong grasp upon my wrist.',
+      after: 'I understood the whole argument of that firm, restraining grip—that it was no affair of ours, that justice had overtaken a villain, that we had our own duties and our own objects, which were not to be lost sight of.',
+    },
   },
   {
     id: 'return-charles-augustus-milverton-moral-judgment',
@@ -622,6 +907,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes tells Lestrade that he will not help solve Milverton’s murder.',
     holmesDeduction: 'He sees Milverton’s blackmail as beyond the law’s reach and refuses to assist the investigation.',
     isRedHerring: false,
+    context: {
+      before: '“It might be a description of Watson.”',
+      sentence: '“Well, I’m afraid I can’t help you, Lestrade,” said Holmes.',
+      after: '“The fact is that I knew this fellow Milverton, that I considered him one of the most dangerous men in London, and that I think there are certain crimes which the law cannot touch, and which therefore, to some extent, justify private revenge.',
+    },
   },
 
   {
@@ -632,6 +922,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A Napoleon bust was smashed in the shop of Morse Hudson.',
     holmesDeduction: 'The vandal’s attention to particular busts suggests a search rather than a general attack on Napoleon.',
     isRedHerring: false,
+    context: {
+      before: '“It was at the shop of Morse Hudson, who has a place for the sale of pictures and statues in the Kennington Road.',
+      sentence: 'The assistant had left the front shop for an instant, when he heard a crash, and hurrying in he found a plaster bust of Napoleon, which stood with several other works of art upon the counter, lying shivered into fragments.',
+      after: 'He rushed out into the road, but, although several passers-by declared that they had noticed a man run out of the shop, he could neither see anyone nor could he find any means of identifying the rascal.',
+    },
   },
   {
     id: 'return-six-napoleons-duplicates',
@@ -641,6 +936,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The busts smashed at different locations were identical copies from the same shop.',
     holmesDeduction: 'Their shared origin narrows the search to this small batch of statues.',
     isRedHerring: false,
+    context: {
+      before: '“They are singular, not to say grotesque,” said Holmes.',
+      sentence: '“May I ask whether the two busts smashed in Dr. Barnicot’s rooms were the exact duplicates of the one which was destroyed in Morse Hudson’s shop?”',
+      after: '“They were taken from the same mould.”',
+    },
   },
   {
     id: 'return-six-napoleons-madness',
@@ -650,6 +950,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The repeated destruction was initially attributed to a person with a hatred or mania for Napoleon.',
     holmesDeduction: 'The apparent obsession is a false explanation: the vandal is searching the busts for something hidden.',
     isRedHerring: true,
+    context: {
+      before: 'And a queer madness, too.',
+      sentence: 'You wouldn’t think there was anyone living at this time of day who had such a hatred of Napoleon the First that he would break any image of him that he could see.”',
+      after: 'Holmes sank back in his chair.',
+    },
   },
   {
     id: 'return-six-napoleons-pearl',
@@ -659,6 +964,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The black pearl of the Borgias was recovered from inside a broken Napoleon bust.',
     holmesDeduction: 'The pearl explains why one particular statue had to be found and smashed.',
     isRedHerring: false,
+    context: {
+      before: 'Next instant, with a loud shout of triumph he held up one splinter, in which a round, dark object was fixed like a plum in a pudding.',
+      sentence: '“Gentlemen,” he cried, “let me introduce you to the famous black pearl of the Borgias.”',
+      after: 'Lestrade and I sat silent for a moment, and then, with a spontaneous impulse, we both broke at clapping, as at the well-wrought crisis of a play.',
+    },
   },
   {
     id: 'return-six-napoleons-beppo',
@@ -668,6 +978,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Beppo had worked where the busts were made and was linked to the violent theft of the pearl.',
     holmesDeduction: 'His access to the statues and his flight from the police connect him to the search.',
     isRedHerring: false,
+    context: {
+      before: 'The maid’s name was Lucretia Venucci, and there is no doubt in my mind that this Pietro who was murdered two nights ago was the brother.',
+      sentence: 'I have been looking up the dates in the old files of the paper, and I find that the disappearance of the pearl was exactly two days before the arrest of Beppo, for some crime of violence—an event which took place in the factory of Gelder & Co., at the very moment when these busts were being made.',
+      after: 'Now you clearly see the sequence of events, though you see them, of course, in the inverse order to the way in which they presented themselves to me.',
+    },
   },
   {
     id: 'return-six-napoleons-harker-bust',
@@ -677,6 +992,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A bust was broken in Harker’s house and the pieces were later examined by Holmes.',
     holmesDeduction: 'Holmes checks the fragments for the pearl and reconstructs the vandal’s movements.',
     isRedHerring: false,
+    context: {
+      before: 'I had not even concluded for certain that it was the pearl, but it was evident to me that he was looking for something, since he carried the bust past the other houses in order to break it in the garden which had a lamp overlooking it.',
+      sentence: 'Since Harker’s bust was one in three, the chances were exactly as I told you—two to one against the pearl being inside it.',
+      after: 'There remained two busts, and it was obvious that he would go for the London one first.',
+    },
   },
   {
     id: 'return-six-napoleons-same-batch',
@@ -686,6 +1006,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Morse Hudson said the busts in question were the only examples of that particular batch he had held for years.',
     holmesDeduction: 'The small number of matching statues makes a targeted hunt more likely than indiscriminate vandalism.',
     isRedHerring: false,
+    context: {
+      before: '“Well, I thought as you do,” said Lestrade.',
+      sentence: '“On the other hand, this Morse Hudson is the purveyor of busts in that part of London, and these three were the only ones which had been in his shop for years.',
+      after: 'So, although, as you say, there are many hundreds of statues in London, it is very probable that these three were the only ones in that district.',
+    },
   },
   {
     id: 'return-six-napoleons-reading-bust',
@@ -695,6 +1020,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes bought the last intact bust from its owner in Reading and broke it open.',
     holmesDeduction: 'The Borgia pearl inside confirms that Beppo had hidden it in one of the six statues.',
     isRedHerring: false,
+    context: {
+      before: 'The name of the murdered man linked the one event with the other.',
+      sentence: 'There only remained a single bust—the Reading one—and the pearl must be there.',
+      after: 'I bought it in your presence from the owner—and there it lies.”',
+    },
   },
 
   {
@@ -705,6 +1035,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Soames found a key left in the outer door of his rooms when he returned.',
     holmesDeduction: 'Someone had entered while he was away and had access to the scholarship paper.',
     isRedHerring: false,
+    context: {
+      before: 'The only duplicate which existed, so far as I knew, was that which belonged to my servant, Bannister—a man who has looked after my room for ten years, and whose honesty is absolutely above suspicion.',
+      sentence: 'I found that the key was indeed his, that he had entered my room to know if I wanted tea, and that he had very carelessly left the key in the door when he came out.',
+      after: 'His visit to my room must have been within a very few minutes of my leaving it.',
+    },
   },
   {
     id: 'return-three-students-paper-slips',
@@ -714,6 +1049,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The three slips of the Greek examination paper had been moved from their original place.',
     holmesDeduction: 'The intruder had begun copying the paper and was interrupted.',
     isRedHerring: false,
+    context: {
+      before: '“The moment I looked at my table, I was aware that someone had rummaged among my papers.',
+      sentence: 'The proof was in three long slips.',
+      after: 'I had left them all together.',
+    },
   },
   {
     id: 'return-three-students-table-cut',
@@ -723,6 +1063,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A fresh cut about three inches long marked Soames’s red leather writing-table.',
     holmesDeduction: 'The scratch was made by the sharp end of a student’s spiked athletic shoe.',
     isRedHerring: false,
+    context: {
+      before: 'I am prepared to swear, and so is Bannister, that it was smooth and unstained.',
+      sentence: 'Now I found a clean cut in it about three inches long—not a mere scratch, but a positive cut.',
+      after: 'Not only this, but on the table I found a small ball of black dough or clay, with specks of something which looks like sawdust in it.',
+    },
   },
   {
     id: 'return-three-students-black-clay',
@@ -732,6 +1077,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A lump of black clay was found beside the cut on the table.',
     holmesDeduction: 'Its composition matches the clay on Gilchrist’s athletic shoes.',
     isRedHerring: false,
+    context: {
+      before: 'Now I found a clean cut in it about three inches long—not a mere scratch, but a positive cut.',
+      sentence: 'Not only this, but on the table I found a small ball of black dough or clay, with specks of something which looks like sawdust in it.',
+      after: 'I am convinced that these marks were left by the man who rifled the papers.',
+    },
   },
   {
     id: 'return-three-students-gilchrist-shoes',
@@ -741,6 +1091,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Gilchrist had been practising the long jump and owned the kind of spiked shoes that could mark the desk.',
     holmesDeduction: 'The shoes connect him to the cut and the clay left by the intruder.',
     isRedHerring: false,
+    context: {
+      before: 'This young fellow had employed his afternoon at the athletic grounds, where he had been practising the jump.',
+      sentence: 'He returned carrying his jumping-shoes, which are provided, as you are aware, with several sharp spikes.',
+      after: 'As he passed your window he saw, by means of his great height, these proofs upon your table, and conjectured what they were.',
+    },
   },
   {
     id: 'return-three-students-window',
@@ -750,6 +1105,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The open window looked onto the playing fields, where the intruder could have entered or watched the room.',
     holmesDeduction: 'Holmes uses the window’s position to test how the student reached the papers.',
     isRedHerring: false,
+    context: {
+      before: 'I had left them all together.',
+      sentence: 'Now, I found that one of them was lying on the floor, one was on the side table near the window, and the third was where I had left it.”',
+      after: 'Holmes stirred for the first time.',
+    },
   },
   {
     id: 'return-three-students-daulat-ras',
@@ -759,6 +1119,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Daulat Ras, another candidate, had visited Soames to ask about the examination.',
     holmesDeduction: 'His visit makes him a possible suspect at first, but the physical clues point elsewhere.',
     isRedHerring: true,
+    context: {
+      before: 'Had anyone visited you in your room after the papers came to you?”',
+      sentence: '“Yes, young Daulat Ras, an Indian student, who lives on the same stair, came in to ask me some particulars about the examination.”',
+      after: '“For which he was entered?”',
+    },
   },
   {
     id: 'return-three-students-bannister',
@@ -768,6 +1133,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Bannister remained in the room after finding the papers disturbed and sat in a chair near the door.',
     holmesDeduction: 'His loyalty to Gilchrist explains why he protected the student and concealed the final part of the story.',
     isRedHerring: false,
+    context: {
+      before: 'Why, here, near the door.”',
+      sentence: '“That is singular, because you sat down in that chair over yonder near the corner.',
+      after: 'Why did you pass these other chairs?”',
+    },
   },
 
   {
@@ -778,6 +1148,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A golden pince-nez with broken black silk cords was found at the scene of Willoughby Smith’s murder.',
     holmesDeduction: 'The strength of the lenses shows that their owner was extremely short-sighted.',
     isRedHerring: false,
+    context: {
+      before: 'From his pocket Stanley Hopkins drew a small paper packet.',
+      sentence: 'He unfolded it and disclosed a golden pince-nez, with two broken ends of black silk cord dangling from the end of it.',
+      after: '“Willoughby Smith had excellent sight,” he added.',
+    },
   },
   {
     id: 'return-golden-pince-nez-no-footprints',
@@ -787,6 +1162,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The grass is trodden where someone crossed it, but there is no clear footprint to identify the visitor’s shoe or size.',
     holmesDeduction: 'With no usable trail to identify the visitor, Holmes relies on the abandoned pince-nez to infer an extremely short-sighted wearer.',
     isRedHerring: false,
+    context: {
+      before: 'There could be no question, however, that someone had passed along the grass border which lines the path, and that he had done so in order to avoid leaving a track.',
+      sentence: 'I could not find anything in the nature of a distinct impression, but the grass was trodden down, and someone had undoubtedly passed.',
+      after: 'It could only have been the murderer, since neither the gardener nor anyone else had been there that morning, and the rain had only begun during the night.”',
+    },
   },
   {
     id: 'return-golden-pince-nez-dying-words',
@@ -796,6 +1176,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A maid heard Smith say, “The professor,” followed by “it was she.”',
     holmesDeduction: 'The words indicate that a woman, not Professor Coram, attacked Smith.',
     isRedHerring: false,
+    context: {
+      before: 'The professor declares that he heard the distant cry, but that he knows nothing more.',
+      sentence: 'He can give no explanation of the young man’s last words, ‘The professor—it was she,’ but imagines that they were the outcome of delirium.',
+      after: 'He believes that Willoughby Smith had not an enemy in the world, and can give no reason for the crime.',
+    },
   },
   {
     id: 'return-golden-pince-nez-blindness',
@@ -805,6 +1190,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The pince-nez lenses were so strong that their owner would be helpless without them.',
     holmesDeduction: 'Holmes infers that the visitor would have struggled to move through an unfamiliar house after losing the glasses.',
     isRedHerring: false,
+    context: {
+      before: 'But for the fortunate chance of the dying man having seized these, I am not sure that we could ever have reached our solution.',
+      sentence: 'It was clear to me, from the strength of the glasses, that the wearer must have been very blind and helpless when deprived of them.',
+      after: 'When you asked me to believe that she walked along a narrow strip of grass without once making a false step, I remarked, as you may remember, that it was a noteworthy performance.',
+    },
   },
   {
     id: 'return-golden-pince-nez-coram-agitation',
@@ -814,6 +1204,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Professor Coram was sitting up in bed, visibly agitated, when the household reported Smith’s death.',
     holmesDeduction: 'His reaction and knowledge of the visitor suggest he knows more than he first admits.',
     isRedHerring: false,
+    context: {
+      before: 'Leaving Susan with the body, she hurried to the professor’s room.',
+      sentence: 'He was sitting up in bed, horribly agitated, for he had heard enough to convince him that something terrible had occurred.',
+      after: 'Mrs. Marker is prepared to swear that the professor was still in his night-clothes, and indeed it was impossible for him to dress without the help of Mortimer, whose orders were to come at twelve o’clock.',
+    },
   },
   {
     id: 'return-golden-pince-nez-study-intruder',
@@ -823,6 +1218,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes concludes that someone had entered the house cautiously from outside and reached the study.',
     holmesDeduction: 'The intruder had come to recover papers, not to attack Smith as part of a planned murder.',
     isRedHerring: false,
+    context: {
+      before: 'Meanwhile I will reconstruct what is past for your benefit, so that you may know the information which I still require.',
+      sentence: '“A lady yesterday entered your study.',
+      after: 'She came with the intention of possessing herself of certain documents which were in your bureau.',
+    },
   },
   {
     id: 'return-golden-pince-nez-russian-papers',
@@ -832,6 +1232,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A packet of political papers was concealed in the house and was of importance to the visitor.',
     holmesDeduction: 'The woman had returned to retrieve the documents connected with the Russian revolutionary Brotherhood.',
     isRedHerring: false,
+    context: {
+      before: 'The drawers, it seems, were always open, and nothing of value was kept in them.',
+      sentence: 'There were some papers of importance in the cupboard, but there were no signs that this had been tampered with, and the professor assures me that nothing was missing.',
+      after: 'It is certain that no robbery has been committed.',
+    },
   },
   {
     id: 'return-golden-pince-nez-anna',
@@ -841,6 +1246,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The visitor is revealed to be Anna, Coram’s wife, who had been hiding after escaping from Russia.',
     holmesDeduction: 'Her search for the packet brought her into conflict with Smith, who surprised her in the study.',
     isRedHerring: false,
+    context: {
+      before: 'For the first time the old man stirred.',
+      sentence: '“God bless you, Anna!” he cried.',
+      after: '“God bless you!”',
+    },
   },
   {
     id: 'return-golden-pince-nez-poison',
@@ -850,6 +1260,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes tried to take a small phial from Anna after she disclosed her identity; she had already taken poison.',
     holmesDeduction: 'Her death follows her confession and prevents the case from ending in a trial.',
     isRedHerring: false,
+    context: {
+      before: '“Stop her!” cried Holmes.',
+      sentence: 'He had bounded across the room and had wrenched a small phial from her hand.',
+      after: '“Too late!” she said, sinking back on the bed.',
+    },
   },
 
   {
@@ -860,6 +1275,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Godfrey Staunton vanished shortly before the Cambridge rugby match, alarming his teammate Cyril Overton.',
     holmesDeduction: 'His absence is a private emergency rather than an unexplained sporting desertion.',
     isRedHerring: false,
+    context: {
+      before: 'The last that the porter saw of them, they were almost running down the street in the direction of the Strand.',
+      sentence: 'This morning Godfrey’s room was empty, his bed had never been slept in, and his things were all just as I had seen them the night before.',
+      after: 'He had gone off at a moment’s notice with this stranger, and no word has come from him since.',
+    },
   },
   {
     id: 'return-missing-three-quarter-telegram',
@@ -869,6 +1289,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Shortly after disappearing, Staunton sends Dr. Armstrong an urgent telegram: “Stand by us for God’s sake!”',
     holmesDeduction: 'The word “us” suggests that Staunton is with someone else, leading Holmes to his gravely ill secret wife.',
     isRedHerring: false,
+    context: {
+      before: 'Holmes sighed, wearily.',
+      sentence: '“A most urgent telegram was dispatched to you from London by Godfrey Staunton at six-fifteen yesterday evening—a telegram which is undoubtedly associated with his disappearance—and yet you have not had it.',
+      after: 'It is most culpable.',
+    },
   },
   {
     id: 'return-missing-three-quarter-armstrong',
@@ -878,6 +1303,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Dr. Armstrong repeatedly drove away from the area and refused to explain his movements.',
     holmesDeduction: 'Holmes follows the doctor because he is helping Staunton, not because he abducted him.',
     isRedHerring: true,
+    context: {
+      before: 'Holmes popped a sheet of paper before the doctor’s eyes.',
+      sentence: '“Then perhaps you will explain this receipted bill for thirteen guineas, paid by Mr. Godfrey Staunton last month to Dr. Leslie Armstrong, of Cambridge.',
+      after: 'I picked it out from among the papers upon his desk.”',
+    },
   },
   {
     id: 'return-missing-three-quarter-staunton-wife',
@@ -887,6 +1317,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Staunton had secretly married his landlady’s daughter, who was gravely ill.',
     holmesDeduction: 'His disappearance was driven by concern for his wife and the family’s disapproval.',
     isRedHerring: false,
+    context: {
+      before: 'Their secret was known to no one save to me and to one excellent servant, who has at present gone for assistance to Trumpington.',
+      sentence: 'But at last there came a terrible blow in the shape of dangerous illness to his wife.',
+      after: 'It was consumption of the most virulent kind.',
+    },
   },
   {
     id: 'return-missing-three-quarter-hidden-room',
@@ -896,6 +1331,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes finds Staunton at a house where he is staying beside his sick wife.',
     holmesDeduction: 'The location resolves the disappearance without evidence of a criminal abduction.',
     isRedHerring: false,
+    context: {
+      before: 'So absorbed was he by his bitter grief, that he never looked up until Holmes’s hand was on his shoulder.',
+      sentence: '“Are you Mr. Godfrey Staunton?”',
+      after: '“Yes, yes, I am—but you are too late.',
+    },
   },
   {
     id: 'return-missing-three-quarter-private-marriage',
@@ -905,6 +1345,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Staunton had married without the approval of his wealthy uncle, Lord Mount-James.',
     holmesDeduction: 'The family conflict explains why Staunton kept his marriage and wife from public view.',
     isRedHerring: false,
+    context: {
+      before: 'Knowing as much as you do, the situation is very easily explained.',
+      sentence: 'A year ago Godfrey Staunton lodged in London for a time and became passionately attached to his landlady’s daughter, whom he married.',
+      after: 'She was as good as she was beautiful and as intelligent as she was good.',
+    },
   },
   {
     id: 'return-missing-three-quarter-armstrong-explanation',
@@ -914,6 +1359,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Armstrong explains that Staunton left the match to be with his wife and that he had been helping him.',
     holmesDeduction: 'His account confirms the domestic reason for Staunton’s absence.',
     isRedHerring: false,
+    context: {
+      before: 'It was consumption of the most virulent kind.',
+      sentence: 'The poor boy was half crazed with grief, and yet he had to go to London to play this match, for he could not get out of it without explanations which would expose his secret.',
+      after: 'I tried to cheer him up by wire, and he sent me one in reply, imploring me to do all I could.',
+    },
   },
   {
     id: 'return-missing-three-quarter-compunction',
@@ -923,6 +1373,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Armstrong says his compunction at leaving Staunton alone caused him to turn his carriage back.',
     holmesDeduction: 'His stated moral concern explains why he returned to help Staunton.',
     isRedHerring: false,
+    context: {
+      before: '“I had misjudged you.',
+      sentence: 'I thank heaven that my compunction at leaving poor Staunton all alone in this plight caused me to turn my carriage back and so to make your acquaintance.',
+      after: 'Knowing as much as you do, the situation is very easily explained.',
+    },
   },
 
   {
@@ -933,6 +1388,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Lady Brackenstall said three masked burglars entered, bound her and the maid, and killed Sir Eustace.',
     holmesDeduction: 'The account is a cover story; Holmes finds the scene inconsistent with a burglary.',
     isRedHerring: true,
+    context: {
+      before: 'I see that these candles in the mantelpiece have been lighted.”',
+      sentence: '“Yes, it was by their light and that of the lady’s bedroom candle, that the burglars saw their way about.”',
+      after: '“And what did they take?”',
+    },
   },
   {
     id: 'return-abbey-grange-broken-bell-rope',
@@ -942,6 +1402,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A bell-rope had been cut and used to bind Lady Brackenstall and her maid.',
     holmesDeduction: 'The rope’s condition and placement help Holmes test whether the reported intruders were real.',
     isRedHerring: true,
+    context: {
+      before: 'We must make it appear that burglars had done the thing.',
+      sentence: 'Theresa kept on repeating our story to her mistress, while I swarmed up and cut the rope of the bell.',
+      after: 'Then I lashed her in her chair, and frayed out the end of the rope to make it look natural, else they would wonder how in the world a burglar could have got up there to cut it.',
+    },
   },
   {
     id: 'return-abbey-grange-wine-glasses',
@@ -951,6 +1416,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Three glasses and a decanter stood on the table in the room where Sir Eustace died.',
     holmesDeduction: 'Holmes concludes that two glasses were used and their dregs poured into a third to suggest three visitors.',
     isRedHerring: true,
+    context: {
+      before: 'What is this?”',
+      sentence: 'The three glasses were grouped together, all of them tinged with wine, and one of them containing some dregs of beeswing.',
+      after: 'The bottle stood near them, two-thirds full, and beside it lay a long, deeply stained cork.',
+    },
   },
   {
     id: 'return-abbey-grange-poker',
@@ -960,6 +1430,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Sir Eustace had been struck on the head, and a poker lay among the weapons in the room.',
     holmesDeduction: 'The injury is consistent with a blow delivered during a fight, not necessarily a planned burglary.',
     isRedHerring: false,
+    context: {
+      before: '“Sir Eustace is dead, then?”',
+      sentence: '“Yes, his head was knocked in with his own poker.”',
+      after: '“Sir Eustace Brackenstall, the driver tells me.”',
+    },
   },
   {
     id: 'return-abbey-grange-marital-abuse',
@@ -969,6 +1444,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Lady Brackenstall says her marriage to Sir Eustace had been unhappy and that he treated her cruelly.',
     holmesDeduction: 'Her account gives the sailor a reason to intervene when Sir Eustace attacked her.',
     isRedHerring: false,
+    context: {
+      before: 'Again I heard from her own lips things that made my blood boil, and again I cursed this brute who mishandled the woman I loved.',
+      sentence: 'Well, gentlemen, I was standing with her just inside the window, in all innocence, as God is my judge, when he rushed like a madman into the room, called her the vilest name that a man could use to a woman, and welted her across the face with the stick he had in his hand.',
+      after: 'I had sprung for the poker, and it was a fair fight between us.',
+    },
   },
   {
     id: 'return-abbey-grange-captain-crocker',
@@ -978,6 +1458,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Captain Crocker admits that he struck Sir Eustace while defending Lady Brackenstall.',
     holmesDeduction: 'Holmes concludes that the death occurred in self-defence rather than as a planned murder.',
     isRedHerring: false,
+    context: {
+      before: 'Well, gentlemen, I was standing with her just inside the window, in all innocence, as God is my judge, when he rushed like a madman into the room, called her the vilest name that a man could use to a woman, and welted her across the face with the stick he had in his hand.',
+      sentence: 'I had sprung for the poker, and it was a fair fight between us.',
+      after: 'See here, on my arm, where his first blow fell.',
+    },
   },
   {
     id: 'return-abbey-grange-maid-account',
@@ -987,6 +1472,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The maid Theresa Wright corroborates Lady Brackenstall’s account of the alleged burglary.',
     holmesDeduction: 'Her corroboration is part of the cover story concealing Captain Crocker’s role.',
     isRedHerring: true,
+    context: {
+      before: 'Well, well, the point is a minor one, and when you have Randall you will probably find no difficulty in securing his accomplice.',
+      sentence: 'The lady’s story certainly seems to be corroborated, if it needed corroboration, by every detail which we see before us.”',
+      after: 'He walked to the French window and threw it open.',
+    },
   },
   {
     id: 'return-abbey-grange-vox-dei',
@@ -996,6 +1486,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'In a private mock trial, Holmes declares Crocker acquitted and says, “Vox populi, vox Dei.”',
     holmesDeduction: 'The phrase is Holmes’s moral judgment in an improvised trial, not proof of divine intervention.',
     isRedHerring: false,
+    context: {
+      before: '“Not guilty, my lord,” said I.',
+      sentence: '“Vox populi, vox Dei.',
+      after: 'You are acquitted, Captain Crocker.',
+    },
   },
 
   {
@@ -1006,6 +1501,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A letter from a foreign ruler disappeared from Trelawney Hope’s locked dispatch-box.',
     holmesDeduction: 'Its political importance makes recovery more urgent than identifying a conventional thief.',
     isRedHerring: false,
+    context: {
+      before: '“That can be done in a very few words, Mr. Holmes.',
+      sentence: 'The letter—for it was a letter from a foreign potentate—was received six days ago.',
+      after: 'It was of such importance that I have never left it in my safe, but have taken it across each evening to my house in Whitehall Terrace, and kept it in my bedroom in a locked despatch-box.',
+    },
   },
   {
     id: 'return-second-stain-foreign-suspicion',
@@ -1015,6 +1515,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The Prime Minister and Hope feared that a foreign power had obtained the letter.',
     holmesDeduction: 'The international stakes make espionage plausible, but the theft came from within Hope’s household.',
     isRedHerring: true,
+    context: {
+      before: 'To whom would the thief take it?',
+      sentence: 'To one of several international spies and secret agents, whose names are tolerably familiar to me.',
+      after: 'There are three who may be said to be the heads of their profession.',
+    },
   },
   {
     id: 'return-second-stain-lucas-murder',
@@ -1024,6 +1529,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Eduardo Lucas was found murdered in his house on the same night Hope’s letter vanished.',
     holmesDeduction: 'The two events are linked: Lucas had obtained the letter and was killed during its recovery.',
     isRedHerring: false,
+    context: {
+      before: 'That’s the question that beats in my brain like a hammer.',
+      sentence: 'Was it, indeed, a coincidence that Lucas should meet his death on the night when the letter disappeared?',
+      after: 'Did the letter ever reach him?',
+    },
   },
   {
     id: 'return-second-stain-second-stain',
@@ -1033,6 +1543,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The carpet’s stain did not line up with the stain on the floor until the carpet was turned around.',
     holmesDeduction: 'Holmes infers a visitor moved the carpet and checks the hidden cavity beneath a floorboard, but it is empty.',
     isRedHerring: false,
+    context: {
+      before: 'See for yourself.”',
+      sentence: 'As he spoke he turned over another portion of the carpet, and there, sure enough, was a great crimson spill upon the square white facing of the old-fashioned floor.',
+      after: '“What do you make of that, Mr. Holmes?”',
+    },
   },
   {
     id: 'return-second-stain-private-visitors',
@@ -1042,6 +1557,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Hope said that only a small group of trusted servants and his wife could enter the room where the letter was kept.',
     holmesDeduction: 'The restricted access points Holmes toward someone with intimate knowledge of the letter.',
     isRedHerring: false,
+    context: {
+      before: '“Who did know of the existence of that letter?”',
+      sentence: '“No one in the house.”',
+      after: '“Surely your wife knew?”',
+    },
   },
   {
     id: 'return-second-stain-hopes-wife',
@@ -1051,6 +1571,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Lady Hilda admits she gave Lucas the diplomatic letter in exchange for an indiscreet letter of her own.',
     holmesDeduction: 'After Lucas hid the document beneath the carpet, she returned to retrieve it and protect her husband.',
     isRedHerring: false,
+    context: {
+      before: '“Quick, madam, the time grows short!”',
+      sentence: '“It was a letter of mine, Mr. Holmes, an indiscreet letter written before my marriage—a foolish letter, a letter of an impulsive, loving girl.',
+      after: 'I meant no harm, and yet he would have thought it criminal.',
+    },
   },
   {
     id: 'return-second-stain-holmes-recovery',
@@ -1060,6 +1585,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Lady Hilda produces the blue envelope from her writing-desk, and Holmes places it back in the dispatch-box.',
     holmesDeduction: 'Holmes arranges the return after establishing that she has the letter and agreeing to protect her.',
     isRedHerring: false,
+    context: {
+      before: 'The Premier snatched the blue envelope from his hand.',
+      sentence: '“Yes, it is it—and the letter is intact.',
+      after: 'Hope, I congratulate you.”',
+    },
   },
   {
     id: 'return-second-stain-holmes-discretion',
@@ -1069,5 +1599,10 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes declines to explain to the Prime Minister how the letter came back into the box.',
     holmesDeduction: 'He considers the private secret more important to preserve than the details of his solution.',
     isRedHerring: false,
+    context: {
+      before: '“Come, friend Watson, the curtain rings up for the last act.',
+      sentence: 'You will be relieved to hear that there will be no war, that the Right Honourable Trelawney Hope will suffer no setback in his brilliant career, that the indiscreet Sovereign will receive no punishment for his indiscretion, that the Prime Minister will have no European complication to deal with, and that with a little tact and management upon our part nobody will be a penny the worse for what might have been a very ugly incident.”',
+      after: 'My mind filled with admiration for this extraordinary man.',
+    },
   },
 ];

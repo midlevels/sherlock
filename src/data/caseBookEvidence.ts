@@ -98,6 +98,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes tells Damery that he believes Gruner killed his first wife in an apparent accident on the Splügen Pass.',
     holmesDeduction: 'The suspicion gives Holmes reason to investigate Gruner, but it is not direct proof of the murder.',
     isRedHerring: false,
+    context: {
+      before: "It was a purely technical legal point and the suspicious death of a witness that saved him!",
+      sentence: "I am as sure that he killed his wife when the so-called 'accident' happened in the Splügen Pass as if I had seen him do it.",
+      after: "I knew, also, that he had come to England, and had a presentiment that sooner or later he would find me some work to do.",
+    },
   },
   {
     id: 'casebook-client-lady-eva-engagement',
@@ -107,6 +112,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Violet de Merville is engaged to Gruner despite warnings about his past, and she refuses Holmes’s attempt to dissuade her.',
     holmesDeduction: 'Her loyalty to Gruner means that merely repeating accusations is unlikely to change her mind.',
     isRedHerring: false,
+    context: {
+      before: "'I rather thought I should see you sooner or later, Mr. Holmes,' said he.",
+      sentence: "'You have been engaged, no doubt, by General de Merville to endeavour to stop my marriage with his daughter, Violet.",
+      after: "That is so, is it not?'",
+    },
   },
   {
     id: 'casebook-client-gruner-book',
@@ -116,6 +126,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Kitty Winter describes Gruner’s book of women as containing photographs, names and personal details.',
     holmesDeduction: 'The record can expose Gruner’s treatment of women more forcefully than general accusations about his character.',
     isRedHerring: false,
+    context: {
+      before: "He had it all in that book.",
+      sentence: "Snapshot photographs, names, details, everything about them.",
+      after: "It was a beastly book—a book no man, even if he had come from the gutter, could have put together.",
+    },
   },
   {
     id: 'casebook-client-kitty-testimony',
@@ -125,6 +140,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Winter says she was once Gruner’s lover and describes his cold remarks about people who later died.',
     holmesDeduction: 'Her first-hand experience supports the warning about Gruner, though her account does not independently prove every suspected crime.',
     isRedHerring: false,
+    context: {
+      before: "If ever you saw flame and ice face to face, it was those two women.",
+      sentence: "\"'I'll tell you who I am,' she cried, springing out of her chair, her mouth all twisted with passion—'I am his last mistress.",
+      after: "I am one of a hundred that he has tempted and used and ruined and thrown into the refuse heap, as he will you also.",
+    },
   },
   {
     id: 'casebook-client-chinese-collection',
@@ -134,6 +154,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Gruner keeps a valuable Chinese pottery collection and has written a book on the subject.',
     holmesDeduction: 'His expertise provides Holmes with a way to approach him under the pretext of discussing pottery.',
     isRedHerring: false,
+    context: {
+      before: "He is a man with a considerable artistic side to his nature.",
+      sentence: "He is, I believe, a recognized authority upon Chinese pottery, and has written a book upon the subject.\"",
+      after: "\"A complex mind,\" said Holmes.",
+    },
   },
   {
     id: 'casebook-client-stick-assault',
@@ -143,6 +168,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A newspaper reports that two men armed with sticks attacked Holmes outside the Café Royal, leaving him seriously injured.',
     holmesDeduction: 'The attack is consistent with the danger Damery warned about and does not disprove the case against Gruner.',
     isRedHerring: false,
+    context: {
+      before: "\"We learn with regret that Mr. Sherlock Holmes, the well-known private detective, was the victim this morning of a murderous assault which has left him in a precarious position.",
+      sentence: "There are no exact details to hand, but the event seems to have occurred about twelve o'clock in Regent Street, outside the Café Royal.",
+      after: "The attack was made by two men armed with sticks, and Mr. Holmes was beaten about the head and body, receiving injuries which the doctors describe as most serious.",
+    },
   },
   {
     id: 'casebook-client-holmes-disguise',
@@ -152,6 +182,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Watson poses as Dr. Hill Barton, a Chinese-pottery specialist, while Holmes enters Gruner’s private study.',
     holmesDeduction: 'Watson distracts Gruner, giving Holmes a chance to take the private book.',
     isRedHerring: false,
+    context: {
+      before: "\"What am I to do with it?\"",
+      sentence: "Holmes handed me a card upon which was printed: \"Dr. Hill Barton, 369 Half Moon Street.\"",
+      after: "\"That is your name for the evening, Watson.",
+    },
   },
   {
     id: 'casebook-client-gruner-disfigured',
@@ -161,6 +196,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Kitty Winter throws acid at Gruner, badly disfiguring his face.',
     holmesDeduction: 'The injury is an act of revenge by Winter, not evidence that the earlier accusations against Gruner were false.',
     isRedHerring: false,
+    context: {
+      before: "I remember that one of them fainted as I knelt by the injured man and turned that awful face to the light of the lamp.",
+      sentence: "The vitriol was eating into it everywhere and dripping from the ears and the chin.",
+      after: "One eye was already white and glazed.",
+    },
   },
   {
     id: 'casebook-soldier-dodd-search',
@@ -170,6 +210,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'James Dodd says Godfrey Emsworth stopped corresponding with him after the Boer War, unlike the close friend he knew in the regiment.',
     holmesDeduction: 'The abrupt silence suggests that something has prevented Godfrey from contacting his friend.',
     isRedHerring: false,
+    context: {
+      before: "I spoke to the station-master and also to the innkeeper in the village.",
+      sentence: "I simply asked if they knew anything of my old comrade, Godfrey Emsworth.",
+      after: "Both of them assured me that he had gone for a voyage round the world.",
+    },
   },
   {
     id: 'casebook-soldier-voyage-story',
@@ -179,6 +224,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Colonel Emsworth tells Dodd that Godfrey has gone on a voyage around the world and will be away for a year.',
     holmesDeduction: 'The explanation conflicts with Dodd’s knowledge of Godfrey and appears to conceal his whereabouts.',
     isRedHerring: false,
+    context: {
+      before: "This time I had a reply, short and gruff.",
+      sentence: "Godfrey had gone on a voyage round the world, and it was not likely that he would be back for a year.",
+      after: "That was all.",
+    },
   },
   {
     id: 'casebook-soldier-pale-face',
@@ -188,6 +238,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Dodd reports seeing a very pale face at a ground-floor window; its eyes met his before the figure disappeared.',
     holmesDeduction: 'Dodd’s observation points to a living person watching from the grounds, not a ghost.',
     isRedHerring: false,
+    context: {
+      before: "His figure was framed in this gap.",
+      sentence: "The window came down to the ground and I could see the whole length of it, but it was his face which held my gaze.",
+      after: "He was deadly pale—never have I seen a man so white.",
+    },
   },
   {
     id: 'casebook-soldier-closing-door',
@@ -197,6 +252,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'After following the figure outside, Dodd hears a door close ahead of him among the garden paths.',
     holmesDeduction: 'The sound supports his conclusion that the figure entered one of the outbuildings.',
     isRedHerring: false,
+    context: {
+      before: "I stood hesitating, and as I did so I heard distinctly the sound of a closing door.",
+      sentence: "It was not behind me in the house, but ahead of me, somewhere in the darkness.",
+      after: "That was enough, Mr. Holmes, to assure me that what I had seen was not a vision.",
+    },
   },
   {
     id: 'casebook-soldier-locked-lodge',
@@ -206,6 +266,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A detached building in the garden has curtained windows and shutters; a small, bearded man locks it when he leaves.',
     holmesDeduction: 'The deliberate isolation of the lodge suggests that someone is being kept out of sight there.',
     isRedHerring: false,
+    context: {
+      before: "When all was dark and quiet, I slipped out of my window and made my way as silently as possible to the mysterious lodge.",
+      sentence: "\"I have said that it was heavily curtained, but now I found that the windows were shuttered as well.",
+      after: "Some light, however, was breaking through one of them, so I concentrated my attention upon this.",
+    },
   },
   {
     id: 'casebook-soldier-godfrey-in-lodge',
@@ -215,6 +280,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Looking through a gap in the lodge shutter, Dodd recognizes Godfrey by his familiar shoulders, though he cannot see his face.',
     holmesDeduction: 'Dodd has located his friend, but the reason Godfrey is hidden remains unexplained.',
     isRedHerring: false,
+    context: {
+      before: "However, I had little thought to spare upon such details, for a second man was seated with his back to the window, and I could swear that this second man was Godfrey.",
+      sentence: "I could not see his face, but I knew the familiar slope of his shoulders.",
+      after: "He was leaning upon his elbow in an attitude of great melancholy, his body turned towards the fire.",
+    },
   },
   {
     id: 'casebook-soldier-leprosy-theory',
@@ -224,6 +294,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes considers leprosy as one possible explanation for the family’s secrecy and Godfrey’s pale, altered appearance.',
     holmesDeduction: 'He presents this as a provisional theory, then tests it with a specialist rather than treating it as established fact.',
     isRedHerring: false,
+    context: {
+      before: "We will now apply this principle to the case in point.",
+      sentence: "As it was first presented to me, there were three possible explanations of the seclusion or incarceration of this gentleman in an outhouse of his father's mansion.",
+      after: "There was the explanation that he was in hiding for a crime, or that he was mad and that they wished to avoid an asylum, or that he had some disease which caused his segregation.",
+    },
   },
   {
     id: 'casebook-soldier-ichthyosis-diagnosis',
@@ -233,6 +308,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Sir James Saunders identifies Godfrey’s condition as ichthyosis, a scale-like skin disorder, not leprosy; he says it is non-infective.',
     holmesDeduction: 'The diagnosis explains the family’s fear and secrecy without requiring a criminal or supernatural explanation.',
     isRedHerring: false,
+    context: {
+      before: "\"What?\"",
+      sentence: "\"A well-marked case of pseudo-leprosy or ichthyosis, a scale-like affection of the skin, unsightly, obstinate, but possibly curable, and certainly non-infective.",
+      after: "Yes, Mr. Holmes, the coincidence is a remarkable one.",
+    },
   },
   {
     id: 'casebook-mazarin-missing-diamond',
@@ -242,6 +322,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The great yellow Mazarin stone has been stolen, and recovering the diamond—not merely arresting suspects—is Holmes’s immediate aim.',
     holmesDeduction: 'Holmes must locate the stone itself before the case can be considered complete.',
     isRedHerring: false,
+    context: {
+      before: "Billy told me—the missing Crown jewel!\"",
+      sentence: "\"Yes, the great yellow Mazarin stone.",
+      after: "I've cast my net and I have my fish.",
+    },
   },
   {
     id: 'casebook-mazarin-sylvius-merton',
@@ -251,6 +336,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes names Count Negretto Sylvius and boxer Sam Merton as the men caught in his investigation of the theft.',
     holmesDeduction: 'Holmes regards Sylvius as the calculating partner and Merton as the muscle he has recruited.',
     isRedHerring: false,
+    context: {
+      before: "You can give it to Scotland Yard, with my love and a parting blessing.",
+      sentence: "Sylvius is the name—Count Negretto Sylvius.",
+      after: "Write it down, man, write it down!",
+    },
   },
   {
     id: 'casebook-mazarin-airgun',
@@ -260,6 +350,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes traces Sylvius to a workshop where an air-gun was made and expects the weapon may be used against his decoy.',
     holmesDeduction: 'The weapon supplies a possible means of attack, but the decoy allows Holmes to watch the suspects without exposing himself.',
     isRedHerring: false,
+    context: {
+      before: "I followed him to old Straubenzee's workshop in the Minories.",
+      sentence: "Straubenzee made the air-gun—a very pretty bit of work, as I understand, and I rather fancy it is in the opposite window at the present moment.",
+      after: "Have you seen the dummy?",
+    },
   },
   {
     id: 'casebook-mazarin-wax-dummy',
@@ -269,6 +364,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A wax figure dressed as Holmes sits in the familiar armchair, facing the window as if absorbed in a book.',
     holmesDeduction: 'The decoy makes an observer believe Holmes is in the room while Holmes keeps watch from elsewhere.',
     isRedHerring: false,
+    context: {
+      before: "Dr. Watson could not restrain a cry of amazement.",
+      sentence: "There was a facsimile of his old friend, dressing-gown and all, the face turned three-quarters towards the window and downwards, as though reading an invisible book, while the body was sunk deep in an arm-chair.",
+      after: "Billy detached the head and held it in the air.",
+    },
   },
   {
     id: 'casebook-mazarin-sylvius-visit',
@@ -278,6 +378,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Sylvius comes to Baker Street and denies knowing where the diamond is, despite Holmes’s claim that he has tracked the stolen stone.',
     holmesDeduction: 'Holmes uses the confrontation to pressure Sylvius, while acknowledging that he has not yet found the diamond.',
     isRedHerring: false,
+    context: {
+      before: "He knows, we may conjecture, nothing of what has occurred.\"",
+      sentence: "The door opened to admit a thin, austere figure with a hatchet face and drooping mid-Victorian whiskers of a glossy blackness which hardly corresponded with the rounded shoulders and feeble gait.",
+      after: "Holmes advanced affably, and shook an unresponsive hand.",
+    },
   },
   {
     id: 'casebook-mazarin-holmes-bluff',
@@ -287,6 +392,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes admits to Watson that he has evidence against the suspects but does not know where the diamond is.',
     holmesDeduction: 'The admission distinguishes his strong case against the men from the still-unresolved location of the jewel.',
     isRedHerring: false,
+    context: {
+      before: "\"I put it all upon the table.",
+      sentence: "But one card is missing.",
+      after: "It's the King of Diamonds.",
+    },
   },
   {
     id: 'casebook-mazarin-cantlemere-suspicion',
@@ -296,6 +406,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Lord Cantlemere arrives sceptical of Holmes’s ability and is impatient for a result.',
     holmesDeduction: 'His scepticism is not evidence of wrongdoing; Holmes turns the encounter into a demonstration of the recovery.',
     isRedHerring: false,
+    context: {
+      before: "\"The case is but half finished; the details can wait.",
+      sentence: "No doubt, Lord Cantlemere, your pleasure in telling of this successful result in the exalted circle to which you return will be some small atonement for my practical joke.",
+      after: "Billy, you will show his lordship out, and tell Mrs. Hudson that I should be glad if she would send up dinner for two as soon as possible.\"",
+    },
   },
   {
     id: 'casebook-mazarin-stone-produced',
@@ -305,6 +420,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'At Holmes’s request, Cantlemere finds the Mazarin stone in his own overcoat pocket; Holmes says he placed it there earlier.',
     holmesDeduction: 'The recovered stone ends the immediate search, while the placement is Holmes’s practical joke rather than an accusation against Cantlemere.',
     isRedHerring: false,
+    context: {
+      before: "Also that I can never resist a dramatic situation.",
+      sentence: "I took the liberty—the very great liberty, I admit—of putting the stone into your pocket at the beginning of our interview.\"",
+      after: "The old peer stared from the stone to the smiling face before him.",
+    },
   },
   {
     id: 'casebook-gables-house-offer',
@@ -314,6 +434,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A supposed house agent offers Mary Maberley an unusually attractive price but insists that everything in the house remain untouched.',
     holmesDeduction: 'The insistence on the contents suggests that the buyer wants a particular object rather than the property.',
     isRedHerring: false,
+    context: {
+      before: "I was ready to buy the house and everything in it.",
+      sentence: "I offered any price she cared to ask.",
+      after: "I only tried the other way when everything else had failed.",
+    },
   },
   {
     id: 'casebook-gables-recent-arrival',
@@ -323,6 +448,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes learns that Douglas Maberley’s belongings have recently come back to his mother’s house from Italy.',
     holmesDeduction: 'The timing makes his effects a plausible target of the otherwise strange purchase offer.',
     isRedHerring: false,
+    context: {
+      before: "'Lucerne.'",
+      sentence: "These are from Italy.\"",
+      after: "\"They are poor Douglas's things.\"",
+    },
   },
   {
     id: 'casebook-gables-servant-intruder',
@@ -332,6 +462,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Mrs. Maberley reports that a man posing as a servant entered the house and tried to search among the contents.',
     holmesDeduction: 'The false role supports Holmes’s suspicion that someone is trying to locate an item inside the house.',
     isRedHerring: false,
+    context: {
+      before: "I set the gang at work.",
+      sentence: "One of them got into the house as servant.",
+      after: "I wanted to do the thing honestly.",
+    },
   },
   {
     id: 'casebook-gables-steve-dixie',
@@ -341,6 +476,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Steve Dixie bursts into Baker Street and warns Holmes to keep away from the Three Gables case.',
     holmesDeduction: 'The intimidation ties the house inquiry to people prepared to use force to stop Holmes.',
     isRedHerring: false,
+    context: {
+      before: "\"I've wanted to meet you for some time,\" said Holmes.",
+      sentence: "\"I won't ask you to sit down, for I don't like the smell of you, but aren't you Steve Dixie, the bruiser?",
+      after: "\"That's my name, Masser Holmes, and you'll get put through it for sure if you give me any lip.\"",
+    },
   },
   {
     id: 'casebook-gables-douglas-manuscript',
@@ -350,6 +490,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Douglas wrote a novel based on his relationship with Isadora Klein and sent his mother a copy.',
     holmesDeduction: 'The manuscript gives Isadora a reason to search the house and prevent the story from reaching its publisher.',
     isRedHerring: false,
+    context: {
+      before: "Then came Douglas's sudden death.",
+      sentence: "So long as that other manuscript was in the world there was no safety for me.",
+      after: "Of course, it must be among his effects, and these would be returned to his mother.",
+    },
   },
   {
     id: 'casebook-gables-klein-admission',
@@ -359,6 +504,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Klein admits that she hired men to drive Douglas away and later sent a gang to find the manuscript after he died.',
     holmesDeduction: 'Her account links the pressure on Mary Maberley to the manuscript, not to the house itself.',
     isRedHerring: false,
+    context: {
+      before: "\"Exactly!",
+      sentence: "But does the name Isadora Klein convey nothing to you?",
+      after: "She was, of course, the celebrated beauty.",
+    },
   },
   {
     id: 'casebook-gables-publisher-copy',
@@ -368,6 +518,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Klein says Douglas made two copies of the book, but the publisher had not received its copy before Douglas’s sudden death.',
     holmesDeduction: 'The absent copy explains why Klein believes another manuscript may still expose their story.',
     isRedHerring: false,
+    context: {
+      before: "He wrote to me and sent me a copy of his book that I might have the torture of anticipation.",
+      sentence: "There were two copies, he said—one for me, one for his publisher.\"",
+      after: "\"How did you know the publisher's had not reached him?\"",
+    },
   },
   {
     id: 'casebook-gables-furniture-misdirection',
@@ -377,6 +532,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The offer appears to concern the house and its furnishings, but Klein’s confession identifies the manuscript as her real objective.',
     holmesDeduction: 'The property deal is a cover for locating the written account.',
     isRedHerring: true,
+    context: {
+      before: "I therefore named a price which was five hundred pounds more than I gave.",
+      sentence: "He at once closed with the offer, but added that his client desired to buy the furniture as well and would I put a price upon it.",
+      after: "Some of this furniture is from my old home, and it is, as you see, very good, so that I named a good round sum.",
+    },
   },
   {
     id: 'casebook-vampire-blood-report',
@@ -386,6 +546,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Ferguson reports seeing his wife rise from beside the baby with blood on her lips.',
     holmesDeduction: 'The observation looks alarming, but it does not by itself establish that Dolores attacked the child.',
     isRedHerring: false,
+    context: {
+      before: "And yet your observation was precise.",
+      sentence: "You had seen the lady rise from beside the child's cot with the blood upon her lips.\"",
+      after: "\"I did.\"",
+    },
   },
   {
     id: 'casebook-vampire-puncture-wound',
@@ -395,6 +560,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The infant has a small puncture wound, which Ferguson initially interprets as evidence of his wife’s violence.',
     holmesDeduction: 'The wound is consistent with a dart and helps explain why Dolores put her mouth to it.',
     isRedHerring: false,
+    context: {
+      before: "As she ran into the room she saw her employer, the lady, leaning over the baby and apparently biting his neck.",
+      sentence: "There was a small wound in the neck, from which a stream of blood had escaped.",
+      after: "The nurse was so horrified that she wished to call the husband, but the lady implored her not to do so, and actually gave her five pounds as a price for her silence.",
+    },
   },
   {
     id: 'casebook-vampire-jack-condition',
@@ -404,6 +574,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Watson observes that Jack has a weak spine and a shambling gait.',
     holmesDeduction: 'The condition is part of Jack’s situation but does not make him incapable of harming the baby.',
     isRedHerring: false,
+    context: {
+      before: "\"Ask Mrs. Mason to bring baby down,\" said Ferguson.",
+      sentence: "The boy went off with a curious, shambling gait which told my surgical eyes that he was suffering from a weak spine.",
+      after: "Presently he returned, and behind him came a tall, gaunt woman bearing in her arms a very beautiful child, dark-eyed, golden-haired, a wonderful mixture of the Saxon and the Latin.",
+    },
   },
   {
     id: 'casebook-vampire-dog-injury',
@@ -413,6 +588,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The family dog walks with difficulty, its hind legs moving irregularly and its tail held low.',
     holmesDeduction: 'The animal’s condition provides another sign of violence in the household, but it does not support a supernatural cause.',
     isRedHerring: false,
+    context: {
+      before: "A spaniel had lain in a basket in the corner.",
+      sentence: "It came slowly forward towards its master, walking with difficulty.",
+      after: "Its hind-legs moved irregularly and its tail was on the ground.",
+    },
   },
   {
     id: 'casebook-vampire-secluded-wife',
@@ -422,6 +602,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Dolores is feverish and confined behind a heavy door, while the baby stays in Mrs. Mason’s care.',
     holmesDeduction: 'The separation reflects Ferguson’s fear after the incident rather than proof that his wife is a vampire.',
     isRedHerring: false,
+    context: {
+      before: "So the matter stands.",
+      sentence: "She is now confined to her room.",
+      after: "There has been no explanation.",
+    },
   },
   {
     id: 'casebook-vampire-jack-jealousy',
@@ -431,6 +616,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes questions whether Jack’s attacks on the baby and the earlier assaults on the dog occurred at the same time.',
     holmesDeduction: 'The timing helps Holmes suspect Jack’s resentment, rather than Dolores, as the source of the danger.',
     isRedHerring: false,
+    context: {
+      before: "There is one other point about these assaults.",
+      sentence: "Were the strange attacks upon the baby and the assaults upon your son at the same period?\"",
+      after: "\"In the first case it was so.",
+    },
   },
   {
     id: 'casebook-vampire-poisoned-dart',
@@ -440,6 +630,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes discovers that Jack used a poisoned dart against the baby and that Dolores drew poison from the wound.',
     holmesDeduction: 'Her apparent blood-sucking was an attempt to save the child from poison, not an attack.',
     isRedHerring: false,
+    context: {
+      before: "\"Did it not occur to you that a bleeding wound may be sucked for some other purpose than to draw the blood from it?",
+      sentence: "Was there not a Queen in English history who sucked such a wound to draw poison from it?\"",
+      after: "\"Poison!\"",
+    },
   },
   {
     id: 'casebook-vampire-vampire-premise',
@@ -449,6 +644,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The report that Dolores sucked blood from her baby gives the case its seemingly vampiric premise.',
     holmesDeduction: 'The wound and Jack’s poisoned dart explain the episode in human terms; the supernatural interpretation is false.',
     isRedHerring: true,
+    context: {
+      before: "\"Let me tell you, then, the train of reasoning which passed through my mind in Baker Street.",
+      sentence: "The idea of a vampire was to me absurd.",
+      after: "Such things do not happen in criminal practice in England.",
+    },
   },
   {
     id: 'casebook-garridebs-inheritance-condition',
@@ -458,6 +658,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'John Garrideb claims an American benefactor left a fortune to be divided among three men named Garrideb.',
     holmesDeduction: 'The unusual condition gives the claimant a reason to recruit Nathan and search for another namesake.',
     isRedHerring: true,
+    context: {
+      before: "It was the queerest will that has ever been filed in the State of Kansas.",
+      sentence: "His property was divided into three parts, and I was to have one on condition that I found two Garridebs who would share the remainder.",
+      after: "It's five million dollars for each if it is a cent, but we can't lay a finger on it until we all three stand in a row.",
+    },
   },
   {
     id: 'casebook-garridebs-nathan-collection',
@@ -467,6 +672,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Nathan rarely leaves his rooms, where his collection and researches occupy most of his time.',
     holmesDeduction: 'His settled routine makes it harder to lure him away, so the inheritance story is designed to do exactly that.',
     isRedHerring: false,
+    context: {
+      before: "I noticed that my friend's face cleared when the American left the room, and the look of thoughtful perplexity had vanished.",
+      sentence: "\"I wish I could look over your collection, Mr. Garrideb,\" said he.",
+      after: "\"In my profession all sorts of odd knowledge comes useful, and this room of yours is a storehouse of it.\"",
+    },
   },
   {
     id: 'casebook-garridebs-birmingham-ad',
@@ -476,6 +686,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The advertisement uses Americanisms such as “plough” and “buckboards,” despite posing as an English firm’s notice.',
     holmesDeduction: 'Holmes spots the fake American-style advertisement as part of the scheme to get Nathan out of his rooms.',
     isRedHerring: true,
+    context: {
+      before: "And artesian wells are commoner with them than with us.",
+      sentence: "It was a typical American advertisement, but purporting to be from an English firm.",
+      after: "What do you make of that?\"",
+    },
   },
   {
     id: 'casebook-garridebs-killer-evans',
@@ -485,6 +700,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes checks John Garrideb’s claims and identifies him as Killer Evans, a criminal with a murderous record.',
     holmesDeduction: 'The false name makes the inheritance story a cover for Evans’s real purpose.',
     isRedHerring: false,
+    context: {
+      before: "\"We are up against a very hard case.",
+      sentence: "I have identified Mr. John Garrideb, Counsellor at Law.",
+      after: "He is none other than 'Killer' Evans, of sinister and murderous reputation.\"",
+    },
   },
   {
     id: 'casebook-garridebs-prescott-history',
@@ -494,6 +714,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes learns that the previous tenant, Waldron, disappeared and that the room had once been occupied by Prescott.',
     holmesDeduction: 'The history of the rooms points Holmes toward a hidden secret connected with Evans’s former associate.',
     isRedHerring: false,
+    context: {
+      before: "It was unlet for a year before then.",
+      sentence: "The previous tenant was a gentleman at large named Waldron.",
+      after: "Waldron's appearance was well remembered at the office.",
+    },
   },
   {
     id: 'casebook-garridebs-secret-cellar',
@@ -503,6 +728,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A secret trap in Nathan’s room opens onto a small cellar beneath the floor.',
     holmesDeduction: 'The hidden space explains why Evans needed Nathan out of the room.',
     isRedHerring: false,
+    context: {
+      before: "He only lay and scowled.",
+      sentence: "I leaned on Holmes's arm, and together we looked down into the small cellar which had been disclosed by the secret flap.",
+      after: "It was still illuminated by the candle which Evans had taken down with him.",
+    },
   },
   {
     id: 'casebook-garridebs-counterfeit-press',
@@ -512,6 +742,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The cellar contains a printing press, rolls of paper and counterfeit banknotes associated with Prescott.',
     holmesDeduction: 'Evans returned to recover the concealed counterfeiting outfit, not to distribute an inheritance.',
     isRedHerring: false,
+    context: {
+      before: "Our eyes fell upon a mass of rusted machinery, great rolls of paper, a litter of bottles, and, neatly arranged upon a small table, a number of neat little bundles.",
+      sentence: "\"A printing press—a counterfeiter's outfit,\" said Holmes.",
+      after: "\"Yes, sir,\" said our prisoner, staggering slowly to his feet and then sinking into the chair.",
+    },
   },
   {
     id: 'casebook-garridebs-watson-wounded',
@@ -521,6 +756,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'When Evans enters the room, he fires two shots; one grazes Watson’s thigh before Holmes overpowers him.',
     holmesDeduction: 'The gunfire confirms that Evans’s visit was a dangerous attempt to secure the hidden cellar.',
     isRedHerring: false,
+    context: {
+      before: "Well, sir, I hand it to you; you have me beat and——\"",
+      sentence: "In an instant he had whisked out a revolver from his breast and had fired two shots.",
+      after: "I felt a sudden hot sear as if a red-hot iron had been pressed to my thigh.",
+    },
   },
   {
     id: 'casebook-thor-bridge-body',
@@ -530,6 +770,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Maria Gibson is found dead at Thor Bridge with a gunshot wound.',
     holmesDeduction: 'The scene must be reconstructed before the apparent case against Grace Dunbar can be trusted.',
     isRedHerring: false,
+    context: {
+      before: "No weapon near her, Watson—mark that!",
+      sentence: "The crime seems to have been committed late in the evening, and the body was found by a gamekeeper about eleven o'clock, when it was examined by the police and by a doctor before being carried up to the house.",
+      after: "Is this too condensed, or can you follow it clearly?\"",
+    },
   },
   {
     id: 'casebook-thor-bridge-note',
@@ -539,6 +784,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A note associated with Grace Dunbar makes it appear that she chose the bridge as the meeting place.',
     holmesDeduction: 'Holmes concludes that Maria obtained the note and used it to direct suspicion toward the governess.',
     isRedHerring: true,
+    context: {
+      before: "\"We can follow the various steps quite clearly, and they show a remarkable subtlety of mind.",
+      sentence: "A note was extracted very cleverly from Miss Dunbar which would make it appear that she had chosen the scene of the crime.",
+      after: "In her anxiety that it should be discovered she somewhat overdid it, by holding it in her hand to the last.",
+    },
   },
   {
     id: 'casebook-thor-bridge-pistol',
@@ -548,6 +798,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A revolver is found among Grace’s belongings, and one barrel has been discharged.',
     holmesDeduction: 'Holmes establishes that the weapon was planted there rather than left by Grace after the shooting.',
     isRedHerring: true,
+    context: {
+      before: "\"Then we come to the all-important point.",
+      sentence: "This pistol that was found in your room.",
+      after: "Had you ever seen it before?\"",
+    },
   },
   {
     id: 'casebook-thor-bridge-parapet-chip',
@@ -557,6 +812,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A fresh chip marks the underside of the stone parapet.',
     holmesDeduction: 'Its position is inconsistent with a bullet fired across the bridge and suggests an impact from below.',
     isRedHerring: false,
+    context: {
+      before: "\"I can think of none.\"",
+      sentence: "\"There was some sign of violence on the stonework of the bridge—a perfectly fresh chip just opposite the body.",
+      after: "Could you suggest any possible explanation of that?\"",
+    },
   },
   {
     id: 'casebook-thor-bridge-second-chip',
@@ -566,6 +826,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes drops a revolver tethered by string and a weight; its fall strikes the parapet and reproduces the chip.',
     holmesDeduction: 'The experiment shows how the gun made the mark when it was dropped, rather than fired at the stone.',
     isRedHerring: false,
+    context: {
+      before: "This he secured to the other end of his line of string, and he hung it over the parapet of the bridge so that it swung clear above the water.",
+      sentence: "He then stood on the fatal spot, some distance from the edge of the bridge, with my revolver in his hand, the string being taut between the weapon and the heavy stone on the farther side.",
+      after: "\"Now for it!\" he cried.",
+    },
   },
   {
     id: 'casebook-thor-bridge-string-weight',
@@ -575,6 +840,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes says the police will find another revolver, a string and a weight beside the weapon in the water.',
     holmesDeduction: 'The apparatus allowed Maria to manipulate the gun’s movement after the shot and disguise what had happened.',
     isRedHerring: false,
+    context: {
+      before: "\"You will, of course, get a grappling-hook and you will easily restore my friend's revolver.",
+      sentence: "You will also find beside it the revolver, string and weight with which this vindictive woman attempted to disguise her own crime and to fasten a charge of murder upon an innocent victim.",
+      after: "You can let Mr. Gibson know that I will see him in the morning, when steps can be taken for Miss Dunbar's vindication.\"",
+    },
   },
   {
     id: 'casebook-thor-bridge-jealousy',
@@ -584,6 +854,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Neil Gibson acknowledges that his wife was deeply jealous of Grace Dunbar, his beautiful governess.',
     holmesDeduction: 'The jealousy supplies a motive for Maria to frame Grace, rather than proving that Grace killed her.',
     isRedHerring: false,
+    context: {
+      before: "I give it to you, Mr. Holmes, for what it is worth.",
+      sentence: "There is no doubt that my wife was bitterly jealous.",
+      after: "There is a soul-jealousy that can be as frantic as any body-jealousy, and though my wife had no cause—and I think she understood this—for the latter, she was aware that this English girl exerted an influence upon my mind and my acts that she herself never had.",
+    },
   },
   {
     id: 'casebook-thor-bridge-frame-up',
@@ -593,6 +868,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The planted revolver and note make Grace appear to have planned the meeting and fired the shot.',
     holmesDeduction: 'Holmes reconstructs Maria’s suicide and framing scheme, clearing Grace of the apparent crime.',
     isRedHerring: true,
+    context: {
+      before: "\"We can follow the various steps quite clearly, and they show a remarkable subtlety of mind.",
+      sentence: "A note was extracted very cleverly from Miss Dunbar which would make it appear that she had chosen the scene of the crime.",
+      after: "In her anxiety that it should be discovered she somewhat overdid it, by holding it in her hand to the last.",
+    },
   },
   {
     id: 'casebook-creeping-man-strange-episodes',
@@ -602,6 +882,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Presbury’s strange episodes recur on a nine-day cycle, with intervals when he seems more like his former self.',
     holmesDeduction: 'The fixed interval lets Holmes predict another crisis and link the changes to the recurring treatment.',
     isRedHerring: false,
+    context: {
+      before: "\"Well, now, let us take the dates first,\" said he, his finger-tips together and his manner as if he were addressing a class.",
+      sentence: "\"This excellent young man's diary shows that there was trouble upon July 2, and from then onwards it seems to have been at nine-day intervals, with, so far as I remember, only one exception.",
+      after: "Thus the last outbreak upon Friday was on September 3, which also falls into the series, as did August 26, which preceded it.",
+    },
   },
   {
     id: 'casebook-creeping-man-second-floor',
@@ -611,6 +896,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Miss Presbury reports seeing a man outside her second-floor window, though there appears to be no way to reach it.',
     holmesDeduction: 'The sighting fits the Professor’s unusual climbing behaviour; it does not require a supernatural explanation.',
     isRedHerring: false,
+    context: {
+      before: "It is evident that his memory is much more reliable than I had thought.",
+      sentence: "By the way, can we, before we go, see the window of Miss Presbury's room?\"",
+      after: "Mr. Bennett pushed his way through some shrubs and we had a view of the side of the house.",
+    },
   },
   {
     id: 'casebook-creeping-man-roy-attack',
@@ -620,6 +910,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The household dog becomes violently hostile toward Presbury, who has had to be kept apart from it.',
     holmesDeduction: 'The animal’s reaction is another sign that Presbury’s behaviour and smell have changed.',
     isRedHerring: false,
+    context: {
+      before: "From the time that I observed abnormality in his behaviour I felt that it was my duty to study his case.",
+      sentence: "Thus I have it here that it was on that very day, July 2, that Roy attacked the Professor, as he came from his study into the hall.",
+      after: "Again on July 11, there was a scene of the same sort and then I have a note of yet another upon July 20.",
+    },
   },
   {
     id: 'casebook-creeping-man-dog-chain',
@@ -629,6 +924,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Roy is chained near the stable after the household becomes alarmed by the dog’s attacks.',
     holmesDeduction: 'The restraint reflects a real danger in the house, not an unexplained haunting.',
     isRedHerring: false,
+    context: {
+      before: "\"I was awakened in the night by the dog barking most furiously.",
+      sentence: "Poor Roy, he is chained now near the stable.",
+      after: "I may say that I always sleep with my door locked; for, as Jack—as Mr. Bennett—will tell you, we all have a feeling of impending danger.",
+    },
   },
   {
     id: 'casebook-creeping-man-lowenstein-letters',
@@ -638,6 +938,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes finds letters signed by H. Lowenstein and routed through an agent named A. Dorak.',
     holmesDeduction: 'The correspondence connects Presbury’s secret treatment to a supplier of an experimental rejuvenating serum.',
     isRedHerring: false,
+    context: {
+      before: "There was not much, but there was enough—an empty phial, another nearly full, a hypodermic syringe, several letters in a crabbed, foreign hand.",
+      sentence: "The marks on the envelopes showed that they were those which had disturbed the routine of the secretary, and each was dated from the Commercial Road and signed \"A.",
+      after: "Dorak.\"",
+    },
   },
   {
     id: 'casebook-creeping-man-syringe-vials',
@@ -647,6 +952,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'An empty phial, a partly full phial and a hypodermic syringe are found among the Professor’s things.',
     holmesDeduction: 'The equipment supports the conclusion that Presbury has been injecting a preparation.',
     isRedHerring: false,
+    context: {
+      before: "Let us see what we can find in the Professor's mysterious box.\"",
+      sentence: "There was not much, but there was enough—an empty phial, another nearly full, a hypodermic syringe, several letters in a crabbed, foreign hand.",
+      after: "The marks on the envelopes showed that they were those which had disturbed the routine of the secretary, and each was dated from the Commercial Road and signed \"A.",
+    },
   },
   {
     id: 'casebook-creeping-man-langur-serum',
@@ -656,6 +966,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Lowenstein’s letter says the serum was made from a black-faced Langur monkey rather than an anthropoid.',
     holmesDeduction: 'Holmes links the Professor’s animal-like movements to the treatment’s source and effects.',
     isRedHerring: false,
+    context: {
+      before: "Bennett had taken a manual of Zoology from the shelves.",
+      sentence: "\"'Langur,'\" he read, \"'the great black-faced monkey of the Himalayan slopes, biggest and most human of climbing monkeys.'",
+      after: "Many details are added.",
+    },
   },
   {
     id: 'casebook-creeping-man-rejuvenation-motive',
@@ -665,6 +980,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes connects Presbury’s treatment to his desire to appear younger in hopes of marrying Alice Morphy.',
     holmesDeduction: 'The serum was a deliberate attempt to reverse ageing, not evidence of possession or another supernatural change.',
     isRedHerring: false,
+    context: {
+      before: "It was not, as I understand, the reasoned courting of an elderly man, but rather the passionate frenzy of youth, for no one could have shown himself a more devoted lover.",
+      sentence: "The lady, Alice Morphy, was a very perfect girl both in mind and body, so that there was every excuse for the Professor's infatuation.",
+      after: "Nonetheless, it did not meet with full approval in his own family.\"",
+    },
   },
   {
     id: 'casebook-lions-mane-mcpherson-body',
@@ -674,6 +994,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Fitzroy McPherson is found dead with dark-red, scourge-like lines across his back, curving around his shoulders and ribs.',
     holmesDeduction: 'The marks resemble a lash but follow the pattern of long stinging tentacles.',
     isRedHerring: false,
+    context: {
+      before: "The Inspector and I cried out at the sight.",
+      sentence: "There, criss-crossed upon the man's naked shoulder, was the same strange reticulated pattern of red, inflamed lines which had been the death-mark of Fitzroy McPherson.",
+      after: "The pain was evidently terrible and was more than local, for the sufferer's breathing would stop for a time, his face would turn black, and then with loud gasps he would clap his hand to his heart, while his brow dropped beads of sweat.",
+    },
   },
   {
     id: 'casebook-lions-mane-dry-towel',
@@ -683,6 +1008,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes notices that the towel left at the bathing place is dry.',
     holmesDeduction: 'He initially takes this to mean McPherson never entered the water, a conclusion he later recognizes as mistaken.',
     isRedHerring: true,
+    context: {
+      before: "Leaving the unconscious man in the charge of my housekeeper, we all three went down to the deadly lagoon.",
+      sentence: "On the shingle there was piled a little heap of towels and clothes, left by the stricken man.",
+      after: "Slowly I walked round the edge of the water, my comrades in Indian file behind me.",
+    },
   },
   {
     id: 'casebook-lions-mane-bare-footprints',
@@ -692,6 +1022,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes sees naked footprints showing that McPherson went down to the shore to bathe.',
     holmesDeduction: 'The tracks establish that McPherson entered the water despite the dry towel.',
     isRedHerring: false,
+    context: {
+      before: "It was folded and dry, so that it would seem that after all he had never entered the water.",
+      sentence: "Once or twice as I hunted round amid the hard shingle I came on little patches of sand where the print of his canvas shoe, and also of his naked foot, could be seen.",
+      after: "The latter fact proved that he had made all ready to bathe, though the towel indicated that he had not actually done so.",
+    },
   },
   {
     id: 'casebook-lions-mane-murdoch-suspicion',
@@ -701,6 +1036,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Murdoch had quarrelled with McPherson over Maud Bellamy, and Holmes and the police consider him a suspect.',
     holmesDeduction: 'The rivalry gives a plausible motive but does not account for the peculiar injuries.',
     isRedHerring: true,
+    context: {
+      before: "I leave it with you, and you cannot doubt that it contains a full explanation of the tragedy of poor McPherson.\"",
+      sentence: "\"And incidentally exonerates me,\" remarked Ian Murdoch with a wry smile.",
+      after: "\"I do not blame you, Inspector, nor you, Mr. Holmes, for your suspicions were natural.",
+    },
   },
   {
     id: 'casebook-lions-mane-maud-bellamy',
@@ -710,6 +1050,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Maud Bellamy’s father says McPherson’s attentions were unwelcome and that marriage was never discussed.',
     holmesDeduction: 'The family conflict helps explain the tension around McPherson but is not proof of murder.',
     isRedHerring: false,
+    context: {
+      before: "His furious bursts of temper, as shown in the incident of the dog.",
+      sentence: "The fact that he had quarrelled with McPherson in the past, and that there was some reason to think that he might have resented his attentions to Miss Bellamy.",
+      after: "He had all my points, but no fresh ones, save that Murdoch seemed to be making every preparation for departure.",
+    },
   },
   {
     id: 'casebook-lions-mane-dog-dies',
@@ -719,6 +1064,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'McPherson’s dog is later found dead at the same place on the beach, its body rigid and contorted.',
     holmesDeduction: 'The matching location and symptoms point away from a human attacker and toward a local hazard.',
     isRedHerring: false,
+    context: {
+      before: "It took on terrible, and has eaten nothing for a week.",
+      sentence: "Then to-day two of the young gentlemen from The Gables found it dead—down on the beach, sir, at the very place where its master met his end.\"",
+      after: "\"At the very place.\"",
+    },
   },
   {
     id: 'casebook-lions-mane-lion-phrase',
@@ -728,6 +1078,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes recalls the phrase “Lion’s Mane” from McPherson’s dying clue and recognizes its relevance to a sea creature.',
     holmesDeduction: 'The words lead Holmes to identify the long, trailing tentacles of the jellyfish known as the lion’s mane.',
     isRedHerring: false,
+    context: {
+      before: "\"I am an omnivorous reader with a strangely retentive memory for trifles.",
+      sentence: "That phrase 'Lion's Mane' haunted my mind.",
+      after: "I knew that I had seen it somewhere in an unexpected context.",
+    },
   },
   {
     id: 'casebook-lions-mane-jellyfish',
@@ -737,6 +1092,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes identifies the lion’s mane jellyfish’s long tentacles as the source of the scourge-like marks on McPherson’s back.',
     holmesDeduction: 'The jellyfish explains the unusual injuries and the dog’s matching death without a human attacker.',
     isRedHerring: false,
+    context: {
+      before: "Behold the Lion's Mane!\"",
+      sentence: "The strange object at which I pointed did indeed look like a tangled mass torn from the mane of a lion.",
+      after: "It lay upon a rocky shelf some three feet under the water, a curious waving, vibrating, hairy creature with streaks of silver among its yellow tresses.",
+    },
   },
   {
     id: 'casebook-veiled-private-lodger',
@@ -746,6 +1106,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Mrs. Merrilow says her tenant lives privately, pays for seclusion and almost never shows her face.',
     holmesDeduction: 'The deliberate isolation suggests a painful secret rather than an ordinary preference for quiet.',
     isRedHerring: false,
+    context: {
+      before: "If we go over them it will help Dr. Watson to understand the situation.",
+      sentence: "You say that Mrs. Ronder has been your lodger for seven years and that you have only once seen her face.\"",
+      after: "\"And I wish to God I had not!\" said Mrs. Merrilow.",
+    },
   },
   {
     id: 'casebook-veiled-night-cries',
@@ -755,6 +1120,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'At night the lodger cries out about murder and calls someone a cruel beast or monster.',
     holmesDeduction: 'The words reflect a traumatic memory, not proof of a supernatural presence in the house.',
     isRedHerring: false,
+    context: {
+      before: "And there's something terrible on her mind.",
+      sentence: "'Murder!' she cries.",
+      after: "'Murder!'",
+    },
   },
   {
     id: 'casebook-veiled-abbas-parva',
@@ -764,6 +1134,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes recalls a circus disaster in which showman Ronder and his wife were reported attacked by their lion.',
     holmesDeduction: 'The old case may explain the lodger’s hidden identity and her fear of publicity.',
     isRedHerring: false,
+    context: {
+      before: "And yet I was convinced that the coroner was wrong.",
+      sentence: "Have you no recollection of the Abbas Parva tragedy?\"",
+      after: "\"None, Holmes.\"",
+    },
   },
   {
     id: 'casebook-veiled-circus-photos',
@@ -773,6 +1148,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The lodger shows Holmes photographs of her husband Ronder and the strongman Leonardo.',
     holmesDeduction: 'The portraits help identify the people involved in the past circus tragedy she recounts.',
     isRedHerring: false,
+    context: {
+      before: "Sahara King was its name, and it was the habit, both of Ronder and his wife, to give exhibitions inside its cage.",
+      sentence: "Here, you see, is a photograph of the performance, by which you will perceive that Ronder was a huge porcine person and that his wife was a very magnificent woman.",
+      after: "It was deposed at the inquest that there had been some signs that the lion was dangerous, but, as usual, familiarity begat contempt, and no notice was taken of the fact.",
+    },
   },
   {
     id: 'casebook-veiled-witness-cries',
@@ -782,6 +1162,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Witnesses at Abbas Parva heard a man shouting in terror amid the lion’s roar and a woman’s screams.',
     holmesDeduction: 'The cry complicates the simple account that the lion alone attacked the couple.',
     isRedHerring: false,
+    context: {
+      before: "It comes back to me now as I think it over.",
+      sentence: "There was some evidence that, just at the time the lion roared and the woman screamed, a man began shouting in terror.\"",
+      after: "\"This man Ronder, no doubt.\"",
+    },
   },
   {
     id: 'casebook-veiled-lion-inconsistency',
@@ -791,6 +1176,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Ronder and his wife regularly entered the lion’s cage and fed it, yet the official account says it attacked them savagely.',
     holmesDeduction: 'The apparent contradiction leaves room for a human plan behind the attack.',
     isRedHerring: false,
+    context: {
+      before: "\"Is it possible that they had some enemy who loosed it?\"",
+      sentence: "\"And why should it attack them savagely when it was in the habit of playing with them, and doing tricks with them inside the cage?\"",
+      after: "\"Possibly the same enemy had done something to enrage it.\"",
+    },
   },
   {
     id: 'casebook-veiled-lodger-confession',
@@ -800,6 +1190,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The lodger says Leonardo struck Ronder with a five-nailed club to imitate lion claws; after Leonardo fled, the lion genuinely mauled her.',
     holmesDeduction: 'The staged blow killed Ronder, while the real lion attack explains the lodger’s injuries.',
     isRedHerring: false,
+    context: {
+      before: "But I should never have had the wit to think of such a plan.",
+      sentence: "We made a club—Leonardo made it—and in the leaden head he fastened five long steel nails, the points outwards, with just such a spread as the lion's paw.",
+      after: "This was to give my husband his death-blow, and yet to leave the evidence that it was the lion which we would loose who had done the deed.",
+    },
   },
   {
     id: 'casebook-veiled-disfigured-face',
@@ -809,6 +1204,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The lodger lifts her veil to reveal that her face was horribly mutilated in the lion’s attack.',
     holmesDeduction: 'The injury is the lasting physical consequence of the circus tragedy, not an uncanny transformation.',
     isRedHerring: false,
+    context: {
+      before: "Long years of inaction had coarsened the lines of her figure, but at some period it must have been beautiful, and was still full and voluptuous.",
+      sentence: "A thick dark veil covered her face, but it was cut off close at her upper lip, and disclosed a perfectly-shaped mouth and a delicately-rounded chin.",
+      after: "I could well conceive that she had indeed been a very remarkable woman.",
+    },
   },
   {
     id: 'casebook-shoscombe-derby-horse',
@@ -818,6 +1218,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Shoscombe Prince is entered in the Derby, and the trainer says Sir Robert has staked his fortunes on the horse.',
     holmesDeduction: 'The race gives Sir Robert a powerful reason to conceal financial trouble and keep the horse running.',
     isRedHerring: false,
+    context: {
+      before: "It is generally known now that this singular episode ended upon a happier note than Sir Robert's actions deserved.",
+      sentence: "Shoscombe Prince did win the Derby, the sporting owner did net eighty thousand pounds in bets, and the creditors did hold their hand until the race was over, when they were paid in full, and enough was left to re-establish Sir Robert in a fair position in life.",
+      after: "Both police and coroner took a lenient view of the transaction, and beyond a mild censure for the delay in registering the lady's decease, the lucky owner got away scatheless from this strange incident in a career which has now outlived its shadows and promises to end in an honoured old age.",
+    },
   },
   {
     id: 'casebook-shoscombe-sister-routine',
@@ -827,6 +1232,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Lady Beatrice stops visiting the stables and is seen only on occasional drives, despite her former interest in the horses.',
     holmesDeduction: 'The change suggests that the person seen in the carriage may not be Lady Beatrice.',
     isRedHerring: false,
+    context: {
+      before: "Now to continue our review of the situation from the time that the quarrel, if there is a quarrel, began.",
+      sentence: "The lady keeps her room, alters her habits, is not seen save when she drives out with her maid, refuses to stop at the stables to greet her favourite horse, and apparently takes to drink.",
+      after: "That covers the case, does it not?\"",
+    },
   },
   {
     id: 'casebook-shoscombe-spaniel',
@@ -836,6 +1246,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Sir Robert gives away his sister’s favourite black spaniel after it howls outside the old well-house.',
     holmesDeduction: 'The dog’s attachment to the well-house suggests that something connected to Lady Beatrice is being hidden there.',
     isRedHerring: false,
+    context: {
+      before: "\"It was just a week ago to-day.",
+      sentence: "The creature was howling outside the old well-house, and Sir Robert was in one of his tantrums that morning.",
+      after: "He caught it up and I thought he would have killed it.",
+    },
   },
   {
     id: 'casebook-shoscombe-dog-rejects-carriage',
@@ -845,6 +1260,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'When Holmes brings the spaniel near the carriage, it reacts as if the shawled passenger is a stranger rather than its mistress.',
     holmesDeduction: 'The reaction confirms that the person presented as Lady Beatrice is someone else.',
     isRedHerring: false,
+    context: {
+      before: "With a joyous cry it dashed forward to the carriage and sprang upon the step.",
+      sentence: "Then in a moment its eager greeting changed to furious rage, and it snapped at the black skirt above it.",
+      after: "\"Drive on!",
+    },
   },
   {
     id: 'casebook-shoscombe-actor',
@@ -854,6 +1274,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Sir Robert admits that Mr. Norlett, an actor, posed as Lady Beatrice in the carriage.',
     holmesDeduction: 'The impersonation explains the altered voice and the dog’s failure to recognize its supposed mistress.',
     isRedHerring: false,
+    context: {
+      before: "These two wore an appearance of utter bewilderment, which showed that the Baronet had not yet had time to explain to them the turn events had taken.",
+      sentence: "\"There,\" said Sir Robert, with a wave of his hand, \"are Mr. and Mrs. Norlett.",
+      after: "Mrs. Norlett, under her maiden name of Evans, has for some years been my sister's confidential maid.",
+    },
   },
   {
     id: 'casebook-shoscombe-bone-in-furnace',
@@ -863,6 +1288,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A servant finds what appears to be part of a human body among the furnace cinders.',
     holmesDeduction: 'The remains connect Sir Robert’s concealment to a death, rather than to a mere quarrel over the household.',
     isRedHerring: false,
+    context: {
+      before: "Yesterday Sir Robert had gone to London, so Stephens and I went down to the crypt.",
+      sentence: "It was all in order, sir, except that in one corner was a bit of a human body.\"",
+      after: "\"You informed the police, I suppose?\"",
+    },
   },
   {
     id: 'casebook-shoscombe-body-crypt',
@@ -872,6 +1302,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes finds a body wrapped in a sheet inside a coffin in the old chapel crypt.',
     holmesDeduction: 'The corpse is Lady Beatrice, whose death Sir Robert had kept secret while he tried to protect his racing plans.',
     isRedHerring: false,
+    context: {
+      before: "He turned and tore open the coffin-lid behind him.",
+      sentence: "In the glare of the lantern I saw a body swathed in a sheet from head to foot, with dreadful, witch-like features, all nose and chin, projecting at one end, the dim, glazed eyes staring from a discoloured and crumbling face.",
+      after: "The Baronet had staggered back with a cry and supported himself against a stone sarcophagus.",
+    },
   },
   {
     id: 'casebook-shoscombe-death-cover',
@@ -881,6 +1316,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Sir Robert says his sister died naturally, and that he hid her body so the estate would not be seized before the Derby.',
     holmesDeduction: 'The evidence supports concealment of a natural death and impersonation, not the earlier suspicion that Sir Robert murdered his sister.',
     isRedHerring: true,
+    context: {
+      before: "\"There is one flaw in your narrative, Sir Robert,\" he said at last.",
+      sentence: "\"Your bets on the race, and therefore your hopes for the future, would hold good even if your creditors seized your estate.\"",
+      after: "\"The horse would be part of the estate.",
+    },
   },
   {
     id: 'casebook-colourman-elopement-story',
@@ -890,6 +1330,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Amberley says his wife left with Dr. Ray Ernest and that securities were stolen from his strong-room.',
     holmesDeduction: 'Holmes treats the elopement and robbery as a story that Amberley has arranged to conceal a double murder.',
     isRedHerring: true,
+    context: {
+      before: "\"The old story, Watson.",
+      sentence: "A treacherous friend and a fickle wife.",
+      after: "It would appear that Amberley has one hobby in life, and it is chess.",
+    },
   },
   {
     id: 'casebook-colourman-fresh-paint',
@@ -899,6 +1344,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The strong-room smells heavily of fresh paint, although the timing makes the work suspicious.',
     holmesDeduction: 'Holmes infers that the paint is intended to mask another odour.',
     isRedHerring: false,
+    context: {
+      before: "\"Pooh!",
+      sentence: "What an awful smell of paint!\" cried the Inspector.",
+      after: "\"That was our first clue,\" said Holmes.",
+    },
   },
   {
     id: 'casebook-colourman-gas-pipe',
@@ -908,6 +1358,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes points out a gas pipe running along the skirting and rising into the strong-room.',
     holmesDeduction: 'The arrangement could have filled the room with gas and killed anyone shut inside.',
     isRedHerring: false,
+    context: {
+      before: "It rises in the angle of the wall, and there is a tap here in the corner.",
+      sentence: "The pipe runs out into the strong-room, as you can see, and ends in that plaster rose in the centre of the ceiling, where it is concealed by the ornamentation.",
+      after: "That end is wide open.",
+    },
   },
   {
     id: 'casebook-colourman-neighbours',
@@ -917,6 +1372,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes learns that neighbours regard Amberley as a miser and a harsh husband.',
     holmesDeduction: 'The reputation gives context for the marriage but is not, by itself, proof of murder.',
     isRedHerring: false,
+    context: {
+      before: "As a matter of fact, my information confirms the man's story.",
+      sentence: "He has the local repute of being a miser as well as a harsh and exacting husband.",
+      after: "That he had a large sum of money in that strong-room of his is certain.",
+    },
   },
   {
     id: 'casebook-colourman-security-bonds',
@@ -926,6 +1386,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Amberley says valuable securities disappeared with the couple, but the police verify that he did own them.',
     holmesDeduction: 'Holmes suspects the claim of theft is part of a plan to produce the bonds later and make the elopement seem genuine.',
     isRedHerring: true,
+    context: {
+      before: "It really is a strong-room—like a bank—with iron door and shutter—burglar-proof, as he claimed.",
+      sentence: "However, the woman seems to have had a duplicate key, and between them they had carried off some seven thousand pounds' worth of cash and securities.\"",
+      after: "\"Securities!",
+    },
   },
   {
     id: 'casebook-colourman-purple-message',
@@ -935,6 +1400,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A purple indelible-pencil mark low on the wall reads “We we—”.',
     holmesDeduction: 'Holmes believes a dying victim began to write “We were murdered” before losing consciousness.',
     isRedHerring: false,
+    context: {
+      before: "Now, look here!",
+      sentence: "Just above the skirting is scribbled with a purple indelible pencil: 'We we——' That's all.\"",
+      after: "\"What do you make of that?\"",
+    },
   },
   {
     id: 'casebook-colourman-disused-well',
@@ -944,6 +1414,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Holmes directs the police to search the garden and cellars for a disused well where the missing couple’s bodies can be hidden.',
     holmesDeduction: 'The hidden bodies would confirm that the couple did not simply elope.',
     isRedHerring: false,
+    context: {
+      before: "It ran thus:",
+      sentence: "\"The remarkable acumen by which Inspector MacKinnon deduced from the smell of paint that some other smell, that of gas, for example, might be concealed; the bold deduction that the strongroom might also be the death-chamber, and the subsequent inquiry which led to the discovery of the bodies in a disused well, cleverly concealed by a dog-kennel, should live in the history of crime as a standing example of the intelligence of our professional detectives.\"",
+      after: "\"Well, well, MacKinnon is a good fellow,\" said Holmes, with a tolerant smile.",
+    },
   },
   {
     id: 'casebook-colourman-strong-room-death',
@@ -953,6 +1428,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The paint smell, gas pipe and confined strong-room point to a deliberate method of killing.',
     holmesDeduction: 'Holmes reconstructs how Amberley used the room to murder his wife and her companion before hiding their bodies.',
     isRedHerring: false,
+    context: {
+      before: "The Inspector examined the pipe with interest.",
+      sentence: "\"One of our officers mentioned the smell of gas,\" said he, \"but, of course, the window and door were open then, and the paint—or some of it—was already about.",
+      after: "He had begun the work of painting the day before, according to his story.",
+    },
   },
   {
     id: 'casebook-colourman-empty-seats',
@@ -962,5 +1442,10 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'At the theatre box-office chart, seats B30 and B32—either side of Watson’s B31—are unoccupied.',
     holmesDeduction: 'The empty seats contradict Amberley’s theatre alibi and help expose his false timeline.',
     isRedHerring: false,
+    context: {
+      before: "I could only determine that by examining the house myself.",
+      sentence: "I was already certain that the case was serious, for I had examined the box-office chart at the Haymarket Theatre—another of Dr. Watson's bull's-eyes—and ascertained that neither B thirty nor thirty-two of the upper circle had been occupied that night.",
+      after: "Therefore, Amberley had not been to the theatre, and his alibi fell to the ground.",
+    },
   },
 ];

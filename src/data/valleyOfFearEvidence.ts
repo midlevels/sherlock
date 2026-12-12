@@ -19,6 +19,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A string of page-and-word numbers is interrupted by the names “Douglas” and “Birlstone.”',
     holmesDeduction: 'The message is a book cipher warning that danger is closing in on a man at Birlstone.',
     isRedHerring: false,
+    context: {
+      before: "“Well, well, it is surely not quite so bad as that.",
+      sentence: "The cipher message begins with a large 534, does it not?",
+      after: "We may take it as a working hypothesis that 534 is the particular page to which the cipher refers.",
+    },
   },
   {
     id: 'valley-almanac',
@@ -28,6 +33,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The current almanac yields nonsense, but an older edition decodes Porlock’s message.',
     holmesDeduction: 'The cipher’s wording warns that danger is imminent for Douglas, before Holmes learns that a murder has occurred.',
     isRedHerring: false,
+    context: {
+      before: "An almanac!",
+      sentence: "Let us consider the claims of Whitaker’s Almanac.",
+      after: "It is in common use.",
+    },
   },
   {
     id: 'valley-shotgun',
@@ -37,6 +47,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A short American shotgun lies across the body; its two triggers are wired to fire together.',
     holmesDeduction: 'The weapon was adapted to be concealed and to make a close-range attack especially destructive.',
     isRedHerring: false,
+    context: {
+      before: "It was clear that this had been fired at close range and that he had received the whole charge in the face, blowing his head almost to pieces.",
+      sentence: "The triggers had been wired together, so as to make the simultaneous discharge more destructive.",
+      after: "The country policeman was unnerved and troubled by the tremendous responsibility which had come so suddenly upon him.",
+    },
   },
   {
     id: 'valley-card',
@@ -46,6 +61,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A rough card bearing the initials “V.V.” and the number “341” is found beside the body.',
     holmesDeduction: 'The marks point toward Vermissa Valley and Lodge 341, linking the murder to Douglas’s American past.',
     isRedHerring: false,
+    context: {
+      before: "I have spent an instructive afternoon in the rector’s library, and have enlarged my knowledge by adding the fact that Vermissa is a flourishing little town at the head of one of the best known coal and iron valleys in the United States.",
+      sentence: "I have some recollection, Mr. Barker, that you associated the coal districts with Mr. Douglas’s first wife, and it would surely not be too far-fetched an inference that the V.V. upon the card by the dead body might stand for Vermissa Valley, or that this very valley which sends forth emissaries of murder may be that Valley of Fear of which we have heard.",
+      after: "So much is fairly clear.",
+    },
   },
   {
     id: 'valley-window-mark',
@@ -55,6 +75,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A bloody mark on the sill appears to show that the murderer escaped through the open window.',
     holmesDeduction: 'The mark matches Barker’s bloodstained slipper: the supposed escape trace was staged.',
     isRedHerring: true,
+    context: {
+      before: "“I guess you can fill in for yourselves what he did.",
+      sentence: "He opened the window and made the mark on the sill to give an idea of how the murderer escaped.",
+      after: "It was a tall order, that; but as the bridge was up there was no other way.",
+    },
   },
   {
     id: 'valley-moat-bundle',
@@ -64,6 +89,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'One dumb-bell is missing from the study; Holmes later finds it weighting a bundle of clothes, boots, and a knife in the moat.',
     holmesDeduction: 'The bundle identifies the hidden belongings of the supposed attacker and explains the missing weight.',
     isRedHerring: false,
+    context: {
+      before: "Holmes took a swift glance round, and then pounced upon a sodden bundle tied together with cord which lay where it had been thrust under the writing table.",
+      sentence: "“This is what we are after, Mr. Barker—this bundle, weighted with a dumb-bell, which you have just raised from the bottom of the moat.”",
+      after: "Barker stared at Holmes with amazement in his face.",
+    },
   },
   {
     id: 'valley-wedding-ring',
@@ -73,6 +103,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The body wears Douglas’s other rings, but the wedding band normally beneath them is missing.',
     holmesDeduction: 'The odd ring arrangement suggests the body’s identity has been staged; Douglas later explains that his own tightly fitted band could not be removed.',
     isRedHerring: false,
+    context: {
+      before: "“When I said ‘appears’ I meant that it was conceivable that he had himself taken off the ring.”",
+      sentence: "“The mere fact that the ring should be absent, whoever may have removed it, would suggest to anyone’s mind, would it not, that the marriage and the tragedy were connected?”",
+      after: "Barker shrugged his broad shoulders.",
+    },
   },
   {
     id: 'valley-lodge-brand',
@@ -82,6 +117,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A branded emblem on the dead man’s arm is also familiar to people who knew Douglas.',
     holmesDeduction: 'The shared mark connects the victim and Douglas to the same secret lodge.',
     isRedHerring: false,
+    context: {
+      before: "See here!”",
+      sentence: "The man whom we had known as Douglas turned up his own coat and cuff to show a brown triangle within a circle exactly like that which we had seen upon the dead man.",
+      after: "“It was the sight of that which started me on it.",
+    },
   },
   {
     id: 'valley-delayed-alarm',
@@ -91,6 +131,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'The housekeeper recalls a sound like a door slamming about half an hour before the servants were summoned.',
     holmesDeduction: 'Holmes identifies the earlier sound as the muffled gunshot, revealing that the first account of the timeline is false.',
     isRedHerring: false,
+    context: {
+      before: "It would not be very loud, and yet in the silence of the night it should have easily penetrated to Mrs. Allen’s room.",
+      sentence: "She is, as she has told us, somewhat deaf; but none the less she mentioned in her evidence that she did hear something like a door slamming half an hour before the alarm was given.",
+      after: "Half an hour before the alarm was given would be a quarter to eleven.",
+    },
   },
   {
     id: 'valley-witness-fear',
@@ -100,6 +145,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Ettie explains that witnesses fear retaliation, while lodge members can provide alibis for one another.',
     holmesDeduction: 'The Scowrers preserve their power through intimidation and coordinated false testimony.',
     isRedHerring: false,
+    context: {
+      before: "The crime committed, they quarrelled as to who had actually struck the fatal blow, and amused one another and the company by describing the cries and contortions of the murdered man.",
+      sentence: "At first they had shown some secrecy in their arrangements; but at the time which this narrative describes their proceedings were extraordinarily open, for the repeated failure of the law had proved to them that, on the one hand, no one would dare to witness against them, and on the other they had an unlimited number of stanch witnesses upon whom they could call, and a well-filled treasure chest from which they could draw the funds to engage the best legal talent in the state.",
+      after: "In ten long years of outrage there had been no single conviction, and the only danger that ever threatened the Scowrers lay in the victim himself—who, however outnumbered and taken by surprise, might and occasionally did leave his mark upon his assailants.",
+    },
   },
   {
     id: 'valley-lodge-countersign',
@@ -109,6 +159,11 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'Freemen identify one another through a hand signal and a ritual exchange of phrases.',
     holmesDeduction: 'The ceremonial greeting is a practical test of membership in the Vermissa organization, not evidence of anything supernatural.',
     isRedHerring: false,
+    context: {
+      before: "There was a general murmur of assent.",
+      sentence: "“We know, Brother, by your sign and by your countersign that you are indeed one of us,” said McGinty.",
+      after: "“We would have you know, however, that in this county and in other counties of these parts we have certain rites, and also certain duties of our own which call for good men.",
+    },
   },
   {
     id: 'valley-initiation-oath',
@@ -118,5 +173,10 @@ export const EVIDENCE: EvidenceItem[] = [
     description: 'A hooded initiation tests McMurdo’s pain tolerance, brands his arm with the lodge emblem, and demands an oath of secrecy.',
     holmesDeduction: 'The lodge’s solemn ritual is used to enforce loyalty and terrorize its members.',
     isRedHerring: false,
+    context: {
+      before: "“One last word, Brother McMurdo,” said McGinty.",
+      sentence: "“You have already sworn the oath of secrecy and fidelity, and you are aware that the punishment for any breach of it is instant and inevitable death?”",
+      after: "“I am,” said McMurdo.",
+    },
   },
 ];

@@ -73,6 +73,13 @@ describe('shareable filter state', () => {
 });
 
 describe('canonical dataset', () => {
+  it('provides a three-sentence story context for every evidence card', () => {
+    expect(EVIDENCE.every(({ context }) =>
+      context.before.trim().length > 0
+      && context.sentence.trim().length > 0
+      && context.after.trim().length > 0)).toBe(true);
+  });
+
   it('includes the full evidence set for The Crooked Man', () => {
     const clues = EVIDENCE.filter((item) => item.storyId === 'memoirs-crooked-man');
     expect(clues).toHaveLength(12);
@@ -133,11 +140,12 @@ describe('canonical dataset', () => {
       'memoirs-silver-blaze-silent-dog',
       'band-rope',
       'adv-carbuncle-horner-no-stone',
+      'lastbow-wisteria-footprint',
       'return-norwood-builder-no-third-footprints',
       'return-golden-pince-nez-no-footprints',
     ]));
     expect(countEvidence(negative)).toEqual({
-      total: 5, physical: 0, circumstantial: 0, spiritual: 0, negative: 5,
+      total: 6, physical: 0, circumstantial: 0, spiritual: 0, negative: 6,
     });
     const silverBlazeCategories = new Set(
       EVIDENCE.filter((item) => item.storyId === 'memoirs-silver-blaze').map((item) => item.category),
